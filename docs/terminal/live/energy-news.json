@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-28T13:31:45Z",
-  "collectedAt": "2026-11-28T13:31:45Z",
+  "checkedAt": "2026-11-28T21:16:22Z",
+  "collectedAt": "2026-11-28T21:16:22Z",
   "articles": [
     {
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "publishedAt": "2026-11-28T13:25:26Z",
+      "publishedAt": "2026-11-28T20:20:41Z",
       "source": "The New York Times",
       "topics": [
         "policy"
@@ -33,6 +33,26 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Hormuz bound ships drive rush for GPS resilience technology",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWZLeDlKdnc1X29SSUFNN28wSHhxWmU1aUJkTGV3YkpsM1ZwWm80Q3lwMjVzRWZyN01QRllrT1lxVlJpUTNDeXZqUnRrZm5jQ3VMVzRvSDVsMW5DRm1SblFLZVJZcWZYdHkzNXo2SFU0TXVCeHU3TmpEcjVlb3h2Qjl4YkxPMkRERVVJLXNiZHBmTzdDRHBsQm9R",
+      "publishedAt": "2026-11-27T23:35:57Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYUNzYzhrVm90SnJtZThZb2NrbkRNTDFReGVGZnNxNTY5Z3VYY0xvV3IzR1E4T3ZPUDFYWG8taE1na2pzUnRCLTRHTjI2ejRmeHlYWEZkUjVLV3ZtSlBPNzZNRHUxeHlHbjZ2LWZ1czNBOUNVc3YwTDIzUE1mZ3k2OTNpVW54Q1A0cWRPQWx3Y2lLUlFBTTRsZlpUd00zVE5iY2NKUGVVX0syTWUwX3FfWXhn",
+      "publishedAt": "2026-11-27T22:49:15Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
     },
     {
       "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
@@ -1224,7 +1244,7 @@
     },
     {
       "title": "Joint Maritime Information Center Update 116 to JMIC Advisory Note: 01 March – 22 November 2026",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeE1yZmx0a2x2cVBJYkVNdnozUTZDekdVeWlpbkhlWXNQaUp0M1NERWZYVll3SUc1NzZJeXBONmpJLWVKRVhZd0hTU25TanlNN0M1bG1sSEhBaFc1ZE9mY0VDX0ZRUE8xS3Z0NURWMW5sZjdEM2x0MEFmWHJmRXNsazJhcGJLeDQ",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNalJmWDRjU1hyQ3ZfbTVqUmYxdFlQakhmLXAzNk9jN0FHQjNiNWpLUjhlNkk2SEgxMG1UbzVha29hTEw2R2NPd0F5b0d1R2R5MFRGTkRLNjYwSmd1NnBjUW9vWi1JT3JzQmZqUURVUVVVS2E1bGJYOFp4d2FJWkFZTUY2d1VRLUJkdF96bktIWnRiQ3ZrMnY2dkZPQ3ZaNG9Tdng0Q1NMRjlTSG1lbTBmVHp6cTRqZ1Vi",
       "publishedAt": "2026-11-21T08:00:00Z",
       "source": "UKMTO",
       "topics": [
@@ -1281,16 +1301,6 @@
         "fx"
       ],
       "via": "google"
-    },
-    {
-      "title": "Hedge Funds Slash Bullish Bets on European Diesel To Wartime Low",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-20/hedge-funds-slash-bullish-bets-on-european-diesel-to-wartime-low",
-      "publishedAt": "2026-11-20T21:03:51Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Iran War Oil Premium Evaporates as Global Crude Supplies Surge",
@@ -1727,16 +1737,6 @@
       "via": "rss"
     },
     {
-      "title": "Suez Canal Return Won’t Resolve Global Shipping Congestion, DHL Warns",
-      "url": "https://gcaptain.com/suez-canal-return-wont-resolve-global-shipping-congestion-dhl-warns/",
-      "publishedAt": "2026-11-16T18:42:24Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Brent Below $94",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OT0dwM24td05uaDQxTVhLWHpkRmR2R0JMYlJiTVV6a3dfMGF3VDg1aXVZREZBdzhwNXZyaEZmbkJxRkpvVkNaaGVkbkN2S1o3QW80V28xakJDa3ZMMG9pUzIwTlFubndHY0loakxtdU5yYUVm",
       "publishedAt": "2026-11-16T08:00:00Z",
@@ -2144,9 +2144,11 @@
     },
     {
       "name": "Trading Economics",
-      "available": false,
+      "available": true,
       "partial": false,
-      "channels": [],
+      "channels": [
+        "google"
+      ],
       "articles": 32
     },
     {
@@ -2170,8 +2172,9 @@
     {
       "name": "gCaptain",
       "available": true,
-      "partial": true,
+      "partial": false,
       "channels": [
+        "google",
         "rss"
       ],
       "articles": 35
