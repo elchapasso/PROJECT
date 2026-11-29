@@ -1,8 +1,28 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-29T02:35:47Z",
-  "collectedAt": "2026-11-29T02:35:47Z",
+  "checkedAt": "2026-11-29T10:57:45Z",
+  "collectedAt": "2026-11-29T10:57:45Z",
   "articles": [
+    {
+      "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+      "publishedAt": "2026-11-29T09:43:48Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync",
+      "publishedAt": "2026-11-29T08:28:33Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
     {
       "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
       "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
@@ -16,12 +36,22 @@
     {
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "publishedAt": "2026-11-28T20:20:41Z",
+      "publishedAt": "2026-11-28T20:20:42Z",
       "source": "The New York Times",
       "topics": [
         "policy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Kernel posts $143 mln first-quarter loss amid declining grain and oil exports",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQU1jbTZwS3FqdDFJZFFjSEh5ZGJMTl81OGJFbUdlbW9uX3A0TFZnMEZOSWVacGgzNS0tM0o0bnl4WUJIZkZDanc0MU5BNV9ScVRHcUtJTFlYY2VjdFFhdmtGSFpKcm1WTWt3OTR0M0RISmJnc1N1MkpOV1VmQjVldUNKcVlyMU1MWTV3QTBFc093OUdaTVFkODJCaFdhbjM5VlM5V3dVSG9KVFVyU2dpdURB",
+      "publishedAt": "2026-11-28T17:16:03Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
     },
     {
       "title": "Russia seeks to include oil exports in Black Sea grain ceasefire agreement",
@@ -161,6 +191,26 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "European Parliament calls for stronger protection of merchant vessels in the Black Sea",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVgzRERIckZBMkpDWG5tbmlFTWFhaXNydWVBQ0tEcUFDWWVFQ1VIU28zamVIejF2NFVyeUVDMy1ua3Focmp3djlMeGZIX05jTnZIdnJlOW1YNkF1Q2l3dzYwYUFnczJ0ZTRudXA0dHkyc2dhSmpoNU91eEU3TlJHcHdqRHFzMDBLZm5ZOEpoaE1aYUtTeEVuV0xuMlhkWmNOQ1pfYWF6UVpVcGlZMDBwUjRkVUFSaGpMQmZfamtmMA",
+      "publishedAt": "2026-11-27T08:44:30Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Panama Canal could become a new epicenter of the global grain logistics crisis in 2027",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdE5nbnZWM1dPcWFnZzNkV1loVmd5ekdZMmt6TXM5S1NRM2dyQTZNX0lyeFU2NjRCXzllRWVJS1RqQlFwNFFKVTdTRm9odlpFc1k0Z3FFRE5CcUZUYVBNS1BDeXpDaXFHY3djbkMxSUZWQWJXaVFOS0EyanMzNmdNSlI1WWxsVUpyazEtWWxoeGF3TG1qSlBueWY3cFV0cWwzcGxWWEx5b3Vhd245UnB3Vk5XbUhTMWV0blU2YUw1SQ",
+      "publishedAt": "2026-11-27T07:42:16Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -382,6 +432,16 @@
       "source": "UkrAgroConsult",
       "topics": [
         "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Soybean oil prices fall to lowest since February amid strong meal demand",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFUxNEYzOHUyX2J4eE5aM1F3UUJXYXJ1X2hnbTB0OGgxSnRvXzE4QVFYRm1SV3Y3SXNLd0ttMFJKR3F6R284MkR6d3o5X2xqaFY5QTVOTXJFQ2dzWi1jMGFjNkp4dERFUkRGT21NQjRBRFlpWnFTUUxXX09uVXRUb3E2WUNZaXdpM3I0NUdLLV9WVjR0Q2ZfdnNPQnRnMVBjakNCbjNtSkJHQy13",
+      "publishedAt": "2026-11-26T10:20:17Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
@@ -639,6 +699,17 @@
       "via": "rss"
     },
     {
+      "title": "Global vegetable oil prices accelerate decline amid falling crude oil prices",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeThPTHNMcDQ2THE0UDBDUkRKZ21pLVQ1d1dCVTN4Mnc5dkdZWHltS0N5U01aVVpYYXQ4UkYzc0Fqdkk5N1dUUi1NY25ia0U3Q2gxaGtQbEJ0VnFXTnVfV1M4MDFyaWFIRlpRNzFkTlZhZFBvd3NQNDhleERqT3pNM0VaZTJROWNRSTExU0Iya2oxbmZfNmVxNjRiQ1l3V2JQYVZETlVRbmpjdF9kdTdqbVB3",
+      "publishedAt": "2026-11-25T13:07:31Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils",
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Soy Oil Hits Nine-Month Low as Strong Meal Demand Boosts Crush",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMG9PUDVaMjhQNzFya256VmQzMG9jMHZGaGhmSDA4M3lDZEJSTGoyTm9ZUkdVN1BwU3V1OWt5QTd1TlNXN2pmcWlVMEtEbHFfSk9oc0dIZW9VVk43ZTRTeWkyYWZ2SUtTZkg1SFczMGpocEY2Wm1OamREZnpHZmxTcFN6eHprRUZsQnQtZllmZXJxSTdyVFNJel80NUdFbDNmR2kxaExOZGJMSGY5WDhKdU5wMA",
       "publishedAt": "2026-11-25T13:00:06Z",
@@ -702,6 +773,16 @@
       "title": "Black Sea wheat prices in Romania and Bulgaria reach €289/ton FOB",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY01ZcjRPQjhMLXBwNG1jZXFuSEdPVTYtRWFLeEFEdzh0YlFsbE04ZnpfelpkenpLVkJZLTE4b2VTLThsYWQwcGs0aWxrb01UaXhMWExvdmQyVEFRdEFWdElVUklrN1ZXLW53RVNUSnI2TmpBTFdjeUhkRERNODF3M3REdE9wVFRUajhyZll5Z09HZ3doRXV6WXREdERIb1BhTUdr",
       "publishedAt": "2026-11-25T08:02:30Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "UN calls for opening a grain corridor in the Black Sea",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjh0bF9XbV9vMVprRDNqM2N2ZGVMRVVUbWRRdmxacG9lSk16b3JqYldiOGdtLTNweWgwZHpsb0VRWFZFenduQmJOQUxGRUJEOTFwOWZMNzRDa2tHYnJZbkQxdDgwVVFRUlZLWWN6d1BlRVFzSU1Ub2g0TDY1SXFHeFQtTjZsVnhZLVhkeXVDOHg0ck1W",
+      "publishedAt": "2026-11-25T06:06:08Z",
       "source": "UkrAgroConsult",
       "topics": [
         "shipping"
@@ -1071,16 +1152,6 @@
       "via": "google"
     },
     {
-      "title": "Canadian dollar falls for 10th straight session as oil slides",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGxKSDUwUzVISjNFazZQdXYySkdiVzlRWlkxT0t6Z2toY2lxNjQ4bkVHQmYwcDhreHc3bk11eWFySGRqMUtaZkxndm9HelJrQS1EalFfT1ZRYlZ6Vk1zOGJqREwteVpvck1wai1DRklkNFBTSDNtaWdBYmZzRjJBNUVtVUk3bXpBeDhwbXRBejBLUUJJN0tFcXU5VGR4N1dJT1Nr",
-      "publishedAt": "2026-11-23T18:27:43Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Drone-Hit Russian Cargo Ship Leaves Finnish Waters Despite Sanctions Hold",
       "url": "https://gcaptain.com/drone-hit-russian-cargo-ship-leaves-finnish-waters-despite-sanctions-hold/",
       "publishedAt": "2026-11-23T16:01:55Z",
@@ -1303,16 +1374,6 @@
       "via": "rss"
     },
     {
-      "title": "AI Selloff Boosts Haven Demand for Yen, Franc as Dollar Slips",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMGVIODlldlpGNjhfeGJZQk1jNjEtN0dINDFYNTREQ2hkNmJ2eDd5YmxoTmZsakdfUnhJRnhVUDRYbjF2YmdiZllpTUUwZUUyendZOG5HZFVtQXR1RlRZeFRPeTZfTHJHNjBvWXZHaUszbndhcmNydlBERVdneEdFS1NMa0wxbkVSbWJCTk5fQzBJVnVUaDVrandpek53V3VYWEFwSXpBdkRyRE1PSXNWcA",
-      "publishedAt": "2026-11-20T21:40:24Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Iran War Oil Premium Evaporates as Global Crude Supplies Surge",
       "url": "https://gcaptain.com/iran-war-oil-premium-evaporates-as-global-crude-supplies-surge/",
       "publishedAt": "2026-11-20T19:35:22Z",
@@ -1393,26 +1454,6 @@
       "via": "google"
     },
     {
-      "title": "UK calls for restoration of safe grain exports through the Black Sea",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEhETDNFeXF0OVhZS1F5VzJXRC16VUJjOWFHRzBYQWhmc21jMXB1TXZsYWFjRU5vN2U5VG95ZWRXVTQtbFc2ZlJwZEdsbTJaNFI4NWotazRZNmQ1M2tWX2tXMWk4RXJzTG5IQjBCTGRBNFY3V2pydkZHbWYtU0stS2d3bUkyb2psZ1dzeVROU3BhNllWdHpZWDkyMWN3SlZvbUg0azctQQ",
-      "publishedAt": "2026-11-20T08:36:59Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Indonesia could cut palm oil exports by 4.4 mln tons in 2026/27",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmlVQTF4Y1F2WmpoczlEWl9MR2ZlZWotbDFLaGlHY2pDd1JlRVRJVmZVZ2ViQlRfbFVXMlY5a1VhSFNOc0tzR2ZtanpyUjY1dzJiX2tpU1dYSnRlZDVES194V0JuNTM3SnZTQ1pnb2RWd2JjaGhtUEFndTh2dDRVSGRFc3JyUzlpSHB4VWdYMjN1ejVqaFo1ZFRRcExKY2pM",
-      "publishedAt": "2026-11-20T08:14:55Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Poised for 3rd Weekly Drop Amid Supply Overhang",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45MlZmaUY5dHJiOGFjLTU0NjlkbjNVOW5XQ2JpTWJ0ZmxUX09QMlhFdHg3LWl5cTBLc1hnRDNHeHY2ZHdKZzVNckZHN0tILXBHTHpFXzk0bU55VjFTeDh1WUlKV0dGYjFXYTJn",
       "publishedAt": "2026-11-20T04:03:27Z",
@@ -1462,47 +1503,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Egypt seeks alternatives to Black Sea wheat and plans to buy 200 thsd tons from Poland",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQU12OVFIVm5RcXo5N281cmVZV3dBYlMwb2VObzFzeGt4enkzMnFUeklfLUhnUjZOYUVQeVZYQWlnaGhwcklyVVhSSVB0bWJmN3MySTd1aEZLVi1hak1XbEZMelNyaDkzeWE1SzBZeEE4RE92MDVpcjkzYWFjMUJRSHUzX181SGtVa1FJaG9HZW9qRGN0WVNROEljeTc1NWgwd2MycU9xakFlSWtQelJvWUVhNXVSNUZ6WU1LTjkwcw",
-      "publishedAt": "2026-11-19T14:25:27Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Malaysian palm oil prices fall amid high inventories in China",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVBoM1ZFcy1UQ3VTc3otakZnZEItYW1qenRqY3JuRDM2NTJSaEJhNF9RN1c1S19iVGs2c1dINm81ZGs2dnlFUU1QeUQ4dS16SWJGQnN6VGJrdlVJcVh6cGluNDREalNWWVFTbGNyR0ktR3RpcDFqUllSTzJyMHd4ZksxMmpyVkVNV1lTVlNPS0x4SzFnRVhQUy1Ha1lOQQ",
-      "publishedAt": "2026-11-19T12:33:08Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Tunisia boosts olive oil exports by 47%, but average prices decline",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0pYLXNMNDlwV19EbUFZWDRZQk55Rzk3SEYzRWY0OUtaSTBvMmlkbW95YVlqUUZaRTFSSy1tX1BLdnVybEtrVzg1VXZidWxlbDRxTjVjUGo0VjczRDE2a3RtTW1VQjlXdTNQS3ZrYjEyZi1OemlEUlBKRFBxSjJ6QkVIVVQwSFdhZVd3YWZwcVlvSTM0bVh0SGY3OXlUNGV4aXRR",
-      "publishedAt": "2026-11-19T10:23:43Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "US biofuel industry to overtake food sector in soybean oil consumption for the first time",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFZXdm1aRUlBbElaNzVPOFhRU29TNDZyXzM4ckdISER0a0pPQm1lQ1lZYm9HdVEtVjYzNzh6a2tBUldSRHYzdWo2bWw2Wkl5YkJZQ19kRkw2Nkk1SUxOVk9VVEhrY2RGbHlLYmJNbnRZdWJaMHFDalFpZlVidDhvNzhCaWp2Z1JVZ3E3ZTlBR1d0UXhfRG5OdzBoNXJDdVBGNG85S2lZXzU4MHpTcmxoTkNhbnFETFY0dWVvOU5VcDJmYVE",
-      "publishedAt": "2026-11-19T09:01:29Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "biofuels",
-        "oils"
-      ],
-      "via": "google"
     },
     {
       "title": "Net oil exports per region in the Stated Policies Scenario and the Low Hormuz Case, 2025-2035",
