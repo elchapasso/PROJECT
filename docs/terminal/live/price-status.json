@@ -1,37 +1,37 @@
 {
  "schema": 1,
- "checkedAt": "2026-11-27T23:44:38Z",
+ "checkedAt": "2026-11-29T02:12:27Z",
  "dataChangedAt": "2026-11-27T23:44:38Z",
- "today": "2026-11-27",
+ "today": "2026-11-29",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 2.6,
-   "lastSuccess": "2026-11-27T23:44:38Z"
+   "seconds": 3.4,
+   "lastSuccess": "2026-11-29T02:12:27Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.8,
-   "lastSuccess": "2026-11-27T23:44:38Z"
+   "seconds": 2.0,
+   "lastSuccess": "2026-11-29T02:12:27Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 3.3,
-   "lastSuccess": "2026-11-27T23:44:38Z"
+   "seconds": 5.6,
+   "lastSuccess": "2026-11-29T02:12:27Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.5,
-   "lastSuccess": "2026-11-27T23:44:38Z"
+   "seconds": 0.6,
+   "lastSuccess": "2026-11-29T02:12:27Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": false,
-   "seconds": 10.6,
+   "seconds": 10.8,
    "error": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xls : <urlopen error [Errno 104] Connection reset by peer>",
    "failingSince": "2026-11-26T03:37:47Z",
    "lastSuccess": "2026-11-25T23:47:56Z"
@@ -39,21 +39,16 @@
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 15.7,
-   "lastSuccess": "2026-11-27T23:44:38Z"
+   "seconds": 119.2,
+   "lastSuccess": "2026-11-29T02:12:27Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-11-27",
-     1166
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -64,13 +59,8 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-11-27",
-     421
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -81,13 +71,8 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-11-27",
-     493
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -98,13 +83,8 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-11-27",
-     1319
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -115,13 +95,8 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-11-27",
-     193
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -132,13 +107,8 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-11-27",
-     587
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
