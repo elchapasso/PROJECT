@@ -1,10 +1,40 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-29T10:57:45Z",
-  "collectedAt": "2026-11-29T10:57:45Z",
+  "checkedAt": "2026-11-29T19:31:54Z",
+  "collectedAt": "2026-11-29T19:31:54Z",
   "articles": [
     {
-      "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
+      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync",
+      "publishedAt": "2026-11-29T17:26:56Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
+      "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
+      "publishedAt": "2026-11-29T15:08:11Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEdtT0xObEZ3Qk8zRmU1RmlESHZtdE9xQXI5SXRJaFBVcUtlQ3FqdFJaejVfSnRia0tleHdyZ3ZVdDktY19fZVV4R1ZnYnBWdjBWMUloUmFQMWJ1Z3FkTkszbGVtcnBzWHJZNGw4RGZKSGgwNW5NeGdsUVd2TkNSNWVmLUZoM0dObmN6SnZlMkNiNVdxUnNBOV96T29zUEpJM1lLSVNicjlCU1A5TGNMN0NwOA",
+      "publishedAt": "2026-11-29T12:04:05Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
       "publishedAt": "2026-11-29T09:43:48Z",
       "source": "Bloomberg",
@@ -12,16 +42,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync",
-      "publishedAt": "2026-11-29T08:28:33Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
@@ -1294,16 +1314,6 @@
       "via": "rss"
     },
     {
-      "title": "Bond Market’s Go-To Trade for Fed Hikes Roiled by Stocks Retreat",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-22/bond-market-s-go-to-trade-for-fed-hikes-roiled-by-stocks-retreat",
-      "publishedAt": "2026-11-22T20:00:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Argentina increases sunseed exports to EU nearly 42-fold",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlBWRzU5eTZwUmQtTUtaUGMydWd5bXdaZlc0dnlXMDRoQkstZzBCU2tQbU9wNVBuNTFaOTRLYUhENEtucWdycnBYWTNZaG04MEY0U0RJc1lJZzlmTXFRdjNRd1hmdnJsX1FhUEk0RDdJbHhhQkIyM1ZkaFR5Nm55d3hWdUprSTd6RmdMSmdzZEFoUVhPeVg4",
       "publishedAt": "2026-11-22T05:43:16Z",
@@ -1722,16 +1732,6 @@
       "source": "The New York Times",
       "topics": [
         "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Armed Skiff Approaches Tanker Far Out in Arabian Sea",
-      "url": "https://gcaptain.com/armed-skiff-approaches-tanker-far-out-in-arabian-sea/",
-      "publishedAt": "2026-11-16T19:05:57Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
       ],
       "via": "rss"
     },
