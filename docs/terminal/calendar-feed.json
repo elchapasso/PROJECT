@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-11-29",
  "forexWeekEnd": "2026-12-05",
- "forexCheckedAt": "2026-11-30T00:26:38+00:00",
+ "forexCheckedAt": "2026-11-30T11:51:38+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -548,15 +548,6 @@
    "period": ""
   },
   {
-   "id": "bcba-2026-10-15",
-   "kind": "bcba",
-   "date": "2026-10-15",
-   "at": "",
-   "url": "https://www.bolsadecereales.com/estimaciones-informes",
-   "status": "usual",
-   "period": ""
-  },
-  {
    "id": "conab-2026-10-15",
    "kind": "conab",
    "date": "2026-10-15",
@@ -573,15 +564,6 @@
    "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
    "status": "official",
    "period": "2026-09"
-  },
-  {
-   "id": "fas-export-sales-2026-10-16",
-   "kind": "fas-export-sales",
-   "date": "2026-10-16",
-   "at": "2026-10-16T08:30:00-04:00",
-   "url": "https://www.fas.usda.gov/programs/export-sales-reporting-program",
-   "status": "rule",
-   "period": "Semaine close le 08/10"
   },
   {
    "id": "usda-inspections-2026-10-19",
@@ -1988,6 +1970,24 @@
    "period": ""
   },
   {
+   "id": "bcba-2027-04-29",
+   "kind": "bcba",
+   "date": "2027-04-29",
+   "at": "",
+   "url": "https://www.bolsadecereales.com/estimaciones-informes",
+   "status": "usual",
+   "period": ""
+  },
+  {
+   "id": "fas-export-sales-2027-04-29",
+   "kind": "fas-export-sales",
+   "date": "2027-04-29",
+   "at": "2027-04-29T08:30:00-04:00",
+   "url": "https://www.fas.usda.gov/programs/export-sales-reporting-program",
+   "status": "rule",
+   "period": "Semaine close le 22/04"
+  },
+  {
    "id": "wasde-2027-05-12",
    "kind": "wasde",
    "date": "2027-05-12",
@@ -2060,7 +2060,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-11-30T00:26:38+00:00",
+ "reportsCheckedAt": "2026-11-30T11:51:38+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2441,7 +2441,7 @@
    ]
   }
  },
- "latestCheckedAt": "2026-11-30T00:26:38+00:00",
+ "latestCheckedAt": "2026-11-30T11:51:38+00:00",
  "failingSince": {
   "CONAB": "2026-11-30T00:26:38+00:00",
   "ANEC": "2026-11-17T23:33:34+00:00",
