@@ -1,8 +1,138 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-30T01:36:07Z",
-  "collectedAt": "2026-11-30T01:36:07Z",
+  "checkedAt": "2026-11-30T10:34:55Z",
+  "collectedAt": "2026-11-30T10:34:55Z",
   "articles": [
+    {
+      "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles",
+      "publishedAt": "2026-11-30T10:15:10Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "International energy trader BGN enters the global grain and oilseed market",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQS05cFJMOUo1bmF3QWRIYUV5M1h2LWRwa0lUX3pwTkVsN3RYdlB5d1R1TGt5dF9RZ0ZqOElOR0trYl9nMVgyUGFmMTZZVXdpVWJvTlFDb2JoX3huYjh2OEJXVlJjdVAyeFV6U2JDalA4SWE0MS0zNjFhTVdKeWNZTmFVOGtuWjJRRWl5SGpmMEoxeHB3anVJZ0ZiWmxDTDd0Z3hFd2VhUjdFMHNlNWs0",
+      "publishedAt": "2026-11-30T08:38:54Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Indonesia faces weak palm oil demand despite tight supply",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXlEZWVDcldZdDVBNmNHOEFvRHpCOGVxdUd5cENXQVB3c0JSUWJoVkZpV2wyZVI3b0w5cFk3anB3Z2NUT1ROX29sZHZZVUtZSmZicVA0Y05hTkp2eTQyaFJVd3Q2Y1JFY3p2UmRsVlE4al9oVW1fUlhReTBoNU02alMxcjh3aFlHS25JNHpkNVNWS1FUSnY3Sw",
+      "publishedAt": "2026-11-30T07:58:48Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Argentina increases soybean meal exports to the EU amid Black Sea supply disruptions",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdFlHWGhPWWJRWGo4MlZpeE5vU0RUZW9Tb0tZQ3Bfa3ZXaE5iRDA1d0VxMkNTMFUwXzFtTHZnS0VlMFNkRUo0dGZBd1ktR2hRWXNZdWtuSXc1anl6U1lRY2Z6bndqVUNSczhweXFKMVh5TEZRVVBQai02dXV4blZJdnFlNzhkS25zRktPdlBFQ0hnbTZnVFpxbEhmbGNCT0NvU2l6OGFxWmJCVkRSS25URW5NS19RTmxIRzN6Yw",
+      "publishedAt": "2026-11-30T07:40:47Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Global seaborne wheat exports decline by 26% amid Black Sea supply disruptions",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUlwUFNVcU9RQ19VVTNiNnVQTVpxczhrZGhSYmdidW9td2k4Zm5fZHVxbXFmbk9jUXJGWnB5RC1GbURsdmRNRVdEazVqLWZXcEJnUkd1YXlHUFZadzZfVjRZRlY0T1F4Ynhac05sMVpzVzR5RWg3WFdFREVoWFNtcm0wYVF1QW1rem8wbDhXdWNEbEl2eHM2T0g3dm56TktxZ1lPNnpSX1Q1Q2lkNGY3YU8wYw",
+      "publishedAt": "2026-11-30T07:40:46Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Wheat Rises as Black Sea Shipping Risks Intensify",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OSjJ1ZVF6VHhzNmd4eVJZRlJNUVJuSkFibTRhVGRtU1RoRGpRM0xHdW1GdlZ5UHNOd2lFTHdUYTJRcWJzU2trU05DSEF4QmphMXY5Xy1weThpeThGMjkyVS1EeF9Idlk",
+      "publishedAt": "2026-11-30T06:40:48Z",
+      "source": "Trading Economics",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Ampol Hits Pause on Australia’s Largest Green Fuel Refinery Plan",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFBUaGhwLUxjc3JySFNxV0phblRla2JuQVAyX0d1Ri03cUpGVERpYzFYeTA0VnFwYUxucVRxVVNlNUdLZFl5Y0x1dGVWNVZUanE2c2d6R3ZDcDRiRS1rRHNaX1NIUy1aanU1ckMxYldzbHFTbHVGbUtEVWtyTXdzMWxtakNPbnAyUFFFTGQ5YWNGdVNTWmYyVXI3MHFtWUlYdDFmV2pJam5UeWVXT2N4cWJOTTU4dw",
+      "publishedAt": "2026-11-30T05:57:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTkdmQnRGV0xpYUp4a1hBd0VGaHYyT3hNY1hMSk8xM3BYaUp0aURuVzBmVDhFVURKNHlwVWZ2Z0Y4eURDRFpkTnpmSnRfMUt1NnRJQ0U0VFZmbFQ5bUdoYXZHMXplYTZKVVNfVUZDUzE4bnN4RElwSzZ5UFA2ZzlRME9DanhOaUg2eDRpcTY5YnVkMWFaOXNZeFRCZkRoTTNBVFNTQ1ZxTzgxcmdyTW5BZQ",
+      "publishedAt": "2026-11-30T05:52:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDhPUExpWW1LenBzaGJlUlVpMVNaU0JjckR6QkUySXNFYVZMVVRpUW5pMU0wZWctMHdiaUJFVFBUNkJBUWl6UURVaU9XMGEyTVprWTZRS2RwdUlwRnc1Xy10U2xqUklHYnYzUldzVldEeFMyQ2VHVi1JTUw2UkoxQ09lQXhkR195UFhoOVhCU3hLOWxfVjU3SXdTOHZ6UUV3eWpTQmhIUmQ5c3JibEpORWhNSQ",
+      "publishedAt": "2026-11-30T04:31:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Palm Oil Set for Sharp Monthly Decline on Weak Exports, High Stocks",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1SWpoTDh5T3dBS3NSRmRTVnlIdW5HbmV4MlRWRk5OQ2J1eng3OVRfRDNwYTctM1Y5bktwSVVBMk5GMzlYZHFoZk1mOThqTEVJeUIyTDZ3aUZDVW5IZXNzMHRURDJtQWRmNGpR",
+      "publishedAt": "2026-11-30T04:14:48Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Dollar Strengthens on Hawkish Fed Bets",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzYmdnRGd0Y0RDakNlbHpwOGJPY2hUZVQtVzk1VGJkMl80T09NbGRpQklfOEltRXdlR2xGeUZVOHFWYTViUVVyYVlxS0hQS1NURzVCWUlJYWI1NVNWQTZQX2Z0NEZQTm5yREhHeFJPb2g",
+      "publishedAt": "2026-11-30T02:49:15Z",
+      "source": "Trading Economics",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Brent Set for Sharp Monthly Decline",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbWpVbnNvNGVJVGp5czZaSU9zSkY2MXVFM29NMzlNakJINGxtYWdjNEJlOGw2cDBCWUMtWWNpT1g4WnpQaENTMXVzT0UtNW4zU0F2Mk01M1RjaHktSWhFRXhxUU5jcmU3SlVPNWlETVNxWEkw",
+      "publishedAt": "2026-11-29T23:50:42Z",
+      "source": "Trading Economics",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0",
+      "publishedAt": "2026-11-29T23:27:00Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
     {
       "title": "Latest Oil Market News and Analysis for Nov. 30",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
@@ -185,12 +315,32 @@
       "via": "google"
     },
     {
+      "title": "Bulgaria increases Ukrainian sunseed imports despite logistical challenges",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ0RmX0d6NDBpLV9PRW5xNlU4TmRFWHBUcm5uSWoyNVpNZDRHWlg1MTZDQmJOaG9TUjFWQWxuMk5YMjZGeFlrbmQ5Umk5NURqb3BycWI4ZndnUklNTm1fNm5XSFdLUElwMlJhWjg1cWZUOWY4Ql9SMG9CRVJVT1JlWWUyWGY5LWdPWmhvWFNRSW5CUGF6a2FfX19WMFdvUU1uZUdDU1JPODRCNnhzSERB",
+      "publishedAt": "2026-11-27T14:30:26Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Egypt increases soybean oil supplies to the EU eightfold amid declining Ukrainian exports",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2VOTGpTNlN0ZkpMRDRIa1hYdzBSaVoybkdkbkQ5R0JVdW44UDFYdzZ5QjhSTjVEdkVqYWxIbUFCc2VITzMteldraWRuRGMwODBmNkpCM3UzNUl1anZ0eGNCbWxVRnlUVjFLcVFTWU1lT2s1OWEwdE1ScTZiNVk3WWdwTE8yYk9DYThudUU1dVRRRnNrYllybzVucWNIbHE2ZUdNMjRoV1pwUFB0U2l4dmp0LW1CZEluS0dUSHpYZEhfZDQ",
       "publishedAt": "2026-11-27T14:30:26Z",
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "EU may impose antidumping duties on aviation biofuel from China and Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHFwRmI4bVFEbWlRZk1YQUVuU2pLeDVDU0tWWkZCX3hBYVZHS0FLMHc0M3kzY184dEVHeHo0azJVNGpSUmVoaVR3YzBna241UVg4NTNMVXU2RWZ3c0VjUnpVbktQRk4yc3g2ejZxWGlBa0pjLTEwYVJtdHhtajJyX251VG5ud3Fna0FidUNQMnBYNzhVbHBJaTBJRDVqSFVmRHdscWs0c1V5LUZGa0xXNW9VNA",
+      "publishedAt": "2026-11-27T12:39:07Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "biofuels"
       ],
       "via": "google"
     },
@@ -1071,6 +1221,16 @@
       "via": "rss"
     },
     {
+      "title": "Ukrainian sunflower oil leads the vegetable oils market with a 6.5% price increase",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXBFTG40R2wxc00zcEpBb21sZWNra3E3RzJCQjlnX3ZudEY2bVgweHRyX0F3N2RBQmYzelBHbUpUWjJ4akJWWUh0UXQwS0o0bE1xcmU4b1RkTlZWeUVpZEdlRjBUendTTGNkNTd6LWVoZnZSaTJBRWdlaVBpbFB0Z2F0QkRJYzE0UWlsNXM3ZTY1YktaOW5pUzR2UjJqZndweEdNSHFQZTV6dV85U2VfLVhyU2hUMy1R",
+      "publishedAt": "2026-11-24T12:32:45Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
       "title": "UK targets Houthis with new sanctions",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObG8tNFNwdUhidVlhTVFUWHV2TWFqTlV2aWFsMzlpQVpsVm42R1M4UHFzX1pEQ2NxeG1FcXNod0xrdjh2RzhmTGFRVFM1RTZQM3B4M3pzejNfbWc1c0R2MGNMRnNWbE10bC1HOGdsX1FpMzE3QnJQaV9mRmRTcUk2a0xMWmd2dw",
       "publishedAt": "2026-11-24T12:04:56Z",
@@ -1122,16 +1282,6 @@
       "via": "google"
     },
     {
-      "title": "China Stockpiles Soyoil as Domestic Prices Hit Three-Month Low",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdTZqLVdEX3lRSjROTjUtRDB3RVFCbjlCcENpUzNHSGtFQXZxa1hKaXhRSTUwNXBKSzhfOFByR3NTMVo4RTFETndSX1dGY1FWb0hDMHZ4NnVVTXlvRmFnVEQyZzUtTUlfU1JHOUg4YjRwTnB4SzFIWUpUck1Vc3htWEtlS01teHNzMGY3WlF3STJzMVVEeHg4TUtQZlBXOWJ4NFdWUnVaQzhnbE5ZYUJoams5WQ",
-      "publishedAt": "2026-11-24T03:55:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Weakness Persists Amid Bearish Fundamentals",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDSTFVX2hqMXJ6N3RnWnhSX2VQZ29vYzREN21Mb1NOaUxSSTRJNEtkekNVcGJaRVVUcXNKeXdqY2lEbHFoeTVnTFBTZko5ZHdFN0RCTGd4WEZoa2poZ1JxSFR5V3R2VWFhblc0",
       "publishedAt": "2026-11-24T03:44:57Z",
@@ -1140,26 +1290,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Petrobras Makes $470 Million Ethanol Bet in Brazil With Neomille Stake",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-24/petrobras-makes-470-million-ethanol-bet-in-brazil-with-neomille-stake",
-      "publishedAt": "2026-11-24T00:08:20Z",
-      "source": "Bloomberg",
-      "topics": [
-        "biofuels"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Nov. 24",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-23/latest-oil-market-news-and-analysis-for-nov-24",
-      "publishedAt": "2026-11-23T23:04:12Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Yankees sign Brent Suter, deepening bullpen with Adrian Morejon still on market: Source - The Athletic",
@@ -1178,16 +1308,6 @@
       "source": "gCaptain",
       "topics": [
         "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Zelenskiy says intelligence shows Russia planning new strikes on Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUEtCdFptTFlUZFVRQTdNbV9MZTBUM1AwRXFBVlptR2RoZ0h4S1RVUEgtVTJLSzhTTVBVZVRSU1YxMlhVQzBNZEh2MmM1UlI2MUNLQ3kzN2JpY1I5dERzQlBoc1hHel9QaU9qOWltdEdScE96OHJfUXVkX1ZLaXpJVDdDSUoxX0ZkMXBVMUFwaTUtMzlYQUVPSUgxLWZSQ0pXSzZmUExIWERRNi10X1JFaw",
-      "publishedAt": "2026-11-23T21:03:00Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
       ],
       "via": "google"
     },
@@ -1252,16 +1372,6 @@
       "via": "rss"
     },
     {
-      "title": "Gold Rebounds as Traders Pare Bets on Near-Term Fed Rate Hikes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVy1Pa3puQ1RUS0xLT3pTdTBrdUc0Q0J4TkFqMW81cXpOdUpQSU9LV2wtNlJIS19wOG9uMEVEUlZkZUNIQXJBcXdNeWdaV0JiXzF4WGluNWtSaVU4T09reFVtYkc0dXJOZkFLXzFMUGNzOVl1SHRVaG5PR3dvVnpwR3VTbGJibEloRHVzcjQxYWc5UWxZdWR5OWdmdGE5UTh0c1NSRF9vc09YUk1aVHNFNmFVZw",
-      "publishedAt": "2026-11-23T11:53:55Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Oilseed processing plant shutdowns and export duty increase losses for Ukrainian sunseed growers",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTnFfOThkLVBUb2ZBTlNmOExoLTZDWjhyYlhVQWQycVgzb3kxYTU1OWQyb1RRRS1BUUJvRThFSldnT0dRcWtlaVNtNzZkdk1LMlFYV2l6TWRwdzhyVnV0M2phZlk5V2V0c1VWcnZiV2hZdC1FMy1UYTlTUFdCbktmd1JFVzNkaUZpRFhJRVdYZmxCYTltdmZ3bUNPN2cxblZIY1RnekJMTlprYVU2c1JxRkZWOF9RRHZnYmFxVEIxOExYLVhPdVlXYkZoV0duVG8",
       "publishedAt": "2026-11-23T10:03:28Z",
@@ -1283,41 +1393,10 @@
       "via": "google"
     },
     {
-      "title": "Indonesia’s biodiesel production to tighten palm oil supplies in 2027",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHZhMWtoRVAyUG81YURodzEyNGFNTk5qNmJuOENPNlhOSDk1Uk5pVFVDSTZIRy1rYWZ4UW5WbEFJQkNJY2pYZ2pGTzF2SXpfVWl0c2RvUldLNkxTTzU3RVIySXNjMGJydzRzVTdpWDdoTXJTam51TjBtYWs4c3hHeDN5TDFuMnhGZFJ3MTNwYjVsaEw5eVJLOER0NTh6Vi15Z0tUZUJOQQ",
-      "publishedAt": "2026-11-23T07:29:59Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "biofuels",
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Palm oil prices may rise to $1,094/t by late 2027",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXF0WlpxRzRDdG1Xd0E3NHpidDdiNXhkWFFoWjR2aEk1blMtbmE0bnpEUkQ5UFl4djN3S19MazVxbGFQNHhwZGV6YTE3WnBHMG8zTWR4akxOMnFCNHMydkxwQ1JIYWF4TGRnMXh4LWZVQVd1TzNXUFZ1TVY5bnhSbFhuY2ZiS01NV1pJ",
-      "publishedAt": "2026-11-23T06:07:30Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Hits 8-Month Low Amid Weak Demand and Ample Supply",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBacTFvTkVDejlXVlNtajhkSGx6QkgwTVlmWHFjY3hkTHJMdU9menEwYXNMN3puRC1wR3VzUUNDU015VU5ubkhJYW1aOUJJeU5uVm1YM3p5c3NVTkc2aEcyNmV3dG9ud2dmbFNn",
       "publishedAt": "2026-11-23T04:38:32Z",
       "source": "Trading Economics",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Argentina increases sunseed exports to EU nearly 42-fold",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlBWRzU5eTZwUmQtTUtaUGMydWd5bXdaZlc0dnlXMDRoQkstZzBCU2tQbU9wNVBuNTFaOTRLYUhENEtucWdycnBYWTNZaG04MEY0U0RJc1lJZzlmTXFRdjNRd1hmdnJsX1FhUEk0RDdJbHhhQkIyM1ZkaFR5Nm55d3hWdUprSTd6RmdMSmdzZEFoUVhPeVg4",
-      "publishedAt": "2026-11-22T05:43:16Z",
-      "source": "UkrAgroConsult",
       "topics": [
         "oils"
       ],
@@ -1340,36 +1419,6 @@
       "source": "UKMTO",
       "topics": [
         "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Global olive oil production could reach record 3.7 mln tons",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0Zab1VyMnNhN0JfTF92M2dEZUhoZURoVkRYUG8tYmZVT280NlFiMFBTOE9ONXJUR2UyZU40MFEtUGFwR0V6NlZkV1UtdFdGa21MTng5MkN6eUk0Nk5rUGs5TDM5aEpXNUJUQ20xanVLQVktYjhHNk9tOEZzRUc0SVhfMzBqMEw3d2d3MTd1aTE1bWV0bGhFSnpZUQ",
-      "publishedAt": "2026-11-21T06:25:08Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "EU wheat exports jump 45% amid Black Sea supply disruptions",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclBVSTVKN3I3N3A3XzdFbHJWU1o3MFpKYzkwRG80WTBKUHhmR3VLUGxoN1AxNnhLc0llSEZBZERhNmFZMmhsZVBIZlplWC1CMFVXVkF6R0ltLUM5aF9iRnBXeTdUeUdudnpGaGtGUmZzSWEzMmk4bDFqbk1NYk5xanJZSUF5aHp4cjZXRmlyeHZBRl94MXFGV05B",
-      "publishedAt": "2026-11-21T06:05:03Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Malaysia investigates possible falsification of palm oil origin for export",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEVpa190RGk2MHVuelF1ejV3RFd1MmhCQWNWLWZaTXBOY2tFdEVZVzR4dUJFNkdGRDA2RjM0V3N6WWtaMzBXd09tWkV5YzJYenlyU3MzUEFZVThwaTU2eUtBR0FQYXA0UXF6OW1sUzNXcF9KZjVrT2ZmWlJwcXJWaFRRR1ROUFhuUnliUncycmV2QmJGSDBzNk1XMS04N3I1QU1GRVAyUkZqa01FTGNj",
-      "publishedAt": "2026-11-21T06:01:03Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
       ],
       "via": "google"
     },
@@ -1452,16 +1501,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Ukraine increases rapeseed oil exports to EU, accounting for over 83% of imports",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORzVtU1hBZlczZ1MySkc0cXlVazEwSkhOVUZ1UERCLThMdmtvcHE3NmhjUXpJVzktakF2Wk5RaWhoREJBREZXLWZKSE02c1ZPTExvMV9oRlFvcmZoSUhpODFWbU5jSGU5SlVtcE42TDlZbm16VGFMbWlrTVhxZ2xXMzdjbVFsakltbVdvdnZ6ZlRPbVptekZXMGl0akdNQkdjVXB2elJsYXJtNUh2VEsyU29xZmo",
-      "publishedAt": "2026-11-20T09:17:07Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
     },
     {
       "title": "Palm Oil Poised for 3rd Weekly Drop Amid Supply Overhang",
@@ -2079,26 +2118,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Palm Oil Hovers Near MYR 4,500 as Bearish Factors Weigh",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0RWZOVTBCRS14SVlPUXFFT2RqQVhRdVh4UUppbWVTaS1yQmpaNUswOVZmcmJOTEI2RUNIeFAwMXBvVmEzM3Jjai1QNkk3RzBtMHIxMG0wb3FLN1JxcldkZi1rOTRJclRacG1R",
-      "publishedAt": "2026-11-03T08:00:00Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 110 to JMIC Advisory Note: 01 March – 01 November 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYURxT1U3eS1weU43YUhSRWdDOFl4c3ZjUlUxV1hKLUJhZDY4MloyQnVvS3V4Ylh5dHlLMUQxRVR6WGlVcm9lZEJ5NVZXMXNHZFplODl1UUhNTTZCSlA3VXBIbnRkbWI3R0c3bnU2NVR5SF9qNUN3emhlMjlLSnBsNXM2Mm1mZFc5Z1lZdXBZTm0zZXcyT0lKWTZWdzBJNHdCMkxkYWpIX1JSZnhCNGZ6dE5vOTVMbEZTVnpn",
-      "publishedAt": "2026-10-31T07:00:00Z",
-      "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2148,7 +2167,7 @@
       "channels": [
         "google"
       ],
-      "articles": 32
+      "articles": 35
     },
     {
       "name": "EIA",
@@ -2185,7 +2204,7 @@
       "channels": [
         "google"
       ],
-      "articles": 10
+      "articles": 9
     },
     {
       "name": "Fed",
