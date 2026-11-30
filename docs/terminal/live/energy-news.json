@@ -1,13 +1,43 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-29T19:31:54Z",
-  "collectedAt": "2026-11-29T19:31:54Z",
+  "checkedAt": "2026-11-30T01:36:07Z",
+  "collectedAt": "2026-11-30T01:36:07Z",
   "articles": [
+    {
+      "title": "Latest Oil Market News and Analysis for Nov. 30",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+      "publishedAt": "2026-11-29T23:08:36Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnVXdVB0dnZadGNmV25uUFZFUWlURUJKcXAzRmJEU0cyRWczZVN5LWQ0cUZyWEljd3VZR3c1T1cwbTJmdGhQMEQ2alkzOVVTbkVrZmxMRnFRc01vM1M4d294d09Bek85cl9pQk1fNTQ3M1JUcm1hdkN5VEIzcFRRZng4eUJmd2FZcm5CR3Nvdks0T2hiRWdHQXA2di1rU0Q1S3JneUVaUkQ",
+      "publishedAt": "2026-11-29T19:21:11Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
     {
       "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync",
-      "publishedAt": "2026-11-29T17:26:56Z",
+      "publishedAt": "2026-11-29T19:13:52Z",
       "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "OPEC+ Extends Output Capacity Review Into 2027, Delegates Say",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEZFNFM0ZUtWT3VXUGdaQnZjSnI4X3BNZTVBWFhsaXpnSWgyRnhSRTBoYU5KOFFNbkQ3X2pycnBNSWQ1QnNHTm1CczVPMVZ3elVEMHc5WDFSSE92a0prX2hSNDJNZHlYbGw5X09pV05KZ0ZoWW9remwwUTdkS252ZW51VFlLcFpVNmlnc05yV0Z2MktKcmdWY3oxV0J1dTJFb3dWSjQzWjNmaVdBU0ZF",
+      "publishedAt": "2026-11-29T15:25:27Z",
+      "source": "Bloomberg",
       "topics": [
         "energy"
       ],
@@ -241,6 +271,16 @@
       "source": "Bloomberg",
       "topics": [
         "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHBtblZnbWZBQUo5LVNGb2sxQkpHOFdJTGI0YlozM0YxUGh0bnZkLWZOeWJrMFBoX0h3aGNkTEtCVVA3Zjg0WEpuYi1MdjBEa2dKVDg3Rk5yWFJCNEs1NDFnYTRrVmpJeVQ1Y1lMR0daaDItcWczSEhzT3VfVTRxVno4Zm9HVGdTN2RDT2NtYmk5NlZqTGJnekNMSTI5dERMY1dZaFpFUy1IM01aVUFjbzI3MDEteXFNS2FvaEhFLTJhZnBvRTVRbzln",
+      "publishedAt": "2026-11-27T06:11:25Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
       ],
       "via": "google"
     },
@@ -1162,16 +1202,6 @@
       "via": "rss"
     },
     {
-      "title": "US imposes sanctions on dozens linked to Iran's shadow banking networks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2NaMVlXcGRFQ3BpRFVieGtVRzR4bXFtTXRTRnpSV3JmNzY1REhheG5xNlV5MlptZ1lIM1BQWUhGcTBZNWpHckdxZG1kWUZoZUdxSnRneHJhVzBpUzg0ZGpXQ1lQblItbHg5WXpNUXBqbHpWZ0NqZzdQZEdhNTZKbDZXaHNydXhYM05hd2YtY1lvU0JkVnJBQ3diRVNDV210Z0pZdm5mRnMtUEk4TTNkOXNDMGpvbmpD",
-      "publishedAt": "2026-11-23T19:39:43Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Drone-Hit Russian Cargo Ship Leaves Finnish Waters Despite Sanctions Hold",
       "url": "https://gcaptain.com/drone-hit-russian-cargo-ship-leaves-finnish-waters-despite-sanctions-hold/",
       "publishedAt": "2026-11-23T16:01:55Z",
@@ -1264,32 +1294,12 @@
       "via": "google"
     },
     {
-      "title": "Trump Suggests Iran Strikes Will Resume Next Year If Talks Fail",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOWR5UVNLNmF5UFhzNHBwcWdjdGgydlZEWE9ZOF9DS0kwT1k2TkM2SzRNZTcxOThLVUp6Zmd5czJHek51WDIxMXVwTXM4SE55eUphZmhsQmhKZTlsZnlVVGFHOXE3QUxOT09pRVlMSWdSRVNFMjVJbXF3V2JuWmtsdVU2TlNpWUhfczNLZnVIajFkVXRmT1BEX2pSOG5wNEh4enRKQWlmWnVGUDZEcTFoOGJ0eENyRFRIZGVmMGhGamJaMl9PSzI0",
-      "publishedAt": "2026-11-23T06:55:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm oil prices may rise to $1,094/t by late 2027",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXF0WlpxRzRDdG1Xd0E3NHpidDdiNXhkWFFoWjR2aEk1blMtbmE0bnpEUkQ5UFl4djN3S19MazVxbGFQNHhwZGV6YTE3WnBHMG8zTWR4akxOMnFCNHMydkxwQ1JIYWF4TGRnMXh4LWZVQVd1TzNXUFZ1TVY5bnhSbFhuY2ZiS01NV1pJ",
       "publishedAt": "2026-11-23T06:07:30Z",
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Libya’s Oil Output Drops as Pipeline Shutdown Hits Biggest Field",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkcwd0ZPRVN2ODAwaGVRcWlqMlJCajhMWlZKcndMVnZRSW04bmtTd2Y4dW52RnhLbGpJdm1ZcXZvdDdWY1NJRlNERk93UVdSYldNYjItOUR2TGFzaTlXVHpRZUI0ZnBlcVdKUHNkOWN0OGpMMm5kZnBlMmR1U3M3VXpmR1FfOGs5Z1pWZXVmQXdBUV81bFNGU09hU2dBejBqdEd1NjBmQ25qb1lma09iOEJB",
-      "publishedAt": "2026-11-23T05:13:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -1302,16 +1312,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Nov. 23",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-22/latest-oil-market-news-and-analysis-for-nov-23",
-      "publishedAt": "2026-11-22T23:06:06Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Argentina increases sunseed exports to EU nearly 42-fold",
