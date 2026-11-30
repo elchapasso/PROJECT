@@ -1,8 +1,109 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-30T10:34:55Z",
-  "collectedAt": "2026-11-30T10:34:55Z",
+  "checkedAt": "2026-11-30T23:40:07Z",
+  "collectedAt": "2026-11-30T23:40:07Z",
   "articles": [
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 1",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
+      "publishedAt": "2026-11-30T23:01:29Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "50% export duty effectively keeps Russia’s entire sunseed crop on the domestic market",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUo0cDk0Qjl0LWkzNWFWdXVGVlRRMjhMVkZZQmJYZE96Nlp0M2hxblV6MmQxVUc5aDlmdTZfVVU1aHVCckwwUXAybmw5X0lxMWtZOVVkWlFYNHk2a29mTkc2NnpINHRuTGdjTFUtTDZMdUNXbV8xMExITkRSYnpRdExvUjFNZzVsZkFObUJJdTZVWjdQNkhnS0FDdERBYmo1cDZFYTNlZFhIQlNsMlgyd2Z1Ni1kbW1TM1Nn",
+      "publishedAt": "2026-11-30T20:48:32Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils",
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Oil Falls as OPEC Breakup Rumors Denied",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SWVhhS1VEQmRDSXlNV3diYWw2Q2VxSGM5LVQwT3g5ZzhGTFhpZXZ0RUYzNlFSRTdBZlR0TE5yczN5aEdLYXZfRmxwb09SZDRxM0VwdmJBLTBFYlVDVk1ZV3kxRVRNSXFUcWJwVw",
+      "publishedAt": "2026-11-30T20:18:35Z",
+      "source": "Trading Economics",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
+      "url": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
+      "publishedAt": "2026-11-30T19:09:13Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ",
+      "publishedAt": "2026-11-30T17:30:18Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+      "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
+      "publishedAt": "2026-11-30T16:42:32Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemZ0VjlObG5vbzU4Q1pndEJWeXp2RkJWNTVNekJaRmRFNi1wY0N6WE5kUFVMeDFKOVFzTEpLdHN1Tl83VGdjSnlGZWE2TUg1MXVWaExHVnhUZE1nN0Y2NGdiYmd4LU8yV2V1MmJtZV8wV1hNZkZaRmEwTVhqT05yam1nWk1qN1RJOE9nZ0V3Z2tuUW1QWjhyck1scndTWkZTUnZVUTR2d3ZRWGpncmVIN0NwcTB1UUFVU2o0eHplNA",
+      "publishedAt": "2026-11-30T15:49:32Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+      "publishedAt": "2026-11-30T15:48:08Z",
+      "source": "The New York Times",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "India cuts windfall tax on diesel and jet fuel exports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGYzOVZVLWdWa3FPc3VZVlJyOFQwNmlIVVVfM3NsWFRUTGNsSjBjcDdfclpjNDBHZDV0cWFLel9oWTUwbTNtLWl2QURRRFlLMjh4clJVdVRDSF9MV05jU2ZLOTdOTWlUcEVZallMeS1OOVNqOFJ4Wi1RWWZyUEIwZm5BYmdPa0hEa1B6OS1MWmp5RXNxbGZkbUs5dHJiYXNRMURPZ2cxVG4",
+      "publishedAt": "2026-11-30T15:29:26Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDhPUExpWW1LenBzaGJlUlVpMVNaU0JjckR6QkUySXNFYVZMVVRpUW5pMU0wZWctMHdiaUJFVFBUNkJBUWl6UURVaU9XMGEyTVprWTZRS2RwdUlwRnc1Xy10U2xqUklHYnYzUldzVldEeFMyQ2VHVi1JTUw2UkoxQ09lQXhkR195UFhoOVhCU3hLOWxfVjU3SXdTOHZ6UUV3eWpTQmhIUmQ5c3JibEpORWhNSQ",
+      "publishedAt": "2026-11-30T12:18:22Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles",
@@ -12,6 +113,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazNpbXFQZDdjNU5QTlp0bTY0QVR6V2I0YXF2YXBFQVlNS1R3QjdBOXI5WmVEcERIOFY3U1ZyZHFBNzNLeUU4bzhDMC1yYkJFY2RXdXFkMzRsbnRwbmJiVHhoQjZyOGljdHpyVm5uVWZvU0JOcF9pb3JlcENSa1FWaWxTTmdBS2JiVmdPMDh3ODVtVkRlNUd2cDZERmpNd2RLXzN4d2ZXUmJzTEIyam9ZZQ",
+      "publishedAt": "2026-11-30T09:10:30Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
     },
     {
       "title": "International energy trader BGN enters the global grain and oilseed market",
@@ -54,6 +165,16 @@
       "via": "google"
     },
     {
+      "title": "Japan petroleum group head says no big changes in 2027 Mideast oil contracts",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0w5M0tfbU1TQ3JSNGJDTVdCQmFRMXpLWFF3TFB5NXd2VWpFMDFnTkVRS3FxRUtvTEFEdF8yRWFQWHpkMFczdW5jcU9hLWFtcXVqMTREMlA5M183dkowc3NKMFVLWk5qbmgxVWFSN3hiUnd6R1M1d3JjZ0tYbTFJbHFvdXI0QlRXSFFmM1pZT1NFZk1aQXJEMFVld2pVRk1rQ0xyWk9OcVNpQ0ZFZlgyVHh6d19PeXNPbU9FZVU5THIxc1k",
+      "publishedAt": "2026-11-30T07:01:43Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Wheat Rises as Black Sea Shipping Risks Intensify",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OSjJ1ZVF6VHhzNmd4eVJZRlJNUVJuSkFibTRhVGRtU1RoRGpRM0xHdW1GdlZ5UHNOd2lFTHdUYTJRcWJzU2trU05DSEF4QmphMXY5Xy1weThpeThGMjkyVS1EeF9Idlk",
       "publishedAt": "2026-11-30T06:40:48Z",
@@ -80,16 +201,6 @@
       "source": "Bloomberg",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDhPUExpWW1LenBzaGJlUlVpMVNaU0JjckR6QkUySXNFYVZMVVRpUW5pMU0wZWctMHdiaUJFVFBUNkJBUWl6UURVaU9XMGEyTVprWTZRS2RwdUlwRnc1Xy10U2xqUklHYnYzUldzVldEeFMyQ2VHVi1JTUw2UkoxQ09lQXhkR195UFhoOVhCU3hLOWxfVjU3SXdTOHZ6UUV3eWpTQmhIUmQ5c3JibEpORWhNSQ",
-      "publishedAt": "2026-11-30T04:31:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
@@ -214,16 +325,6 @@
       "via": "rss"
     },
     {
-      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "publishedAt": "2026-11-28T20:20:42Z",
-      "source": "The New York Times",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Kernel posts $143 mln first-quarter loss amid declining grain and oil exports",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQU1jbTZwS3FqdDFJZFFjSEh5ZGJMTl81OGJFbUdlbW9uX3A0TFZnMEZOSWVacGgzNS0tM0o0bnl4WUJIZkZDanc0MU5BNV9ScVRHcUtJTFlYY2VjdFFhdmtGSFpKcm1WTWt3OTR0M0RISmJnc1N1MkpOV1VmQjVldUNKcVlyMU1MWTV3QTBFc093OUdaTVFkODJCaFdhbjM5VlM5V3dVSG9KVFVyU2dpdURB",
       "publishedAt": "2026-11-28T17:16:03Z",
@@ -285,6 +386,16 @@
       "via": "google"
     },
     {
+      "title": "Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdndaSmMtcnZ2OU41SkZNYnNtNlU5ZnRWTFlOamJLb0x6eHRhRHJuQkNMY1oybHlpOUFkRWdncURJcUc0eGZvM2JNZUc4SGdvZG0yeTJFY0llZWJUeGtMRzQxaHFZNmZ0OS1YWFloelk4eDBVenhkQlotREpzR2F1cFgxbkZaT18zRWtGbHd2aTZENWFDMmhKaU13WnpSQkhIaUZGTDZtMFkwa2ZxUjdpTkRfTXRZMkNUcW1FM3hn",
+      "publishedAt": "2026-11-27T16:37:43Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Brent Crude Trims Weekly Gains to Less than 3%",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iazBPY3V3ZW9hUHB1R1lsSkVOamRaRjVpVHU1Vy1WdWRCajFuZVBIWVNPdlRESHQwSzRJalBiRmJ3bzZkTkJxYlB3OE5XSFA3aEpKZlhSejlvcVkyVkFwMUs5ckVlanVSVUhmeXRpX0FRTzZT",
       "publishedAt": "2026-11-27T15:52:24Z",
@@ -305,7 +416,7 @@
       "via": "google"
     },
     {
-      "title": "Iraq Talking to OPEC About Its Production Ceiling, Minister Says",
+      "title": "Iraq Pushes OPEC for More Leeway as Group Heads Into Meeting",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlhOTmRNUnJnc20tNEFQN3FXY2NERWJWNGJWMllVd29jWktnRXVLNzJydFZvanE4OFRJX1NWSDkzMFBQTjgtendwelkyeFNHNGRCQW9FYkhkdHBKMlRwVjNyZkMzSXpadHJNNzhWZmhYM09nTHp4emhhWlJNOXRBd3MxVGxmeTdtNFduYVZWMUw1OE1sQlZPRmJ0czlyYm4tSXY3VXh6SG4wdkpnU1F4eUprTDk",
       "publishedAt": "2026-11-27T15:03:28Z",
       "source": "Bloomberg",
@@ -990,6 +1101,16 @@
       "via": "google"
     },
     {
+      "title": "Joint Maritime Information Center Update 117 to JMIC Advisory Note: 01 March – 26 November 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3o4ZkxSNlh0eUNfcE1VdkMwVjgtLXVkMmVjRGZDaGJBY0xWa2VCSDQ1T0dEZFc5NXk4VUhDRFdHZENWUHhTYXRLeFlkLUZ4ZDJnTklONE93YVMtYnhTTTJvSTNVUmVoR25jSGNaTHlabGhjVUR6U1l0QmRsVEtXYzZjR055SHc",
+      "publishedAt": "2026-11-25T08:00:00Z",
+      "source": "UKMTO",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "UN calls for opening a grain corridor in the Black Sea",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjh0bF9XbV9vMVprRDNqM2N2ZGVMRVVUbWRRdmxacG9lSk16b3JqYldiOGdtLTNweWgwZHpsb0VRWFZFenduQmJOQUxGRUJEOTFwOWZMNzRDa2tHYnJZbkQxdDgwVVFRUlZLWWN6d1BlRVFzSU1Ub2g0TDY1SXFHeFQtTjZsVnhZLVhkeXVDOHg0ck1W",
       "publishedAt": "2026-11-25T06:06:08Z",
@@ -1051,16 +1172,6 @@
       "via": "google"
     },
     {
-      "title": "US stocks slide as Nvidia rally fizzles out, dollar falls",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVGQ3cVhHXzJBLXEybDVWX21xeWcxbUVEOHA1ZV9IU0lacEM2a3dKbmFLSGk2Y1MwLXk0OVFzWV8yT1JNQ3FnX3hWNGxidEZvbDZwTl8tdjNoUDV6MU45ZnJSa3lSMnZJNXdwWk5VRUFOYzJlTk11TmZaS1hocXhPVUE4bw",
-      "publishedAt": "2026-11-24T23:33:16Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Latest Oil Market News and Analysis for Nov. 25",
       "url": "https://www.bloomberg.com/news/articles/2026-11-24/latest-oil-market-news-and-analysis-for-nov-25",
       "publishedAt": "2026-11-24T23:06:29Z",
@@ -1069,16 +1180,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "COMMENTARY: Middle East crude oil exports trend lower amid fake Iran stalemate",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzZpMHFTclFHbWV5MGFQbmJCOHhtaS02NUQyVmFmU09tZHVJRXZCeHRNWTFNQ0hVenFvQ1JnS2p0aHd0LVFjRE5KTi0tQkVZdElhcko2YXRmWnpkbGtkc0lJX0JjVGtXSE1TbWwyVklTcHVrSWNaTExxT1hYV3JEdG92Ny03TEFNWEJ0Q1hIY2lReVVlZHhkRS0zUUlkZkFiTHhiV0UwVF9RMVdxS2RlS1pseXBJQ3ZwaDBqak5zd29Hd3NGYW5nNUVfZERkR0pI",
-      "publishedAt": "2026-11-24T22:18:25Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "Canadian Dollar Gains Most Since August on BOC Inflation Warning",
@@ -1121,16 +1222,6 @@
       "via": "rss"
     },
     {
-      "title": "Iraq seeks higher oil output capacity estimate ahead of 2027 OPEC+ quota debate, sources say",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZDlBeGxKNEloWTJLaTdNQjFFSkQyZWx3VjBqMzNpQVFoMjF5c1BkaEpCYkNhV2NCZmNXN1hPM2ZHVzdJN2I2aUpLd0ZSSnhLd3JWOHJJVTEyWG1ZTDdhOXJvNGtybnRkMU9yMDlJWE44eVhFNGZjbTlwMDFwQURSLW94U21XS3VqUDFWWFAzM2FLV2ZXdTNPa3djTzBPbDl5WVBUeVdUSXdWVDh4eE5acHppbzdvTjVtbEZORkh2TVFkR1M1T1E",
-      "publishedAt": "2026-11-24T18:41:43Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Four More Ships Attacked as Iran Widens Hormuz Crackdown to Tugboats",
       "url": "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/",
       "publishedAt": "2026-11-24T18:19:57Z",
@@ -1147,16 +1238,6 @@
       "source": "Bloomberg",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Iran Adds Tugboats to Hormuz Blacklist as Pressure on Shipping Grows",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTDNSNndVNkJ1ZmxnQVNJUUhiYi1PRnEwU0gtY3hpM2dVcjJkaElablVWTVB3RTRjNTRjUnU2NnF4U2JkSTlwbTV4MkNhdUJ4a3g3akVhcWxEQm1XSjFhRURJTU5kU2FRUk1wOXVSWUhnSVJQTmUtdVN6SzJIemRsbGRQZjNoc0pMYXVodW5TRjktaUQyWUt2SExZV3Bfc1FBZURBNzNheGx6eHVxRGtuaXFCYklHUQ",
-      "publishedAt": "2026-11-24T17:54:34Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
@@ -1211,16 +1292,6 @@
       "via": "google"
     },
     {
-      "title": "The Oil Market Is Talking About a Surplus Again",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-11-24/the-oil-market-is-talking-about-a-surplus-again",
-      "publishedAt": "2026-11-24T12:38:42Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Ukrainian sunflower oil leads the vegetable oils market with a 6.5% price increase",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXBFTG40R2wxc00zcEpBb21sZWNra3E3RzJCQjlnX3ZudEY2bVgweHRyX0F3N2RBQmYzelBHbUpUWjJ4akJWWUh0UXQwS0o0bE1xcmU4b1RkTlZWeUVpZEdlRjBUendTTGNkNTd6LWVoZnZSaTJBRWdlaVBpbFB0Z2F0QkRJYzE0UWlsNXM3ZTY1YktaOW5pUzR2UjJqZndweEdNSHFQZTV6dV85U2VfLVhyU2hUMy1R",
       "publishedAt": "2026-11-24T12:32:45Z",
@@ -1231,40 +1302,10 @@
       "via": "google"
     },
     {
-      "title": "UK targets Houthis with new sanctions",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObG8tNFNwdUhidVlhTVFUWHV2TWFqTlV2aWFsMzlpQVpsVm42R1M4UHFzX1pEQ2NxeG1FcXNod0xrdjh2RzhmTGFRVFM1RTZQM3B4M3pzejNfbWc1c0R2MGNMRnNWbE10bC1HOGdsX1FpMzE3QnJQaV9mRmRTcUk2a0xMWmd2dw",
-      "publishedAt": "2026-11-24T12:04:56Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Grain vessel traffic through the Bosphorus falls 63% amid Black Sea attacks — UN",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUHJtR3d6YVQ2d2ZLM2FkYWpLeUh1bDlwQ25DV3lmYjZvUU1qamN3elFtaDVJWjJUTzVWZmJFUlc2MFQxcno1STgxbWpJWmRNSm95cEl1bmZJLUpKUW91VHR3NnFsTFRVZVJkZHhQbEpnZjV1ZDJQYTdWTXFXY0xhUENvR2xWNXFiTW13aFFwcHljTkxTSkF5Q25JcEd0dEdpeXU4VUpDaTRDWGhkSzJoeFRDYw",
       "publishedAt": "2026-11-24T08:39:45Z",
       "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Japan accelerates ICC funding as US sanctions threaten court",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVlqQzhUUnlVXy11enMtemVoQURZSDZ4cFZ4czFBM091NW9GWDZVUmE2dGg2V2xCeHhzS2JINGI3RDdJdGw5N0t5bThLWDNGTk5DUVk0bnZJeEZSYWZTRElIbTQ5dzVMb2NySUhHaVZEZTNPZks2eldrbmt4ckx4YWpXR3UzWnE4bWhmS3BRdE5SZDZlam5vbC1VQndoWnQtcjgzMnhZRzVaalQ1",
-      "publishedAt": "2026-11-24T08:15:28Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 117 to JMIC Advisory Note: 01 March – 26 November 2026",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3o4ZkxSNlh0eUNfcE1VdkMwVjgtLXVkMmVjRGZDaGJBY0xWa2VCSDQ1T0dEZFc5NXk4VUhDRFdHZENWUHhTYXRLeFlkLUZ4ZDJnTklONE93YVMtYnhTTTJvSTNVUmVoR25jSGNaTHlabGhjVUR6U1l0QmRsVEtXYzZjR055SHc",
-      "publishedAt": "2026-11-24T08:00:00Z",
-      "source": "UKMTO",
       "topics": [
         "shipping"
       ],
@@ -1379,16 +1420,6 @@
       "topics": [
         "oils",
         "policy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Palm oil prices fall 18% amid Malaysian supply glut",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHBIRmYxUjVqd2pjaERydmZBam43N1ZObU1QM1djVmNfLTJXQm83WDluc2VJdHVzcjVidzZQLWNaN1JVYnd5SGVLdVpPMEpLNnFLdlhVRlkwTzByNVJUanBRUDdKLVQzLU9BS29OdjJBNl9WU2pUcU03eUNXMVROaGZfelI0QlhhcG8tMWdMNA",
-      "publishedAt": "2026-11-23T09:55:26Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
       ],
       "via": "google"
     },
@@ -1745,26 +1776,6 @@
       "via": "google"
     },
     {
-      "title": "EU Targets Shadow Fleet Shipowners, Managers and Insurers in New Russia Sanctions",
-      "url": "https://gcaptain.com/eu-targets-shadow-fleet-shipowners-managers-and-insurers-in-new-russia-sanctions/",
-      "publishedAt": "2026-11-16T23:20:40Z",
-      "source": "gCaptain",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "UKMTO Reports Two Tanker Attacks in Strait of Hormuz",
-      "url": "https://gcaptain.com/ukmto-reports-two-tanker-attacks-in-strait-of-hormuz/",
-      "publishedAt": "2026-11-16T22:30:41Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Winter Nightmare Looms Early in Ukraine as Russia Strikes Relentlessly",
       "url": "https://www.nytimes.com/2026/11/16/world/europe/russia-ukraine-winter-campaign.html",
       "publishedAt": "2026-11-16T19:43:54Z",
@@ -2076,16 +2087,6 @@
       "source": "Trading Economics",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Palm Oil Hits Lowest Since June Amid Mounting Pressure",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aOUIwSjRSR211TVh1TTgtSUVCQlRVM2VDWnpLQ1lGUlVFc214bThxV3dZWjlCdW1kMHl3YTVpVEtHUmlOUVJNQUZYTnlWXzA0SE5Qd05PWTk5WGdCN05UWUpibXRZbldmVlZr",
-      "publishedAt": "2026-11-04T08:00:00Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
       ],
       "via": "google"
     },
