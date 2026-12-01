@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-11-29",
  "forexWeekEnd": "2026-12-05",
- "forexCheckedAt": "2026-11-30T11:51:38+00:00",
+ "forexCheckedAt": "2026-12-01T02:33:42+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -301,6 +301,15 @@
    "url": "https://www.forexfactory.com/calendar/370-us-bank-holiday"
   },
   {
+   "title": "Spanish Parliamentary Election",
+   "country": "EUR",
+   "date": "2026-11-29T06:15:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/632-sp-parliamentary-election"
+  },
+  {
    "title": "German Prelim CPI m/m",
    "country": "EUR",
    "date": "2026-11-30T02:29:00-05:00",
@@ -350,7 +359,7 @@
    "country": "USD",
    "date": "2026-12-01T10:00:00-05:00",
    "impact": "Medium",
-   "forecast": "55.2",
+   "forecast": "55.0",
    "previous": "55.5",
    "url": "https://www.forexfactory.com/calendar/252-us-ism-manufacturing-pmi"
   },
@@ -359,7 +368,7 @@
    "country": "USD",
    "date": "2026-12-01T10:00:00-05:00",
    "impact": "Medium",
-   "forecast": "7.49M",
+   "forecast": "7.44M",
    "previous": "7.52M",
    "url": "https://www.forexfactory.com/calendar/578-us-jolts-job-openings"
   },
@@ -404,7 +413,7 @@
    "country": "USD",
    "date": "2026-12-04T08:30:00-05:00",
    "impact": "High",
-   "forecast": "92K",
+   "forecast": "94K",
    "previous": "165K",
    "url": "https://www.forexfactory.com/calendar/66-us-non-farm-employment-change"
   },
@@ -422,7 +431,7 @@
    "country": "USD",
    "date": "2026-12-04T10:00:00-05:00",
    "impact": "Medium",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0",
    "url": "https://www.forexfactory.com/calendar/53-us-prelim-uom-consumer-sentiment"
   },
@@ -2060,7 +2069,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-11-30T11:51:38+00:00",
+ "reportsCheckedAt": "2026-12-01T02:33:42+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2338,8 +2347,8 @@
    ]
   },
   "usda-inspections": {
-   "date": "2026-11-23",
-   "title": "Semaine close le 19/11",
+   "date": "2026-11-30",
+   "title": "Semaine close le 26/11",
    "url": "https://www.ams.usda.gov/mnreports/wa_gr101.txt",
    "documents": [
     {
@@ -2349,12 +2358,12 @@
    ],
    "figures": [
     {
-     "label": "Soja inspecté · semaine au 19/11",
-     "value": 1555.054,
+     "label": "Soja inspecté · semaine au 26/11",
+     "value": 1123.659,
      "unit": "kt",
-     "previous": 1734.7,
+     "previous": 1631.43,
      "previousLabel": "semaine précédente",
-     "note": "campagne : 17,46 Mt"
+     "note": "campagne : 18,66 Mt"
     }
    ]
   },
@@ -2441,7 +2450,7 @@
    ]
   }
  },
- "latestCheckedAt": "2026-11-30T11:51:38+00:00",
+ "latestCheckedAt": "2026-12-01T02:33:42+00:00",
  "failingSince": {
   "CONAB": "2026-11-30T00:26:38+00:00",
   "ANEC": "2026-11-17T23:33:34+00:00",
