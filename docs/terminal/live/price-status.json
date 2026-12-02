@@ -1,37 +1,37 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-02T06:57:10Z",
- "dataChangedAt": "2026-12-02T06:57:10Z",
+ "checkedAt": "2026-12-02T13:17:08Z",
+ "dataChangedAt": "2026-12-02T13:17:08Z",
  "today": "2026-12-02",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 18.0,
-   "lastSuccess": "2026-12-02T06:57:10Z"
+   "seconds": 7.3,
+   "lastSuccess": "2026-12-02T13:17:08Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.6,
-   "lastSuccess": "2026-12-02T06:57:10Z"
+   "seconds": 1.3,
+   "lastSuccess": "2026-12-02T13:17:08Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
    "seconds": 1.4,
-   "lastSuccess": "2026-12-02T06:57:10Z"
+   "lastSuccess": "2026-12-02T13:17:08Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.6,
-   "lastSuccess": "2026-12-02T06:57:10Z"
+   "lastSuccess": "2026-12-02T13:17:08Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": false,
-   "seconds": 1.0,
+   "seconds": 0.9,
    "error": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xls : HTTP Error 404: Not Found",
    "failingSince": "2026-11-26T03:37:47Z",
    "lastSuccess": "2026-11-25T23:47:56Z"
@@ -39,21 +39,16 @@
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 19.5,
-   "lastSuccess": "2026-12-02T06:57:10Z"
+   "seconds": 17.8,
+   "lastSuccess": "2026-12-02T13:17:08Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     1156
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -64,13 +59,8 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     411
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -81,13 +71,8 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     494
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -98,13 +83,8 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     1315
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -115,13 +95,8 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     193
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -132,13 +107,8 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     575
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -149,13 +119,8 @@
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     1.0907
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -166,13 +131,8 @@
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     4.5079
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -183,13 +143,8 @@
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-01",
-     20026.07
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -224,13 +179,8 @@
   "imfSoyOil": {
    "source": "fred",
    "status": "ok",
-   "added": [
-    [
-     "2026-10-01",
-     1554.49
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -241,13 +191,8 @@
   "imfPalmOil": {
    "source": "fred",
    "status": "ok",
-   "added": [
-    [
-     "2026-10-01",
-     1087.36
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -258,61 +203,54 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [
+   "added": [],
+   "addedCount": 0,
+   "revised": [
     [
      "2026-12-01",
-     4027.5
+     4027.5,
+     4028.5
     ]
    ],
-   "addedCount": 1,
-   "revised": [],
    "confirmed": [],
    "rejected": [],
    "count": 462,
    "last": "2026-12-01",
-   "lastValue": 4027.5
+   "lastValue": 4028.5
   },
   "idPalmFob": {
    "source": "iposs",
    "status": "ok",
    "added": [
     [
-     "2026-11-30",
-     1040
-    ],
-    [
-     "2026-12-01",
-     1060
+     "2026-12-02",
+     1053
     ]
    ],
-   "addedCount": 2,
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 19,
-   "last": "2026-12-01",
-   "lastValue": 1060
+   "count": 20,
+   "last": "2026-12-02",
+   "lastValue": 1053
   },
   "myPalmFob": {
    "source": "iposs",
    "status": "ok",
    "added": [
     [
-     "2026-11-30",
+     "2026-12-02",
      987
-    ],
-    [
-     "2026-12-01",
-     989
     ]
    ],
-   "addedCount": 2,
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 16,
-   "last": "2026-12-01",
-   "lastValue": 989
+   "count": 17,
+   "last": "2026-12-02",
+   "lastValue": 987
   },
   "b100": {
    "source": "anp",
