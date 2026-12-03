@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-17T06:55:36.996Z",
+  "updatedAt": "2026-12-03T07:07:01.272Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -48,6 +48,24 @@
           "value": 839,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-hsfo-price-falls-sharply-vlsfo-b30-vlsfo-and-lsmgo-dip-over-the-weekend-8413"
+        },
+        {
+          "date": "2026-11-24",
+          "value": 822,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-price-edges-up-lsmgo-and-hsfo-fall-8476"
+        },
+        {
+          "date": "2026-11-26",
+          "value": 861,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-lsmgo-and-hsfo-prices-all-rise-8496"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 737,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-and-lsmgo-prices-drop-sharply-hsfo-falls-84cb"
         }
       ]
     },
@@ -112,6 +130,12 @@
           "value": 65200,
           "source": "Baltic Exchange",
           "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-46.html"
+        },
+        {
+          "date": "2026-11-27",
+          "value": 61100,
+          "source": "Baltic Exchange",
+          "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html"
         }
       ]
     },
@@ -176,6 +200,18 @@
           "value": 67100,
           "source": "Baltic Exchange",
           "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-46.html"
+        },
+        {
+          "date": "2026-11-20",
+          "value": 36400,
+          "source": "Baltic Exchange",
+          "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html"
+        },
+        {
+          "date": "2026-11-27",
+          "value": 52300,
+          "source": "Baltic Exchange",
+          "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html"
         }
       ]
     }
