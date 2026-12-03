@@ -1,41 +1,39 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-03T17:30:41Z",
+ "checkedAt": "2026-12-03T21:00:32Z",
  "dataChangedAt": "2026-12-03T11:39:18Z",
  "today": "2026-12-03",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": false,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-10-19&endPeriod=2026-12-03&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "failingSince": "2026-12-03T11:39:18Z",
    "lastSuccess": "2026-12-02T16:50:53Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
-   "ok": false,
-   "seconds": 1.7,
-   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPOILUSDM&cosd=2015-01-01&coed=2026-12-03 : HTTP Error 404: Not Found",
-   "failingSince": "2026-12-03T17:30:41Z",
-   "lastSuccess": "2026-12-03T11:39:18Z"
+   "ok": true,
+   "seconds": 1.8,
+   "lastSuccess": "2026-12-03T21:00:32Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.4,
-   "lastSuccess": "2026-12-03T17:30:41Z"
+   "seconds": 1.6,
+   "lastSuccess": "2026-12-03T21:00:32Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.4,
-   "lastSuccess": "2026-12-03T17:30:41Z"
+   "lastSuccess": "2026-12-03T21:00:32Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": false,
-   "seconds": 0.8,
+   "seconds": 0.7,
    "error": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xls : HTTP Error 404: Not Found",
    "failingSince": "2026-11-26T03:37:47Z",
    "lastSuccess": "2026-11-25T23:47:56Z"
@@ -43,8 +41,9 @@
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.6,
-   "lastSuccess": "2026-12-03T17:30:41Z"
+   "seconds": 18.0,
+   "lastSuccess": "2026-12-03T21:00:32Z",
+   "warning": "10 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON; 2026-11-09 : MAGyP 2026-11-09 : réponse non JSON; 2026-11-20 : MAGyP 2026-11-20 : réponse non JSON"
   }
  },
  "series": {
@@ -56,6 +55,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "10 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON; 2026-11-09 : MAGyP 2026-11-09 : réponse non JSON; 2026-11-20 : MAGyP 2026-11-20 : réponse non JSON",
    "count": 277,
    "last": "2026-12-02",
    "lastValue": 1174
@@ -68,6 +68,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "10 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON; 2026-11-09 : MAGyP 2026-11-09 : réponse non JSON; 2026-11-20 : MAGyP 2026-11-20 : réponse non JSON",
    "count": 277,
    "last": "2026-12-02",
    "lastValue": 406
@@ -80,6 +81,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "10 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON; 2026-11-09 : MAGyP 2026-11-09 : réponse non JSON; 2026-11-20 : MAGyP 2026-11-20 : réponse non JSON",
    "count": 277,
    "last": "2026-12-02",
    "lastValue": 494
@@ -92,6 +94,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "10 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON; 2026-11-09 : MAGyP 2026-11-09 : réponse non JSON; 2026-11-20 : MAGyP 2026-11-20 : réponse non JSON",
    "count": 278,
    "last": "2026-12-02",
    "lastValue": 1315
@@ -104,6 +107,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "10 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON; 2026-11-09 : MAGyP 2026-11-09 : réponse non JSON; 2026-11-20 : MAGyP 2026-11-20 : réponse non JSON",
    "count": 291,
    "last": "2026-12-02",
    "lastValue": 193
@@ -116,6 +120,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "10 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON; 2026-11-09 : MAGyP 2026-11-09 : réponse non JSON; 2026-11-20 : MAGyP 2026-11-20 : réponse non JSON",
    "count": 291,
    "last": "2026-12-02",
    "lastValue": 575
@@ -146,32 +151,48 @@
   },
   "ulsdNy": {
    "source": "fred",
-   "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPOILUSDM&cosd=2015-01-01&coed=2026-12-03 : HTTP Error 404: Not Found",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 478,
    "last": "2026-12-01",
    "lastValue": 3.824
   },
   "ulsdNyMonth": {
    "source": "fred",
-   "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPOILUSDM&cosd=2015-01-01&coed=2026-12-03 : HTTP Error 404: Not Found",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 4.184
   },
   "imfSoyOil": {
    "source": "fred",
-   "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPOILUSDM&cosd=2015-01-01&coed=2026-12-03 : HTTP Error 404: Not Found",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 142,
    "last": "2026-10-01",
    "lastValue": 1554.49
   },
   "imfPalmOil": {
    "source": "fred",
-   "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPOILUSDM&cosd=2015-01-01&coed=2026-12-03 : HTTP Error 404: Not Found",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 142,
    "last": "2026-10-01",
    "lastValue": 1087.36
