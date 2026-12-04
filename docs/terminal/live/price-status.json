@@ -1,37 +1,37 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-04T18:00:04Z",
- "dataChangedAt": "2026-12-04T18:00:04Z",
+ "checkedAt": "2026-12-04T22:44:44Z",
+ "dataChangedAt": "2026-12-04T22:44:44Z",
  "today": "2026-12-04",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 8.1,
-   "lastSuccess": "2026-12-04T18:00:04Z"
+   "seconds": 6.0,
+   "lastSuccess": "2026-12-04T22:44:44Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.7,
-   "lastSuccess": "2026-12-04T18:00:04Z"
+   "seconds": 2.0,
+   "lastSuccess": "2026-12-04T22:44:44Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.5,
-   "lastSuccess": "2026-12-04T18:00:04Z"
+   "seconds": 3.7,
+   "lastSuccess": "2026-12-04T22:44:44Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.5,
-   "lastSuccess": "2026-12-04T18:00:04Z"
+   "seconds": 0.4,
+   "lastSuccess": "2026-12-04T22:44:44Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": false,
-   "seconds": 0.9,
+   "seconds": 1.0,
    "error": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xls : HTTP Error 404: Not Found",
    "failingSince": "2026-11-26T03:37:47Z",
    "lastSuccess": "2026-11-25T23:47:56Z"
@@ -40,96 +40,124 @@
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
    "seconds": 18.8,
-   "lastSuccess": "2026-12-04T18:00:04Z"
+   "lastSuccess": "2026-12-04T22:44:44Z",
+   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-04",
+     1177
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 278,
-   "last": "2026-12-03",
-   "lastValue": 1172
+   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
+   "count": 279,
+   "last": "2026-12-04",
+   "lastValue": 1177
   },
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-04",
+     391
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 278,
-   "last": "2026-12-03",
-   "lastValue": 395
+   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
+   "count": 279,
+   "last": "2026-12-04",
+   "lastValue": 391
   },
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-04",
+     488
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 278,
-   "last": "2026-12-03",
-   "lastValue": 490
+   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
+   "count": 279,
+   "last": "2026-12-04",
+   "lastValue": 488
   },
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-04",
+     1318
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 279,
-   "last": "2026-12-03",
-   "lastValue": 1313
+   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
+   "count": 280,
+   "last": "2026-12-04",
+   "lastValue": 1318
   },
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-04",
+     193
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 292,
-   "last": "2026-12-03",
+   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
+   "count": 293,
+   "last": "2026-12-04",
    "lastValue": 193
   },
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-04",
+     581
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 292,
-   "last": "2026-12-03",
-   "lastValue": 575
+   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
+   "count": 293,
+   "last": "2026-12-04",
+   "lastValue": 581
   },
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-03",
-     1.0827
-    ],
-    [
-     "2026-12-04",
-     1.0801
-    ]
-   ],
-   "addedCount": 2,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -140,17 +168,8 @@
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-03",
-     4.5132
-    ],
-    [
-     "2026-12-04",
-     4.5235
-    ]
-   ],
-   "addedCount": 2,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -161,17 +180,8 @@
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-03",
-     19926.61
-    ],
-    [
-     "2026-12-04",
-     19880.54
-    ]
-   ],
-   "addedCount": 2,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
