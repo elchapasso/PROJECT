@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:07:01.272Z",
+  "updatedAt": "2026-12-04T07:21:13.752Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -66,6 +66,12 @@
           "value": 737,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-vlsfo-and-lsmgo-prices-drop-sharply-hsfo-falls-84cb"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 827,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-price-climbs-lsmgo-and-hsfo-inch-down-84ec"
         }
       ]
     },
@@ -217,6 +223,50 @@
     }
   },
   "quotes": [
+    {
+      "id": "2026-12-03-amsud-inde-ouest",
+      "date": "2026-12-03",
+      "from": "Amérique du Sud (côte est), huiles végétales",
+      "to": "Inde (côte ouest)",
+      "size": "n. d.",
+      "low": 108.5,
+      "previous": "111,60 USD/t la semaine précédente (−2,78 %)",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-48-2026-delayed-report"
+    },
+    {
+      "id": "2026-12-03-detroits-europe-nord",
+      "date": "2026-12-03",
+      "from": "Détroits (Malaisie / Indonésie), huile de palme",
+      "to": "Europe du Nord-Ouest",
+      "size": "n. d.",
+      "low": 141.75,
+      "previous": "147,75 USD/t la semaine précédente (−4,06 %)",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-48-2026-delayed-report"
+    },
+    {
+      "id": "2026-11-25-amsud-inde-ouest",
+      "date": "2026-11-25",
+      "from": "Amérique du Sud (côte est), huiles végétales",
+      "to": "Inde (côte ouest)",
+      "size": "n. d.",
+      "low": 111.6,
+      "previous": "114,60 USD/t la semaine précédente",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-votwo-week-47-2026"
+    },
+    {
+      "id": "2026-11-25-detroits-europe-nord",
+      "date": "2026-11-25",
+      "from": "Détroits (Malaisie / Indonésie), huile de palme",
+      "to": "Europe du Nord-Ouest",
+      "size": "n. d.",
+      "low": 147.75,
+      "previous": "152,75 USD/t la semaine précédente",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-votwo-week-47-2026"
+    },
     {
       "id": "2026-10-28-amsud-inde-ouest-42kt",
       "date": "2026-10-28",
