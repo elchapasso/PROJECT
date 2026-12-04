@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-11-29",
  "forexWeekEnd": "2026-12-05",
- "forexCheckedAt": "2026-12-03T21:36:42+00:00",
+ "forexCheckedAt": "2026-12-04T11:05:52+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -575,30 +575,12 @@
    "period": "2026-09"
   },
   {
-   "id": "usda-inspections-2026-10-19",
-   "kind": "usda-inspections",
-   "date": "2026-10-19",
-   "at": "2026-10-19T11:00:00-04:00",
-   "url": "https://esmis.nal.usda.gov/publication/grains-inspected-export-weekly",
-   "status": "usual",
-   "period": "Semaine close le 15/10"
-  },
-  {
    "id": "nass-progress-2026-10-19",
    "kind": "nass-progress",
    "date": "2026-10-19",
    "at": "2026-10-19T16:00:00-04:00",
    "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/6604",
    "status": "official",
-   "period": ""
-  },
-  {
-   "id": "conab-progress-2026-10-19",
-   "kind": "conab-progress",
-   "date": "2026-10-19",
-   "at": "2026-10-19T19:00:00-03:00",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
-   "status": "rule",
    "period": ""
   },
   {
@@ -962,15 +944,6 @@
    "period": ""
   },
   {
-   "id": "anec-2026-12-03",
-   "kind": "anec",
-   "date": "2026-12-03",
-   "at": "",
-   "url": "https://anec.com.br/",
-   "status": "usual",
-   "period": ""
-  },
-  {
    "id": "bcba-2026-12-03",
    "kind": "bcba",
    "date": "2026-12-03",
@@ -1004,6 +977,15 @@
    "at": "2026-12-07T19:00:00-03:00",
    "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
    "status": "rule",
+   "period": ""
+  },
+  {
+   "id": "anec-2026-12-10",
+   "kind": "anec",
+   "date": "2026-12-10",
+   "at": "",
+   "url": "https://anec.com.br/",
+   "status": "usual",
    "period": ""
   },
   {
@@ -1997,6 +1979,24 @@
    "period": "Semaine close le 22/04"
   },
   {
+   "id": "usda-inspections-2027-05-03",
+   "kind": "usda-inspections",
+   "date": "2027-05-03",
+   "at": "2027-05-03T11:00:00-04:00",
+   "url": "https://esmis.nal.usda.gov/publication/grains-inspected-export-weekly",
+   "status": "usual",
+   "period": "Semaine close le 29/04"
+  },
+  {
+   "id": "conab-progress-2027-05-03",
+   "kind": "conab-progress",
+   "date": "2027-05-03",
+   "at": "2027-05-03T19:00:00-03:00",
+   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
+   "status": "rule",
+   "period": ""
+  },
+  {
    "id": "wasde-2027-05-12",
    "kind": "wasde",
    "date": "2027-05-12",
@@ -2069,7 +2069,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-03T21:36:42+00:00",
+ "reportsCheckedAt": "2026-12-04T11:05:52+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2450,10 +2450,9 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-03T21:36:42+00:00",
+ "latestCheckedAt": "2026-12-04T11:05:52+00:00",
  "failingSince": {
   "ANEC": "2026-11-17T23:33:34+00:00",
-  "Rapports · sea": "2026-12-03T21:36:42+00:00",
   "Rapports · anec": "2026-11-17T23:33:34+00:00"
  }
 }
