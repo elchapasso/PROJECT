@@ -1,8 +1,28 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-05T01:18:59Z",
-  "collectedAt": "2026-12-05T01:18:59Z",
+  "checkedAt": "2026-12-05T09:44:05Z",
+  "collectedAt": "2026-12-05T09:44:05Z",
   "articles": [
+    {
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+      "publishedAt": "2026-12-05T08:22:43Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWtITzQwMXhuVDhsbEJKRVl0R1Nqd3E2OWdzQ0tIaF9YM2FmNDZMVmVJb0ROOGFPb2ZDbVVQSjZEdWszellFT1hjR1hnVnJBdmJiS2doaEROSmttS2w2bjkxdTdtaEVsbF9vZUFtR2l6RV9NUHFNd1FMQVk2NGRMREVPOTRYTndrbGM2SXNqa0J5clVQVzQwT2pkSll6b0FtTG9MUkZrcTRoV202a0JrQ3BUU08",
+      "publishedAt": "2026-12-05T07:44:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA",
@@ -23,6 +43,16 @@
         "policy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXlzRzZhRzZLMWE4d0JfTnZuTHdwT1NkY25aQlVaOV9HRGFHMHBWbnBZb0tsTTR4N2xGR2EzUF9sMFh1Y0JRX2lTMktLN1RsSGpBWU91YkdkOHBKVUptNEpMVkdOQmlCcWU5VnRqektyVnFPN2JlbFJkalExa08tcjBhbGpaRFkzNWwzMXluckVvYkJCVTB5Y3p6bE56cC02WmNoZkpMYUplRllGSUl3R3oxZFpBcUpLOHFQTDRn",
+      "publishedAt": "2026-12-04T20:39:26Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
     },
     {
       "title": "Oil falls after US employment declines, crude inventories build",
@@ -223,6 +253,16 @@
         "policy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg",
+      "publishedAt": "2026-12-03T17:29:30Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
     },
     {
       "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
@@ -702,7 +742,7 @@
       "via": "rss"
     },
     {
-      "title": "Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat",
+      "title": "Iraq Seeks Oil Majors’ Output Boost as OPEC Tensions Linger",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajE3dGlnRlJfYWcxd3YxcjdEc2NPWHJpM2FKdHloSWQ3YmVWanR2ak1qaFJCS18yZWl1dzd3VmxoQmJKb2Y3cUVXY1h6RDhwNld3YnpjOURPVklSdVpwNHZWVFRhNHVDZmlXZjZadHYyWk5Sc2tvSGJYX2hiVkE1bE1selB1WjU5SVV6M3BQVWQ4a2Q3R1JwejBqbUdENGhWNWYyczNnVGx6T1BWQWdLdndNSDA",
       "publishedAt": "2026-12-01T17:12:09Z",
       "source": "Bloomberg",
@@ -1265,6 +1305,16 @@
       "via": "google"
     },
     {
+      "title": "Watch Diesel Prices for Any Signs of Shock Inflation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQl9yVE5rdVZqcGE5SHZWczRtTDVsZjE1LVVjRFBnTksyZjJwY0dLdTlSSmJ3WWxvWS0wclJGTEFJZ0dnYlhadWMwVlA5dWcybUR4SWxNdGpBdTVKWlQtNHhFQXN1dVE2azZvODZhOU9GRm5iNEdiVmljMWNabi1VZ3E2OXJOLWtNVFJIOWVRVG9LRkZJQlZkV2lmX3pNTS1wZEs5WVpGWnlyUUI1b295WjFTeTU4X1VseEFueA",
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Palm Oil Set for Sharp Monthly Decline on Weak Exports, High Stocks",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1SWpoTDh5T3dBS3NSRmRTVnlIdW5HbmV4MlRWRk5OQ2J1eng3OVRfRDNwYTctM1Y5bktwSVVBMk5GMzlYZHFoZk1mOThqTEVJeUIyTDZ3aUZDVW5IZXNzMHRURDJtQWRmNGpR",
       "publishedAt": "2026-11-30T04:14:48Z",
@@ -1386,30 +1436,10 @@
       "via": "google"
     },
     {
-      "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-      "publishedAt": "2026-11-28T10:00:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Joint Maritime Information Center Update 118 to JMIC Advisory Note: 01 March – 29 November 2026",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdnpGT2k1QlEwSzE5RUNvdFRqVEg1VkhUSDNqQlNoeXRURUFzWV9WODA2OEMwVGVSYXNqeVM3c2wybDJBaENyN3JRMW05Vm5Iclp2M0xWQzh6Nlp0TW5sby1sMFJ3U3dqUmNvTktEaVVpcm11aG1jN2VTa0ZMUVh2c2U4TjRKamFaM0M0WG1CcGtxa29lc2hhLTFYUllBbk1DYTFteVRpOEtuWUZnQVY0dl9CTG1halNp",
       "publishedAt": "2026-11-28T08:00:00Z",
       "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer, CEO Says",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDhJZlpYMHc3aC1nVDdDbDNKWUFrc1dJdnRGc1I0S2JWYjE4dm9xSGw1M3NoTzJNX1h6SE1ydkNhQWNLUlVYaUhCc2M3V0xJSGQ5RGxld0V1REN6OF8tRGhCbF9MZWVCWXU0d1ZBQkUyOHJFTzVvQWFTMEhvYkFaa1I3RjZoQ2VhWUdiUzM2U0FWMS1nZl9EVTZkaVZfZXVQaVRmamcyN3A4c3dIM3pNSXJqVQ",
-      "publishedAt": "2026-11-27T23:51:19Z",
-      "source": "Bloomberg",
       "topics": [
         "shipping"
       ],
@@ -1422,16 +1452,6 @@
       "source": "gCaptain",
       "topics": [
         "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYUNzYzhrVm90SnJtZThZb2NrbkRNTDFReGVGZnNxNTY5Z3VYY0xvV3IzR1E4T3ZPUDFYWG8taE1na2pzUnRCLTRHTjI2ejRmeHlYWEZkUjVLV3ZtSlBPNzZNRHUxeHlHbjZ2LWZ1czNBOUNVc3YwTDIzUE1mZ3k2OTNpVW54Q1A0cWRPQWx3Y2lLUlFBTTRsZlpUd00zVE5iY2NKUGVVX0syTWUwX3FfWXhn",
-      "publishedAt": "2026-11-27T22:49:15Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
       ],
       "via": "google"
     },
@@ -1512,26 +1532,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Global diesel market to run into deficit in second quarter of 2027",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLUh5OURIMC1MRmNIM3pMa2ZMUnBhZjl4TjRVUWl6QTg4Mk9FdXluQWVubzNSOUNMUmROMGdnWGp2Wlp3Y1NxdFdaQ0tubFFoZTVlS3hydlBkcDJUWURvLVZKamppQTlvSm8yYkV0NE5rRlp6TVUtSzNsOUtGYUJtR1pWMl94TjA5UFRta3lPVldBaGtxQm95Wng2UVlwckszVVhaTHFYQ044cjNPQUE",
-      "publishedAt": "2026-11-27T12:25:44Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Iraq says oil exports that bypass SOMO amount to smuggling, state new agency says",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEFLUWhpVjJtMnI0OFh1TEdVVHp5TkRIN1ZQeHUxRDQ3bTd3clhnR0JETXhSbHBhMGZNUThhdlFPY2FYZFVURmR5aHhqVWFQTkRHbV9hUng4M0Z2NGM4X1cwYXJZNzBmWTV3enE3S0N0TXZoaURvY2lkVVVRcE1aMWV2QjBuV0YydkFpVGNVMnI4WmUyYUJKcnBjN1ItUEpJM3JtWjE2OWZfdlR3ZnFiaE00c0ZvemdjcVhNLUhobTQtM3lKNER1ag",
-      "publishedAt": "2026-11-27T10:48:09Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
