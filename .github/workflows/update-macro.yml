@@ -57,7 +57,7 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh macro and rates data'
           git push origin HEAD:refs/heads/macro-live
       # Une panne passagère n’est qu’un avertissement : seule une source indisponible au-delà du délai prévu
-      # (48 h pour FRED et la BCE, 7 jours pour Bank Al-Maghrib) fait échouer le passage et déclenche le courriel de GitHub.
+      # (48 h pour FRED et la BCE ; jamais pour Bank Al-Maghrib) fait échouer le passage et déclenche le courriel de GitHub.
       - name: Signaler une source durablement indisponible
         if: steps.refresh.outcome == 'failure'
         run: exit 1

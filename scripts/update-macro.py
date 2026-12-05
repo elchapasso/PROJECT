@@ -8,8 +8,8 @@ Bank Al-Maghrib (scripts/macro_lib.py), contrôle chaque série et écrit dans D
 - macro-feed.json : séries complètes [date, valeur], avec source, identifiant, unité et lien ;
 - macro-status.json : état de chaque source et de chaque série.
 Une série en échec garde sa dernière version publiée. Les cours de Bank Al-Maghrib s’ajoutent jour après jour.
-Code de sortie 2 : FRED ou la BCE indisponible depuis plus de 48 heures, Bank Al-Maghrib depuis plus de 7 jours,
-ou une série obligatoire en échec depuis plus de 72 heures.
+Code de sortie 2 : FRED ou la BCE indisponible depuis plus de 48 heures, ou une série obligatoire en échec depuis
+plus de 72 heures. Bank Al-Maghrib (qui refuse souvent les serveurs de GitHub) n’alerte jamais.
 """
 from __future__ import annotations
 
@@ -133,7 +133,7 @@ def main():
         else:
             item.update(failingSince=before.get("failingSince") or now, lastSuccess=before.get("lastSuccess"),
                         error=next((r["error"] for k, r in results.items() if lib.SERIES[k]["source"] == name and not r["ok"]), ""))
-            if older_than(item["failingSince"], lib.ALERT_HOURS[name]):
+            if lib.ALERT_HOURS[name] and older_than(item["failingSince"], lib.ALERT_HOURS[name]):
                 alerts.append(f"{SOURCE_NAMES[name]} indisponible depuis {item['failingSince']} : {item['error']}")
         sources[name] = item
 
