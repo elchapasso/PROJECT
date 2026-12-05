@@ -3,7 +3,7 @@
 Sources, toutes en accès libre et sans clé :
 - FRED (Réserve fédérale de Saint-Louis) : taux directeurs américains, inflation, emploi, activité, anticipations,
   marchés et projections médianes du FOMC (fichiers fredgraph.csv) ;
-- Portail de données de la BCE (data-api.ecb.europa.eu) : taux directeurs, €STR, IPCH, chômage, PIB, salaires
+- Portail de données de la BCE (data-api.ecb.europa.eu) : taux directeurs, €STR, IPCH (jeu HICP depuis le 4 février 2026), chômage, PIB, salaires
   négociés, M3, crédit, courbe des taux AAA, indice de stress CISS, EUR/USD ;
 - Bank Al-Maghrib : cours de référence EUR/MAD et USD/MAD du jour (page officielle « Cours de référence »).
 
@@ -83,10 +83,10 @@ SERIES = {
     "eaMlf": spec("ecb", "FM/D.U2.EUR.4F.KR.MLFR.LEV", "d", "%", "Taux de la facilité de prêt marginal", (-2, 10), start=date(2015, 1, 1), steps=True),
     "eaEstr": spec("ecb", "EST/B.EU000A2X2A25.WT", "d", "%", "€STR", (-2, 10), True),
     "eaEuribor3m": spec("ecb", "FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA", "m", "%", "Euribor 3 mois (moyenne mensuelle)", (-2, 10)),
-    "eaHicp": spec("ecb", ["ICP/M.I10.N.000000.4.ANR", "ICP/M.U2.N.000000.4.ANR", "ICP/M.I9.N.000000.4.ANR"], "m", "% a/a", "IPCH", (-5, 20), True, 1),
-    "eaCoreHicp": spec("ecb", ["ICP/M.I10.N.XEF000.4.ANR", "ICP/M.U2.N.XEF000.4.ANR", "ICP/M.I9.N.XEF000.4.ANR"], "m", "% a/a", "IPCH hors énergie et alimentation", (-5, 20), True, 1),
-    "eaServices": spec("ecb", ["ICP/M.I10.N.SERV00.4.ANR", "ICP/M.U2.N.SERV00.4.ANR", "ICP/M.I9.N.SERV00.4.ANR"], "m", "% a/a", "IPCH services", (-5, 20), digits=1),
-    "eaEnergy": spec("ecb", ["ICP/M.I10.N.NRGY00.4.ANR", "ICP/M.U2.N.NRGY00.4.ANR", "ICP/M.I9.N.NRGY00.4.ANR"], "m", "% a/a", "IPCH énergie", (-60, 80), digits=1),
+    "eaHicp": spec("ecb", ["HICP/M.U2.N.000000.4D0.ANR", "HICP/M.I10.N.000000.4D0.ANR", "ICP/M.U2.N.000000.4.ANR"], "m", "% a/a", "IPCH", (-5, 20), True, 1),
+    "eaCoreHicp": spec("ecb", ["HICP/M.U2.N.XEF000.4D0.ANR", "HICP/M.I10.N.XEF000.4D0.ANR", "ICP/M.U2.N.XEF000.4.ANR"], "m", "% a/a", "IPCH hors énergie et alimentation", (-5, 20), True, 1),
+    "eaServices": spec("ecb", ["HICP/M.U2.N.SERV00.4D0.ANR", "HICP/M.I10.N.SERV00.4D0.ANR", "ICP/M.U2.N.SERV00.4.ANR"], "m", "% a/a", "IPCH services", (-5, 20), digits=1),
+    "eaEnergy": spec("ecb", ["HICP/M.U2.N.NRGY00.4D0.ANR", "HICP/M.I10.N.NRGY00.4D0.ANR", "ICP/M.U2.N.NRGY00.4.ANR"], "m", "% a/a", "IPCH énergie", (-60, 80), digits=1),
     "eaUnemployment": spec("ecb", ["LFSI/M.U2.S.UNEHRT.TOTAL0.15_74.T", "LFSI/M.I10.S.UNEHRT.TOTAL0.15_74.T", "LFSI/M.I9.S.UNEHRT.TOTAL0.15_74.T"],
                            "m", "%", "Taux de chômage", (2, 20), True, 1),
     "eaGdp": spec("ecb", ["MNA/Q.Y.I10.W2.S1.S1.B.B1GQ._Z._Z._Z.EUR.LR.GY", "MNA/Q.Y.I9.W2.S1.S1.B.B1GQ._Z._Z._Z.EUR.LR.GY",
