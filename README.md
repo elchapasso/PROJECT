@@ -27,7 +27,7 @@ La vue [Simulateur CBOT – ARG](https://elchapasso.github.io/PROJECT/#cbot-arg)
 
 ## Actualisation automatique des prix
 
-Les prix des spreads et des marges (FOB argentins, CPO MPOB, FOB Belawan et Port Klang, fixings BCE, ULSD et références FMI, B100 brésilien) sont relus trois fois par jour par le workflow `.github/workflows/update-prices.yml` et publiés sur la branche `prices-live` après contrôle. Le site les charge à l’ouverture et revient à la copie intégrée si la branche est inaccessible. Les sources, les règles de lecture et les contrôles sont décrits dans [SPREADS.md](SPREADS.md#actualisation-automatique). Le D4 de l’EPA et le HIP indonésien restent saisis à la main.
+Les prix des spreads et des marges (FOB argentins, CPO MPOB, FOB Belawan et Port Klang, fixings BCE, ULSD et références FMI, B100 brésilien) sont relus trois fois par jour par le workflow `.github/workflows/update-prices.yml` et publiés sur la branche `prices-live` après contrôle. Le site les charge à l’ouverture et revient à la copie intégrée si la branche est inaccessible. Les sources, les règles de lecture et les contrôles sont décrits dans [SPREADS.md](SPREADS.md#actualisation-automatique). Le D4 de l’EPA et le HIP indonésien restent saisis à la main. Depuis fin novembre 2026, le site de l’ANP refuse les serveurs de GitHub (HTTP 404) : le B100 brésilien reste à sa dernière lecture, signalé sur le site, sans courriel d’alerte.
 
 ## Rapport COT · CFTC
 
