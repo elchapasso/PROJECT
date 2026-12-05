@@ -1,8 +1,69 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-04T18:19:14Z",
-  "collectedAt": "2026-12-04T18:19:14Z",
+  "checkedAt": "2026-12-05T01:18:59Z",
+  "collectedAt": "2026-12-05T01:18:59Z",
   "articles": [
+    {
+      "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA",
+      "publishedAt": "2026-12-05T00:11:42Z",
+      "source": "The New York Times",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+      "publishedAt": "2026-12-04T21:42:09Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping",
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil falls after US employment declines, crude inventories build",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu",
+      "publishedAt": "2026-12-04T20:16:22Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Capsized Tanker Med Emre Enters Spanish Port",
+      "url": "https://gcaptain.com/capsized-tanker-med-emre-enters-spanish-port/",
+      "publishedAt": "2026-12-04T18:26:32Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
+      "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+      "publishedAt": "2026-12-04T18:14:05Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNuRkpNUnJIRTNhS04tM0hDTXRDbXd0c1lwZVVPbHdjeGxuczlYVjh3Qm1rZ3ZDSGpGSlR6Wk1BWVNPVGtQTHRRSGZkTk5WOWRlNFg0TTNzamdQb0R4c2UwbTUzODRSQURWNVlybGloNi12OWJEN21pY050T1JFSnZtVVNBY1Q5NG16UDJsajBDcnJHV1BnZlFTTGQ0VlJDQTRGZ0pqWF9RUVlOdEhnRW92Q0NqUQ",
+      "publishedAt": "2026-12-04T16:45:48Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq",
@@ -20,6 +81,26 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Romania says two ships carrying maize, sunflower oil collided on the Danube",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNThPRmJwT0ktTmRZb0EzcGlYdG5ZbVlra0ViRk11cXNFVkRsOGRaVHdnOUwyODEwVGZ1dkNyUkQtZzI1VHg2MHJSTk1SVjVJWnc0X0lpNU15VVNuVktGODVEQ201b0V6djAwWlJ3UXh0UDlYcTdHbUlhcnVKZi1KdldhS2JuQ29hUVBVWW43bmt5S0hqRExzMU5UakhjSlpYQW82Zm95QmtlV3lBYTZyVjhhc2Fpalo5dVdnUE5CSUtaWVk",
+      "publishedAt": "2026-12-04T12:49:07Z",
+      "source": "Reuters",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "BP uses US shale strategy to lift Oman gas output to record amid Hormuz crisis",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV0VmQk94MWlCaUNad3RSdV9ydndxNTBxNXJiOWJiUVlwd2NLSkE5X1hyRlI2ZXpJWU1MM0xnR3Q5bTN5c3pyeVVVWmdZeFQwV1hjd1FXZmVCZnVqR1BSWUNwbFowRUlOakFHUUZabDNRNU5HcFNENUJuRU45NFpSNnc0MkJweFItckVTZzVDTzF0cXdyU0NiS29BQjFLV2VFaUh4dmNIVkxyWGtBc3ZQaVQ5T1BjZUcyVzM2OHNwTVAzZw",
+      "publishedAt": "2026-12-04T11:54:56Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -1395,16 +1476,6 @@
       "via": "google"
     },
     {
-      "title": "Iraq Pushes OPEC for More Leeway as Group Heads Into Meeting",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlhOTmRNUnJnc20tNEFQN3FXY2NERWJWNGJWMllVd29jWktnRXVLNzJydFZvanE4OFRJX1NWSDkzMFBQTjgtendwelkyeFNHNGRCQW9FYkhkdHBKMlRwVjNyZkMzSXpadHJNNzhWZmhYM09nTHp4emhhWlJNOXRBd3MxVGxmeTdtNFduYVZWMUw1OE1sQlZPRmJ0czlyYm4tSXY3VXh6SG4wdkpnU1F4eUprTDk",
-      "publishedAt": "2026-11-27T15:03:28Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Bulgaria increases Ukrainian sunseed imports despite logistical challenges",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ0RmX0d6NDBpLV9PRW5xNlU4TmRFWHBUcm5uSWoyNVpNZDRHWlg1MTZDQmJOaG9TUjFWQWxuMk5YMjZGeFlrbmQ5Umk5NURqb3BycWI4ZndnUklNTm1fNm5XSFdLUElwMlJhWjg1cWZUOWY4Ql9SMG9CRVJVT1JlWWUyWGY5LWdPWmhvWFNRSW5CUGF6a2FfX19WMFdvUU1uZUdDU1JPODRCNnhzSERB",
       "publishedAt": "2026-11-27T14:30:26Z",
@@ -1465,16 +1536,6 @@
       "via": "google"
     },
     {
-      "title": "JSE Courts Dangote Refinery Secondary Listing in Expansion Push",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/jse-courts-dangote-refinery-secondary-listing-in-expansion-push",
-      "publishedAt": "2026-11-27T10:21:56Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Ethiopia increases oilseed and pulse exports, but export earnings decline",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3ZZVHhwY0VBdzhkbGtvUGR5UjBIOUF6ZWxIaDBDb3cxV1EyQkVFVzJZa2h3SHVvT1hjUGNyZ1Z1R3JnY1ZsZXZ1WVRNTUhmSzFFQXFmSzVSWVFFRXc0TVc0QWdpVTAwUV9xQnFRYnpFYTVoRVo1MFBOQlBfNlpFU1FtSmhqUk1tUEZzS0taMkU5WFFMZHNxbUc1b0xsaVQ5Y1hSWG1lRmljNnNk",
       "publishedAt": "2026-11-27T09:04:35Z",
@@ -1501,36 +1562,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHBtblZnbWZBQUo5LVNGb2sxQkpHOFdJTGI0YlozM0YxUGh0bnZkLWZOeWJrMFBoX0h3aGNkTEtCVVA3Zjg0WEpuYi1MdjBEa2dKVDg3Rk5yWFJCNEs1NDFnYTRrVmpJeVQ1Y1lMR0daaDItcWczSEhzT3VfVTRxVno4Zm9HVGdTN2RDT2NtYmk5NlZqTGJnekNMSTI5dERMY1dZaFpFUy1IM01aVUFjbzI3MDEteXFNS2FvaEhFLTJhZnBvRTVRbzln",
-      "publishedAt": "2026-11-27T06:11:25Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVZ6VDRqcUU2ZDJ1UWdyUmYwNXRPMHAzR0pjRk8zLTJqYlF6YTVFV1Q5V3ZKV1IzZ0NDN2tKdkNxVmUtSmxpNnBNVmkzRWp5NkZ4SFdkaXZ6Zy1hUlhIUkdOY3ozaWVCLVI3M1FaRE9CQVZacHZ0c0tGM3AtUlFWaVR1Tnp4T084eVFjWDIxbVJQa1F0Z1RQRUdkU0YzdnZWMWJWNHRMT0JiQ1NHeDJF",
-      "publishedAt": "2026-11-27T06:02:00Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Indonesia considers subsidised fuel price hike as fiscal pressure mounts, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3FHY0lKeGNiU2dYNEtfT1JlNFBqZDZVUFMwNHJ0WUI2MllTNF84dFprX1hYcG1oZThOeVoya0VXcnZWS2E0MnBXdUtqaXUzRGg2RGw2RHVmeG42VERkUkl5Y2dIRkF3VjUyeHI2XzlxclN1Nmc2ZjBEZUU5SFNId0FCVEdYVmxPWHBzNlVqeWZsQm9SRHE0eU5TSjNyMll1ZTJzSEp5NUtHMHhJWmg3N1pKTl9fdlBQcEtlRUYzcEpTUmZRbjRMSw",
-      "publishedAt": "2026-11-27T05:48:00Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -1815,26 +1846,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "More Than 110 Trade Groups Urge Deal as LA-Long Beach Port Strike Deadline Nears",
-      "url": "https://gcaptain.com/more-than-110-trade-groups-urge-deal-as-la-long-beach-port-strike-deadline-nears/",
-      "publishedAt": "2026-11-20T22:33:04Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Iran War Oil Premium Evaporates as Global Crude Supplies Surge",
-      "url": "https://gcaptain.com/iran-war-oil-premium-evaporates-as-global-crude-supplies-surge/",
-      "publishedAt": "2026-11-20T19:35:22Z",
-      "source": "gCaptain",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "At APEC Summit, U.S., China and Russia Vow to Increase Oil Supply Amid Global Energy Transition",
@@ -2211,7 +2222,7 @@
         "google",
         "rss"
       ],
-      "articles": 18
+      "articles": 19
     },
     {
       "name": "UkrAgroConsult",
