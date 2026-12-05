@@ -92,6 +92,27 @@ class Parsers(unittest.TestCase):
         to_date = lambda v: date(1899, 12, 30) + timedelta(days=int(v))
         self.assertEqual(lib.anp_rows(rows, to_date), {"b100": [["2026-11-01", 5.49416]]})
 
+    def test_anp_links_prefer_the_2013_workbook(self):
+        html = ('<a href="/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2002-a-2012.xls">2002</a>'
+                '<a href="https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-a-partir-de-2013.xlsx">2013</a>'
+                '<a href="https://www.gov.br/anp/pt-br/centrais-de-conteudo/anuario.xlsx">Anuário</a>')
+        self.assertEqual(lib.anp_links(html), ["https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-a-partir-de-2013.xlsx"])
+
+    def test_anp_reads_xlsx_workbooks(self):
+        import io
+        import openpyxl
+        from datetime import datetime
+        book = openpyxl.Workbook()
+        sheet = book.active
+        sheet.append(["Produto", "Período", "", "Norte", "Brasil"])
+        sheet.append(["Biodiesel B-100 (R$/litro)", datetime(2026, 11, 22), datetime(2026, 11, 28), 5.6, 5.51234])
+        buffer = io.BytesIO()
+        book.save(buffer)
+        rows, to_date = lib.anp_workbook_rows(buffer.getvalue())
+        self.assertEqual(lib.anp_rows(rows, to_date), {"b100": [["2026-11-28", 5.51234]]})
+        with self.assertRaises(lib.SourceError):
+            lib.anp_workbook_rows(b"<html>404</html>")
+
 
 class Checks(unittest.TestCase):
     def test_merge_reports_additions_and_revisions(self):

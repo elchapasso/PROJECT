@@ -335,20 +335,10 @@ def sea_latest(feed: str, post: str) -> dict:
 
 
 # ---------- ANEC : dernier relevé hebdomadaire ----------
-def anec_document(html: str) -> dict:
-    match = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, flags=re.S)
-    if not match:
-        raise ValueError("ANEC : données de la page introuvables")
-    articles = json.loads(match[1])["props"]["pageProps"]["homeData"]["articles"]
-    weekly = [a for a in articles if re.search(r"Exporta[cç][oõ]es", a.get("titleBR", "")) and a.get("status") == "PUBLISHED"]
-    if not weekly:
-        raise ValueError("ANEC : aucun relevé publié")
-    latest = max(weekly, key=lambda a: a["createdAt"])
-    pdf = next((m["mediaFile"]["url"] for m in latest.get("articleMediaFiles", []) if m.get("mediaFile", {}).get("url", "").endswith(".pdf")), "")
-    week = re.search(r"(\d{1,2})\.(\d{4})", latest["titleBR"])
-    return {"date": latest["createdAt"][:10], "title": f"Semaine {week[1]}/{week[2]}" if week else latest["titleBR"],
-            "url": "https://anec.com.br/article/" + latest["slugBR"],
-            "documents": [{"label": "Relevé (PDF)", "url": urljoin("https://anec.com.br/", pdf)}] if pdf else [], "figures": []}
+def anec_document(release: dict) -> dict:
+    """Fiche du dernier relevé ANEC, à partir de calendar_lib.anec_fetch (bibliothèque « Estatísticas »)."""
+    return {"date": release["date"].isoformat(), "title": f"Semaine {release['week']}/{release['year']}", "url": release["url"],
+            "documents": [{"label": "Relevé (PDF)", "url": release["pdf"]}] if release["pdf"] else [], "figures": []}
 
 
 # ---------- CFTC : positions des fonds (rapport désagrégé, futures seuls) ----------
