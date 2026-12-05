@@ -1,64 +1,57 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-04T22:44:44Z",
+ "checkedAt": "2026-12-05T22:49:35Z",
  "dataChangedAt": "2026-12-04T22:44:44Z",
- "today": "2026-12-04",
+ "today": "2026-12-05",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 6.0,
-   "lastSuccess": "2026-12-04T22:44:44Z"
+   "seconds": 9.3,
+   "lastSuccess": "2026-12-05T22:49:35Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 2.0,
-   "lastSuccess": "2026-12-04T22:44:44Z"
+   "seconds": 2.3,
+   "lastSuccess": "2026-12-05T22:49:35Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 3.7,
-   "lastSuccess": "2026-12-04T22:44:44Z"
+   "seconds": 3.3,
+   "lastSuccess": "2026-12-05T22:49:35Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.4,
-   "lastSuccess": "2026-12-04T22:44:44Z"
+   "lastSuccess": "2026-12-05T22:49:35Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": false,
-   "seconds": 1.0,
-   "error": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xls : HTTP Error 404: Not Found",
+   "seconds": 1.5,
+   "error": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-de-produtores-e-importadores-de-derivados-de-petroleo-e-biodiesel : HTTP Error 404: Not Found ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : HTTP Error 404: Not Found ; https://www.gov.br/anp/pt-br",
    "failingSince": "2026-11-26T03:37:47Z",
    "lastSuccess": "2026-11-25T23:47:56Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.8,
-   "lastSuccess": "2026-12-04T22:44:44Z",
-   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON"
+   "seconds": 115.9,
+   "lastSuccess": "2026-12-05T22:49:35Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-04",
-     1177
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
    "count": 279,
    "last": "2026-12-04",
    "lastValue": 1177
@@ -66,17 +59,11 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-04",
-     391
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
    "count": 279,
    "last": "2026-12-04",
    "lastValue": 391
@@ -84,17 +71,11 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-04",
-     488
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
    "count": 279,
    "last": "2026-12-04",
    "lastValue": 488
@@ -102,17 +83,11 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-04",
-     1318
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
    "count": 280,
    "last": "2026-12-04",
    "lastValue": 1318
@@ -120,17 +95,11 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-04",
-     193
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
    "count": 293,
    "last": "2026-12-04",
    "lastValue": 193
@@ -138,17 +107,11 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-04",
-     581
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "4 bulletin(s) illisible(s) : 2026-11-25 : MAGyP 2026-11-25 : réponse non JSON; 2026-11-26 : MAGyP 2026-11-26 : réponse non JSON; 2026-11-27 : MAGyP 2026-11-27 : réponse non JSON",
    "count": 293,
    "last": "2026-12-04",
    "lastValue": 581
@@ -276,7 +239,7 @@
   "b100": {
    "source": "anp",
    "status": "error",
-   "message": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xls : HTTP Error 404: Not Found",
+   "message": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-de-produtores-e-importadores-de-derivados-de-petroleo-e-biodiesel : HTTP Error 404: Not Found ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : HTTP Error 404: Not Found ; https://www.gov.br/anp/pt-br",
    "count": 98,
    "last": "2026-11-15",
    "lastValue": 5.66121
