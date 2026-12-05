@@ -71,11 +71,23 @@ class Parsers(unittest.TestCase):
         self.assertNotIn(date(2026, 11, 18), [d for d, _ in rows])  # date Prohort exclue
         self.assertEqual(len(rows), 13)
 
+    def test_anec_listing_picks_latest_week(self):
+        url, week, year = lib.anec_listing(fixture("anec-estatisticas.html"))
+        self.assertEqual((url, week, year), ("https://anec.com.br/biblioteca/estatisticas-semana-45-2026/", 45, 2026))
+
     def test_anec_latest_weekly_release(self):
-        row = lib.anec_latest(fixture("anec.html"))
-        self.assertEqual(row["date"], "2026-11-05")
-        self.assertEqual(row["url"], "https://anec.com.br/article/anec-exportacoes-acumuladas-432026")
-        self.assertEqual(row["period"], "Semaine 43/2026")
+        release = lib.anec_release(fixture("anec-semana.html"), "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/", 45, 2026)
+        self.assertEqual(release["pdf"], "https://anec.com.br/redeilpf_content/Shipment-Flow-ANEC-Week-45-2026.pdf")
+        row = lib.anec_latest(release)
+        self.assertEqual(row["date"], "2026-11-19")
+        self.assertEqual(row["status"], "official")
+        self.assertEqual(row["url"], "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/")
+        self.assertEqual(row["period"], "Semaine 45/2026")
+
+    def test_anec_release_without_date_is_estimated(self):
+        release = lib.anec_release("<html><body><h1>Semana 45</h1></body></html>", "https://anec.com.br/x/", 45, 2026)
+        self.assertTrue(release["estimated"])
+        self.assertEqual(lib.anec_latest(release)["status"], "usual")
 
     def test_forex_week_with_event_links(self):
         start, end, events = lib.forex_week(fixture("ff-week.json"), fixture("ff-week.xml", binary=True), date(2026, 11, 13))
@@ -117,7 +129,8 @@ class Update(unittest.TestCase):
     def fetcher(self):
         files = {
             lib.FOREX_JSON: "ff-week.json", lib.FOREX_XML: "ff-week.xml", lib.WASDE_URL: "wasde.html", lib.MPOB_URL: "mpob.html",
-            lib.ANEC_URL: "anec.html", lib.nass_url(date(2026, 11, 1)): "nass-2026-11.html",
+            lib.ANEC_URL: "anec-estatisticas.html", "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/": "anec-semana.html",
+            lib.nass_url(date(2026, 11, 1)): "nass-2026-11.html",
         }
 
         def fetch(url, binary=False):

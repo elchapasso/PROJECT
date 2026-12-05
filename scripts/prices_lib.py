@@ -1,7 +1,7 @@
 """Sources de prix publiques d’Oléa Terminal : lecture, normalisation et contrôles.
 
 Chaque lecteur renvoie {série: [[date ISO, valeur native], ...]} et n’utilise que la bibliothèque standard,
-sauf ANP (classeur .xls, module xlrd). Les règles reprennent SPREADS.md :
+sauf ANP (classeur .xls ou .xlsx, modules xlrd et openpyxl). Les règles reprennent SPREADS.md :
 - MAGyP : bulletin du jour exact, position couvrant le mois de cotation, prix unique ;
 - MPOB : seuls les prix définitifs (NT, PH, « - » et les prix de 8 h 30 marqués ** sont exclus) ;
 - IPOSS : cotations FOB du tableau public, par port ;
@@ -26,7 +26,13 @@ ECB = "https://data-api.ecb.europa.eu/service/data/EXR/D."
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv"
 MPOB = "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun="
 IPOSS = "https://data.iposs.co.id/en/data/fob-price-cpo-cpko"
-ANP = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xls"
+ANP_BASE = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/"
+# Pages officielles qui publient le classeur ; le lien est relu à chaque passage (l’ANP a déplacé le fichier fin novembre 2026).
+ANP_PAGES = [ANP_BASE + "precos-de-produtores-e-importadores-de-derivados-de-petroleo-e-biodiesel",
+             ANP_BASE + "precos-de-produtores-e-importadores-de-derivados-de-petroleo",
+             ANP_BASE + "precos-de-produtores",
+             "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos"]
+ANP = ANP_BASE + "ppidp/precos-medios-ponderados-semanais-2013.xls"  # ancienne adresse, essayée en dernier recours
 
 # série : (identifiant FRED, première observation conservée, décimales)
 FRED_SERIES = {
@@ -274,15 +280,69 @@ def anp_rows(rows, to_date):
     return {"b100": sorted([d, v] for d, v in out.items())}
 
 
+def anp_links(html):
+    """Classeurs des prix moyens pondérés hebdomadaires « à partir de 2013 » cités par la page de l’ANP, du plus probable au moins probable."""
+    links = []
+    for href in re.findall(r'href="([^"]+?\.xlsx?(?:/@@download/file)?)"', html, flags=re.I):
+        url = unescape(href)
+        if url.startswith("/"):
+            url = "https://www.gov.br" + url
+        name = url.lower()
+        if "2002" in name or "anuario" in name or not re.search(r"semana|pondera|ppidp|produtor", name):
+            continue
+        links.append(url)
+    links.sort(key=lambda u: (not re.search(r"2013|a-partir", u.lower()), not u.lower().endswith(".xlsx")))
+    return list(dict.fromkeys(links))
+
+
+def anp_workbook_rows(body):
+    """Lignes de la première feuille d’un classeur .xls (xlrd) ou .xlsx (openpyxl) ; renvoie (lignes, conversion de date)."""
+    if body[:2] == b"PK":
+        try:
+            import openpyxl
+        except ImportError as error:
+            raise SourceError("ANP : module openpyxl absent") from error
+        sheet = openpyxl.load_workbook(io.BytesIO(body), read_only=True, data_only=True).worksheets[0]
+        rows = [["" if c is None else c for c in row] for row in sheet.iter_rows(values_only=True)]
+
+        def to_date(value):
+            if isinstance(value, datetime):
+                return value.date()
+            if isinstance(value, date):
+                return value
+            if isinstance(value, (int, float)):
+                return date(1899, 12, 30) + timedelta(days=float(value))
+            return datetime.strptime(str(value).strip()[:10], "%d/%m/%Y").date()
+        return rows, to_date
+    if body[:4] == b"\xd0\xcf\x11\xe0":
+        try:
+            import xlrd
+        except ImportError as error:
+            raise SourceError("ANP : module xlrd absent") from error
+        book = xlrd.open_workbook(file_contents=body)
+        sheet = book.sheet_by_index(0)
+        return [sheet.row_values(i) for i in range(sheet.nrows)], lambda v: xlrd.xldate.xldate_as_datetime(float(v), book.datemode).date()
+    raise SourceError("ANP : le fichier téléchargé n’est pas un classeur Excel")
+
+
 def fetch_anp():
-    try:
-        import xlrd
-    except ImportError as error:
-        raise SourceError("ANP : module xlrd absent") from error
-    book = xlrd.open_workbook(file_contents=get(ANP, timeout=90, binary=True))
-    sheet = book.sheet_by_index(0)
-    rows = [sheet.row_values(i) for i in range(sheet.nrows)]
-    return anp_rows(rows, lambda v: xlrd.xldate.xldate_as_datetime(float(v), book.datemode).date())
+    """Lit le lien du classeur sur la page de l’ANP, puis essaie les adresses connues (.xlsx et .xls)."""
+    tried, errors = [], []
+    for page in ANP_PAGES:
+        try:
+            tried += anp_links(get(page, timeout=60))
+        except SourceError as error:
+            errors.append(f"page : {error}"[:160])
+        if tried:
+            break
+    tried += [ANP.removesuffix(".xls") + ".xlsx", ANP]
+    for url in dict.fromkeys(tried):
+        try:
+            rows, to_date = anp_workbook_rows(get(url, timeout=90, binary=True))
+            return anp_rows(rows, to_date)
+        except SourceError as error:
+            errors.append(str(error)[:160])
+    raise SourceError("ANP : classeur introuvable (" + " ; ".join(errors[-3:]) + ")")
 
 
 # ---------- Fusion et contrôles ----------

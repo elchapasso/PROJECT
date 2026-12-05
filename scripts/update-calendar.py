@@ -60,7 +60,7 @@ def official_sources(today, fetch):
         return out
 
     def anec():
-        return [lib.anec_latest(fetch(lib.ANEC_URL))]
+        return [lib.anec_latest(lib.anec_fetch(fetch))]
 
     def mpob():
         release, period = lib.mpob_next(fetch(lib.MPOB_URL))
@@ -203,7 +203,7 @@ def update_latest(current, today, fetch, reports):
 
     readers = {kind: (lambda kind=kind: esmis(kind)) for kind in rep.ESMIS_PAGES}
     readers |= {"fas-export-sales": export_sales, "usda-inspections": lambda: rep.inspections(fetch(rep.AMS_INSPECTIONS_TXT)),
-                "conab": conab, "sea": sea, "anec": lambda: rep.anec_document(fetch(lib.ANEC_URL)), "cftc-cot": cot}
+                "conab": conab, "sea": sea, "anec": lambda: rep.anec_document(lib.anec_fetch(fetch)), "cftc-cot": cot}
     with ThreadPoolExecutor(max_workers=6) as executor:
         jobs = {kind: executor.submit(reader) for kind, reader in readers.items()}
         for kind, job in jobs.items():

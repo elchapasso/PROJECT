@@ -34,12 +34,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer le lecteur de classeurs ANP
-        run: python -m pip install --quiet xlrd==2.0.1
+        run: python -m pip install --quiet xlrd==2.0.1 openpyxl==3.1.5
       - name: Préparer la branche prices-live
         run: |
           if git fetch --no-tags --depth=1 origin refs/heads/prices-live; then

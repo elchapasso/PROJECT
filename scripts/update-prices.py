@@ -8,7 +8,7 @@ contrôle les données et écrit dans DOSSIER :
 - spread-prices.json : séries mises à jour automatiquement, historique complet ;
 - price-status.json : état de chaque source et de chaque série, valeurs retenues pour vérification.
 Les fichiers ne sont réécrits que si les données ou l’état changent (ou toutes les 20 heures).
-Code de sortie 2 : une source échoue depuis plus de 48 heures, ou une série ne passe pas les contrôles.
+Code de sortie 2 : une source échoue depuis plus de 48 heures (jamais pour l’ANP), ou une série ne passe pas les contrôles.
 """
 from __future__ import annotations
 
@@ -26,6 +26,10 @@ import prices_lib as lib  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 BUNDLED = ROOT / "docs/terminal/spread-prices.mjs"
 SCHEMA = 1
+# Délai avant alerte (passage en échec, courriel GitHub) d’une source indisponible. Le site de l’ANP renvoie HTTP 404
+# aux serveurs de GitHub depuis fin novembre 2026 : son B100 hebdomadaire est tenté à chaque passage, signalé dans
+# price-status.json et sur le site, mais n’alerte jamais (None).
+ALERT_HOURS = {"anp": None}
 SOURCE_NAMES = {
     "magyp": "Secretaría de Agricultura · MAGyP", "ecb": "BCE · EXR", "fred": "FRED (EIA, FMI)",
     "mpob": "MPOB", "iposs": "IPOSS Data", "anp": "ANP · Brésil",
@@ -223,7 +227,8 @@ def main():
         print("Aucun changement.")
 
     alert = [f"{SOURCE_NAMES[n]} en échec depuis {i['failingSince']} : {i['error']}" for n, i in source_report.items()
-             if not i["ok"] and datetime.fromisoformat(i["failingSince"].replace("Z", "+00:00")) < datetime.now(timezone.utc) - timedelta(hours=48)]
+             if not i["ok"] and ALERT_HOURS.get(n, 48) is not None
+             and datetime.fromisoformat(i["failingSince"].replace("Z", "+00:00")) < datetime.now(timezone.utc) - timedelta(hours=ALERT_HOURS.get(n, 48))]
     alert += problems
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:

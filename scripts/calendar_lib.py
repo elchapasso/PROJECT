@@ -37,7 +37,7 @@ MPOB_URL = "https://bepi.mpob.gov.my/"
 CONAB_PDF = "https://www.gov.br/conab/pt-br/assuntos/imagens/calendario-de-safras-e-prohort-{year}.pdf"
 CONAB_GRAINS_URL = "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos"
 CONAB_PROGRESS_URL = "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra"
-ANEC_URL = "https://anec.com.br/"
+ANEC_URL = "https://anec.com.br/estatisticas/"
 SEA_URL = "https://seaofindia.com/category/statistical-update/import-of-vegetable-oil/"
 EXPORT_SALES_URL = "https://www.fas.usda.gov/programs/export-sales-reporting-program"
 OILSEEDS_WMT_URL = "https://www.fas.usda.gov/data/oilseeds-world-markets-and-trade"
@@ -293,20 +293,70 @@ def conab_grain_dates(text: str) -> list[tuple[date, str]]:
     return out
 
 
-def anec_latest(html: str) -> dict:
-    """Dernier relevé hebdomadaire des exportations, lu dans les données de la page d’accueil d’ANEC."""
-    match = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, flags=re.S)
-    if not match:
-        raise ValueError("ANEC : données de la page introuvables")
-    articles = json.loads(match[1])["props"]["pageProps"]["homeData"]["articles"]
-    weekly = [a for a in articles if re.search(r"Exporta[cç][oõ]es", a.get("titleBR", "")) and a.get("status") == "PUBLISHED"]
-    if not weekly:
-        raise ValueError("ANEC : aucun relevé d’exportations publié")
-    latest = max(weekly, key=lambda a: a["createdAt"])
-    instant = datetime.fromisoformat(latest["createdAt"].replace("Z", "+00:00")).astimezone(BRASILIA)
-    week = re.search(r"(\d{1,2})\.(\d{4})", latest["titleBR"])
-    return event("anec", instant.date(), urljoin(ANEC_URL, "article/" + latest["slugBR"]), "official", instant,
-                 f"Semaine {week[1]}/{week[2]}" if week else "")
+ANEC_ITEM = re.compile(r'href="((?:https?://(?:www\.)?anec\.com\.br)?/biblioteca/estatisticas-semana-(\d{1,2})-(\d{4})/?)"', re.I)
+ANEC_DATES = (
+    re.compile(r'(?:article:published_time|datePublished|dateCreated)["\'\s:=]+(?:content=)?["\']?(\d{4})-(\d{2})-(\d{2})'),
+    re.compile(r'<time[^>]*datetime=["\'](\d{4})-(\d{2})-(\d{2})'),
+)
+
+
+def anec_listing(html: str) -> tuple[str, int, int]:
+    """Dernier relevé hebdomadaire de la bibliothèque « Estatísticas » d’ANEC (site WordPress depuis novembre 2026).
+
+    Renvoie (adresse de la fiche, semaine, année) du relevé le plus récent.
+    """
+    items = {(int(year), int(week)): urljoin(ANEC_URL, url) for url, week, year in ANEC_ITEM.findall(html)}
+    if not items:
+        raise ValueError("ANEC : aucun relevé hebdomadaire dans la page Estatísticas")
+    (year, week), url = max(items.items())
+    return url, week, year
+
+
+def anec_release(html: str, url: str, week: int, year: int) -> dict:
+    """Date de mise en ligne et PDF d’une fiche « Estatísticas – Semana NN – AAAA ».
+
+    La date vient des métadonnées de la page, sinon de la date affichée (JJ.MM.AA ou JJ/MM/AAAA). Elle doit tomber
+    entre le lundi de la semaine couverte et 75 jours plus tard ; à défaut, la date habituelle (lundi + 17 jours) est retenue.
+    """
+    monday = date.fromisocalendar(year, week, 1)
+    plausible = lambda d: monday <= d <= monday + timedelta(days=75)
+    found = None
+    for pattern in ANEC_DATES:
+        for y, m, d in pattern.findall(html):
+            try:
+                candidate = date(int(y), int(m), int(d))
+            except ValueError:
+                continue
+            if plausible(candidate):
+                found = candidate
+                break
+        if found:
+            break
+    if not found:
+        text = re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I))
+        for d, m, y in re.findall(r"(?<![\d.])(\d{1,2})[./](\d{1,2})[./](\d{2}|\d{4})(?![\d.])", unescape(text)):
+            try:
+                candidate = date(int(y) + (2000 if len(y) == 2 else 0), int(m), int(d))
+            except ValueError:
+                continue
+            if plausible(candidate):
+                found = candidate
+                break
+    pdf = re.search(r'href="([^"]+\.pdf)"', html, flags=re.I)
+    return {"date": found or monday + timedelta(days=17), "estimated": not found, "url": url, "week": week, "year": year,
+            "pdf": urljoin(url, unescape(pdf[1])) if pdf else ""}
+
+
+def anec_fetch(fetch) -> dict:
+    """Lit la page Estatísticas puis la fiche du dernier relevé."""
+    url, week, year = anec_listing(fetch(ANEC_URL))
+    return anec_release(fetch(url), url, week, year)
+
+
+def anec_latest(release: dict) -> dict:
+    """Événement du calendrier pour le dernier relevé hebdomadaire des exportations ANEC."""
+    label = f"Semaine {release['week']}/{release['year']}" + (" · date estimée" if release["estimated"] else "")
+    return event("anec", release["date"], release["url"], "usual" if release["estimated"] else "official", None, label)
 
 
 # ---------- Forex Factory ----------
