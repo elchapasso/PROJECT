@@ -1,0 +1,63 @@
+name: Actualiser la macro et les taux
+
+# Quatre passages par jour, calés sur les publications :
+# 07 h 19 UTC : €STR (publié vers 8 h CET), séries FRED de la veille ;
+# 14 h 47 UTC, jours ouvrés : statistiques américaines de 8 h 30 ET (IPC, emploi, PCE) reprises par FRED, cours de Bank Al-Maghrib ;
+# 17 h 13 UTC, jours ouvrés : référence EUR/USD de la BCE (16 h CET), décisions de la BCE ;
+# 22 h 37 UTC : taux de marché américains et décisions du FOMC (14 h ET).
+on:
+  schedule:
+    - cron: '19 7 * * *'
+    - cron: '47 14 * * 1-5'
+    - cron: '13 17 * * 1-5'
+    - cron: '37 22 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/update-macro.yml'
+      - 'scripts/update-macro.py'
+      - 'scripts/macro_lib.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: macro-live
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Préparer la branche macro-live
+        run: |
+          if git ls-remote --exit-code origin refs/heads/macro-live; then
+            git fetch --no-tags --depth=1 origin refs/heads/macro-live
+            git worktree add --detach "$RUNNER_TEMP/macro-live" FETCH_HEAD
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+            git worktree add --detach "$RUNNER_TEMP/macro-live" HEAD
+          fi
+      - name: Interroger FRED, la BCE et Bank Al-Maghrib
+        id: refresh
+        continue-on-error: true
+        run: python scripts/update-macro.py "$RUNNER_TEMP/macro-live/docs/terminal/live"
+      - name: Publier les données contrôlées
+        run: |
+          cd "$RUNNER_TEMP/macro-live"
+          test -s docs/terminal/live/macro-status.json
+          git add docs/terminal/live/macro-feed.json docs/terminal/live/macro-status.json
+          if git diff --cached --quiet; then echo "Aucun changement."; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh macro and rates data'
+          git push origin HEAD:refs/heads/macro-live
+      # Une panne passagère n’est qu’un avertissement : seule une source indisponible au-delà du délai prévu
+      # (48 h pour FRED et la BCE, 7 jours pour Bank Al-Maghrib) fait échouer le passage et déclenche le courriel de GitHub.
+      - name: Signaler une source durablement indisponible
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1
