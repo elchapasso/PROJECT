@@ -27,8 +27,11 @@ FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv"
 MPOB = "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun="
 IPOSS = "https://data.iposs.co.id/en/data/fob-price-cpo-cpko"
 ANP_BASE = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/"
-# Page officielle qui publie le classeur ; le lien est relu à chaque passage (l’ANP a renommé le fichier fin novembre 2026).
-ANP_PAGE = ANP_BASE + "precos-de-produtores-e-importadores-de-derivados-de-petroleo-e-biodiesel"
+# Pages officielles qui publient le classeur ; le lien est relu à chaque passage (l’ANP a déplacé le fichier fin novembre 2026).
+ANP_PAGES = [ANP_BASE + "precos-de-produtores-e-importadores-de-derivados-de-petroleo-e-biodiesel",
+             ANP_BASE + "precos-de-produtores-e-importadores-de-derivados-de-petroleo",
+             ANP_BASE + "precos-de-produtores",
+             "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos"]
 ANP = ANP_BASE + "ppidp/precos-medios-ponderados-semanais-2013.xls"  # ancienne adresse, essayée en dernier recours
 
 # série : (identifiant FRED, première observation conservée, décimales)
@@ -285,7 +288,7 @@ def anp_links(html):
         if url.startswith("/"):
             url = "https://www.gov.br" + url
         name = url.lower()
-        if "2002" in name or not re.search(r"semana|pondera|ppidp|produtor", name):
+        if "2002" in name or "anuario" in name or not re.search(r"semana|pondera|ppidp|produtor", name):
             continue
         links.append(url)
     links.sort(key=lambda u: (not re.search(r"2013|a-partir", u.lower()), not u.lower().endswith(".xlsx")))
@@ -325,10 +328,13 @@ def anp_workbook_rows(body):
 def fetch_anp():
     """Lit le lien du classeur sur la page de l’ANP, puis essaie les adresses connues (.xlsx et .xls)."""
     tried, errors = [], []
-    try:
-        tried += anp_links(get(ANP_PAGE, timeout=60))
-    except SourceError as error:
-        errors.append(f"page : {error}")
+    for page in ANP_PAGES:
+        try:
+            tried += anp_links(get(page, timeout=60))
+        except SourceError as error:
+            errors.append(f"page : {error}"[:160])
+        if tried:
+            break
     tried += [ANP.removesuffix(".xls") + ".xlsx", ANP]
     for url in dict.fromkeys(tried):
         try:
