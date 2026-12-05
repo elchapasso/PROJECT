@@ -4,7 +4,7 @@ Cette marche à suivre met à jour la branche `futures-live`, que le site lit au
 
 ## Règles
 
-- Publier uniquement sur la branche `futures-live`, et uniquement `docs/terminal/live/futures-prices.json` et `docs/terminal/live/futures-status.json`. Ne jamais pousser sur `main` ni modifier le code.
+- Publier uniquement sur la branche `futures-live`, et uniquement `docs/terminal/live/futures-prices.json`, `docs/terminal/live/futures-status.json` et `docs/terminal/live/rates-futures.json` (relevé des contrats de taux, voir `scripts/rates-runbook.md`). Ne jamais pousser sur `main` ni modifier le code.
 - Copier les tableaux de l’outil tels quels. Ne jamais corriger, arrondir, compléter ou inventer une valeur pour faire passer un contrôle.
 - Ne jamais inclure la séance en cours : la fenêtre s’arrête à la veille (UTC).
 - Si un contrôle échoue après une nouvelle copie, publier l’état d’échec produit par le script et le signaler dans le compte rendu.
@@ -71,11 +71,16 @@ python3 scripts/update-futures.py "$TMPDIR/futures-live/docs/terminal/live" --in
 
 Un contrat rejeté n’empêche pas la publication des autres.
 
+## 4 bis. Contrats de taux et dirham
+
+Suivre `scripts/rates-runbook.md` (un appel TradingView, un contrôle) avant de publier : il ajoute `docs/terminal/live/rates-futures.json` au même commit.
+
 ## 5. Publier
 
 ```bash
 cd "$TMPDIR/futures-live"
 git add docs/terminal/live/futures-prices.json docs/terminal/live/futures-status.json
+git add docs/terminal/live/rates-futures.json 2>/dev/null || true
 git diff --cached --quiet || git commit -m "Refresh daily futures closes"
 git push origin HEAD:refs/heads/futures-live
 ```
