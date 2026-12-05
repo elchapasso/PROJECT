@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-11-29",
  "forexWeekEnd": "2026-12-05",
- "forexCheckedAt": "2026-12-05T21:56:38+00:00",
+ "forexCheckedAt": "2026-12-05T22:49:43+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -845,6 +845,15 @@
    "period": ""
   },
   {
+   "id": "anec-2026-11-19",
+   "kind": "anec",
+   "date": "2026-11-19",
+   "at": "",
+   "url": "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/",
+   "status": "official",
+   "period": "Semaine 45/2026"
+  },
+  {
    "id": "bcba-2026-11-19",
    "kind": "bcba",
    "date": "2026-11-19",
@@ -984,7 +993,7 @@
    "kind": "anec",
    "date": "2026-12-10",
    "at": "",
-   "url": "https://anec.com.br/",
+   "url": "https://anec.com.br/estatisticas/",
    "status": "usual",
    "period": ""
   },
@@ -2069,7 +2078,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-05T21:56:38+00:00",
+ "reportsCheckedAt": "2026-12-05T22:49:43+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2410,13 +2419,13 @@
    "figures": []
   },
   "anec": {
-   "date": "2026-11-05",
-   "title": "Semaine 43/2026",
-   "url": "https://anec.com.br/article/anec-exportacoes-acumuladas-432026",
+   "date": "2026-11-19",
+   "title": "Semaine 45/2026",
+   "url": "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/",
    "documents": [
     {
      "label": "Relevé (PDF)",
-     "url": "https://anec.com.br/uploads/cmw3twona0000fltx7160e2as.pdf"
+     "url": "https://anec.com.br/redeilpf_content/Shipment-Flow-ANEC-Week-45-2026.pdf"
     }
    ],
    "figures": []
@@ -2450,9 +2459,6 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-05T21:56:38+00:00",
- "failingSince": {
-  "ANEC": "2026-11-17T23:33:34+00:00",
-  "Rapports · anec": "2026-11-17T23:33:34+00:00"
- }
+ "latestCheckedAt": "2026-12-05T22:49:43+00:00",
+ "failingSince": {}
 }
