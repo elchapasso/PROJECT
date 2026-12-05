@@ -1,0 +1,47 @@
+/* Rubrique « Macro & taux » : Fed, BCE, risque de change */
+.mc-page{display:grid;gap:4px}
+.mc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin:7px 0 14px;padding:22px 25px 18px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);background:linear-gradient(110deg,var(--surface) 55%,var(--hero-tint));box-shadow:var(--shadow)}
+.mc-head h1{margin:8px 0 8px;font-size:clamp(25px,3.4vw,38px);font-weight:750;letter-spacing:-.05em;line-height:1.08}
+.mc-head p{margin:0;color:var(--muted);line-height:1.55;max-width:720px}
+.mc-head-side{display:grid;justify-items:end;gap:8px}
+.mc-status{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted);text-align:right}
+.mc-status .dot{color:var(--accent)}
+.mc-kpis{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+.mc-kpis-3{grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0}
+.mc-kpis-4{grid-template-columns:repeat(4,minmax(0,1fr));margin:12px 0}
+.mc-kpi{display:grid;align-content:start;gap:5px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);min-width:0}
+.mc-kpi>span{font-size:11px;color:var(--muted);font-weight:650}
+.mc-kpi strong{font-size:19px;font-weight:720;letter-spacing:-.04em;line-height:1.15;overflow-wrap:anywhere}
+.mc-kpi small{font-size:11px;color:var(--muted);line-height:1.4}
+.mc-kpi.lead{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:inset 3px 0 var(--accent),var(--shadow)}
+.mc-reading{margin:12px 0 2px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);font-size:13px;line-height:1.6;color:var(--text)}
+.mc-reading p{margin:0 0 6px}.mc-reading p:last-child{margin:0}
+.mc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.mc-grid-1{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mc-chart{min-width:0}
+.mc-chart>.small{margin-top:2px}
+.mc-table td.num,.mc-table th.num{text-align:right}
+.mc-table td small{display:block;color:var(--muted);margin-top:3px;font-size:10px}
+.mc-odds td:nth-child(n+2){white-space:nowrap}
+.mc-matrix{margin-top:14px}
+.mc-matrix caption{caption-side:top;text-align:left;padding:0 0 8px}
+.mc-matrix th,.mc-matrix td{padding:7px 8px}
+.mc-cell{background:color-mix(in srgb,var(--accent) calc(var(--p,0) * 55%),transparent);font-variant-numeric:tabular-nums}
+.mc-note{margin-top:12px!important}
+.mc-signal{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:650;white-space:nowrap;border:1px solid color-mix(in srgb,currentColor 25%,transparent);background:color-mix(in srgb,currentColor 8%,transparent)}
+.mc-up{color:var(--amber)}.mc-down{color:var(--series-2)}.mc-flat{color:var(--muted)}
+.mc-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface2)}
+.mc-field{display:grid;gap:4px;min-width:170px;flex:1 1 170px;font-size:11px;color:var(--muted);font-weight:650}
+.mc-field small{font-weight:500;font-size:10px;line-height:1.35}
+.mc-input{display:flex;align-items:center;gap:6px}
+.mc-input input{width:100%;font-variant-numeric:tabular-nums}
+.mc-input em{font-style:normal;color:var(--sub);white-space:nowrap}
+.mc-field select{width:100%}
+.mc-sources{margin-top:14px}
+.mc-sources summary{font-size:13px}
+.mc-betas{margin-top:12px}
+.mc-betas .mc-kpis-4{margin:0}
+@media(max-width:1380px){.mc-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}.mc-grid-1{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.mc-grid,.mc-grid-1{grid-template-columns:1fr}.mc-kpis-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.mc-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.mc-kpis-3{grid-template-columns:1fr}.mc-head{padding:16px 15px}.mc-head-side{justify-items:start}.mc-status{text-align:left}}
+@media print{.mc-head-side,.mc-form,.chart-settings{display:none}}
