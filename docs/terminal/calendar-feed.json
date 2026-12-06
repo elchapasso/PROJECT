@@ -1,7 +1,7 @@
 {
- "forexWeekStart": "2026-11-29",
- "forexWeekEnd": "2026-12-05",
- "forexCheckedAt": "2026-12-06T03:19:08+00:00",
+ "forexWeekStart": "2026-12-06",
+ "forexWeekEnd": "2026-12-12",
+ "forexCheckedAt": "2026-12-06T13:40:52+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -443,6 +443,105 @@
    "forecast": "",
    "previous": "4.3%",
    "url": "https://www.forexfactory.com/calendar/236-us-prelim-uom-inflation-expectations"
+  },
+  {
+   "title": "ECB President-Designate Hernandez de Cos Speaks",
+   "country": "EUR",
+   "date": "2026-12-07T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/935-ez-ecb-president-designate-hernandez-de-cos-speaks"
+  },
+  {
+   "title": "ECB President Lagarde Speaks",
+   "country": "EUR",
+   "date": "2026-12-09T04:10:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/832-ez-ecb-president-lagarde-speaks"
+  },
+  {
+   "title": "Federal Funds Rate",
+   "country": "USD",
+   "date": "2026-12-09T14:00:00-05:00",
+   "impact": "High",
+   "forecast": "4.25%",
+   "previous": "4.00%",
+   "url": "https://www.forexfactory.com/calendar/1-us-federal-funds-rate"
+  },
+  {
+   "title": "FOMC Economic Projections",
+   "country": "USD",
+   "date": "2026-12-09T14:00:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/527-us-fomc-economic-projections"
+  },
+  {
+   "title": "FOMC Statement",
+   "country": "USD",
+   "date": "2026-12-09T14:00:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/4-us-fomc-statement"
+  },
+  {
+   "title": "FOMC Press Conference",
+   "country": "USD",
+   "date": "2026-12-09T14:30:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/512-us-fomc-press-conference"
+  },
+  {
+   "title": "Core CPI m/m",
+   "country": "USD",
+   "date": "2026-12-10T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "url": "https://www.forexfactory.com/calendar/79-us-core-cpi-mm"
+  },
+  {
+   "title": "Core CPI y/y",
+   "country": "USD",
+   "date": "2026-12-10T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "2.9%",
+   "previous": "2.6%",
+   "url": "https://www.forexfactory.com/calendar/933-us-core-cpi-yy"
+  },
+  {
+   "title": "CPI m/m",
+   "country": "USD",
+   "date": "2026-12-10T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "-0.1%",
+   "previous": "0.4%",
+   "url": "https://www.forexfactory.com/calendar/78-us-cpi-mm"
+  },
+  {
+   "title": "CPI y/y",
+   "country": "USD",
+   "date": "2026-12-10T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "3.7%",
+   "previous": "3.7%",
+   "url": "https://www.forexfactory.com/calendar/884-us-cpi-yy"
+  },
+  {
+   "title": "FOMC Member Waller Speaks",
+   "country": "USD",
+   "date": "2026-12-11T14:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/839-us-fomc-member-waller-speaks"
   }
  ],
  "nass": [
@@ -2078,7 +2177,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-06T03:19:08+00:00",
+ "reportsCheckedAt": "2026-12-06T13:40:52+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2459,8 +2558,6 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-06T03:19:08+00:00",
- "failingSince": {
-  "WASDE": "2026-12-06T03:19:08+00:00"
- }
+ "latestCheckedAt": "2026-12-06T13:40:52+00:00",
+ "failingSince": {}
 }
