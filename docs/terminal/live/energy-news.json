@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-06T01:11:40Z",
-  "collectedAt": "2026-12-06T01:11:40Z",
+  "checkedAt": "2026-12-06T09:25:45Z",
+  "collectedAt": "2026-12-06T09:25:45Z",
   "articles": [
     {
       "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
@@ -24,20 +24,20 @@
       "via": "rss"
     },
     {
-      "title": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo",
-      "publishedAt": "2026-12-05T12:26:28Z",
-      "source": "Reuters",
+      "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWtITzQwMXhuVDhsbEJKRVl0R1Nqd3E2OWdzQ0tIaF9YM2FmNDZMVmVJb0ROOGFPb2ZDbVVQSjZEdWszellFT1hjR1hnVnJBdmJiS2doaEROSmttS2w2bjkxdTdtaEVsbF9vZUFtR2l6RV9NUHFNd1FMQVk2NGRMREVPOTRYTndrbGM2SXNqa0J5clVQVzQwT2pkSll6b0FtTG9MUkZrcTRoV202a0JrQ3BUU08",
+      "publishedAt": "2026-12-05T14:33:35Z",
+      "source": "Bloomberg",
       "topics": [
         "shipping"
       ],
       "via": "google"
     },
     {
-      "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWtITzQwMXhuVDhsbEJKRVl0R1Nqd3E2OWdzQ0tIaF9YM2FmNDZMVmVJb0ROOGFPb2ZDbVVQSjZEdWszellFT1hjR1hnVnJBdmJiS2doaEROSmttS2w2bjkxdTdtaEVsbF9vZUFtR2l6RV9NUHFNd1FMQVk2NGRMREVPOTRYTndrbGM2SXNqa0J5clVQVzQwT2pkSll6b0FtTG9MUkZrcTRoV202a0JrQ3BUU08",
-      "publishedAt": "2026-12-05T12:24:25Z",
-      "source": "Bloomberg",
+      "title": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo",
+      "publishedAt": "2026-12-05T12:26:28Z",
+      "source": "Reuters",
       "topics": [
         "shipping"
       ],
@@ -205,6 +205,16 @@
       "via": "google"
     },
     {
+      "title": "Thailand Touts Use of Biofuels With Vehicle Trade-in Incentives",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd1BXWmNqMEJENG9XNC1QVUhjbmF6MEthNUN6Q0RIWUVjRkdOczdMRUp2LVVjOUg5bW1hdjlZNnpTUjRkSk5UNlpEZUc1YnFtb2pRaXo3NEg0eFpMejhFQkJyek1IWm42VGJaX3NBblpkVFdSby1yWmxyRmIzQ0l5cExaVFM1Slp6cFc5QjFqbDJ3dUhMeWFXZ3V6QTJJUTVIdXRaeGxkVmZCNXdYaEJaTURiYUo",
+      "publishedAt": "2026-12-04T11:22:36Z",
+      "source": "Bloomberg",
+      "topics": [
+        "biofuels"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
       "publishedAt": "2026-12-04T11:19:33Z",
@@ -233,6 +243,17 @@
         "shipping"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Malaysia’s crude palm oil prices decline amid weak export demand",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemVBTVpqZTloZUNXa0VFMGp3UEhlQ3d4UEplNmN5b3Nja3lyNDBzRFJRTGhqV08xUjhpcGgwRGVrRHRtZE9oSFFFMVJDUWVXTjRocDhpVzg3NV83MlhvZG9USEJkMU04N256YkZ3dWFJM3VVamNJXzJlaGhxZGt3RHJJS2QxWi1pR18xYkRCQjR3Q3pTVzBDT2hwOUh6UzVj",
+      "publishedAt": "2026-12-04T09:25:57Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils",
+        "energy"
+      ],
+      "via": "google"
     },
     {
       "title": "Argentina sanctions four more companies, funds over Falklands oil project",
@@ -924,6 +945,16 @@
       "via": "rss"
     },
     {
+      "title": "Nigeria's Dangote refinery shares jump 30% in record Africa IPO debut",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw",
+      "publishedAt": "2026-12-01T14:28:34Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "How Romania is strengthening its position in the European sunseed and sunoil markets",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmNZWE5wTkhldDBWQWl5LWdnYW1LX3ZKQW1UQU1mUUpXX3dzalNmREx6XzU1MUxsWHhXTFBsU1JpNktfRDNuUmNyVjdvbHl4T1V5em5BY0RzMUdHSUNkSUJWUnZkVDl1eUkxdjN2eG9zOW5Zd0phMUtGY1RtQXY3V3lvTmZxTHhKWjdXWWtGM1poWFE2QjAtWmx2eUk1VDJITW9iTmVaUlVkWEhBUFB6NVJ1UlNsYXV0SlhnYw",
       "publishedAt": "2026-12-01T14:20:24Z",
@@ -1216,16 +1247,6 @@
       "via": "rss"
     },
     {
-      "title": "India cuts windfall tax on diesel and jet fuel exports",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGYzOVZVLWdWa3FPc3VZVlJyOFQwNmlIVVVfM3NsWFRUTGNsSjBjcDdfclpjNDBHZDV0cWFLel9oWTUwbTNtLWl2QURRRFlLMjh4clJVdVRDSF9MV05jU2ZLOTdOTWlUcEVZallMeS1OOVNqOFJ4Wi1RWWZyUEIwZm5BYmdPa0hEa1B6OS1MWmp5RXNxbGZkbUs5dHJiYXNRMURPZ2cxVG4",
-      "publishedAt": "2026-11-30T15:29:26Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm oil prices in Malaysia decline amid high inventories in India and China",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWtxbDZ0MEFlVEZJSXk5SkxGZHVSbE8yVElnT0R4ektyeVVRZU9vczZEQkZtZGFkaFRqdXJBeDhhX1ExM2lzRkhqcjhCcXk5eG54SVJSVl9EQ1FjLXZ2Sy12N092YnZJXzdueFN6LXUyRHozZW1vbHNNTlRLLWM2Wmg0RTdOUXN0dXhWbzNYaTQ0MmFlc3NYNGZ1MTdIcEF6S3BtWlBueWtlTXUxdE92TUZ3",
       "publishedAt": "2026-11-30T13:30:40Z",
@@ -1419,16 +1440,6 @@
       "title": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnVXdVB0dnZadGNmV25uUFZFUWlURUJKcXAzRmJEU0cyRWczZVN5LWQ0cUZyWEljd3VZR3c1T1cwbTJmdGhQMEQ2alkzOVVTbkVrZmxMRnFRc01vM1M4d294d09Bek85cl9pQk1fNTQ3M1JUcm1hdkN5VEIzcFRRZng4eUJmd2FZcm5CR3Nvdks0T2hiRWdHQXA2di1rU0Q1S3JneUVaUkQ",
       "publishedAt": "2026-11-29T19:21:11Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "OPEC+ Extends Output Capacity Review Into 2027, Delegates Say",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEZFNFM0ZUtWT3VXUGdaQnZjSnI4X3BNZTVBWFhsaXpnSWgyRnhSRTBoYU5KOFFNbkQ3X2pycnBNSWQ1QnNHTm1CczVPMVZ3elVEMHc5WDFSSE92a0prX2hSNDJNZHlYbGw5X09pV05KZ0ZoWW9remwwUTdkS252ZW51VFlLcFpVNmlnc05yV0Z2MktKcmdWY3oxV0J1dTJFb3dWSjQzWjNmaVdBU0ZF",
-      "publishedAt": "2026-11-29T15:25:27Z",
       "source": "Bloomberg",
       "topics": [
         "energy"
@@ -1634,16 +1645,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "India needs a Black Sea export corridor for both grain and edible oils",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTzUyMHE3WUFMVjNSS2JDOUY3c0tkWkJoRjN4TldtcjJxV1l1UnBnVWpQc0h1QVNrcWw1dWlIZ1FQaDh3NWZITVVlMzhHck5VdGhRMFg4R3JXVWU3LThpa0pIRmpKTUpMY2RRbDRVaU1VTldOekVBUlZvM3JuNU1KV25QaGF0UmlwUGI1c19mVVBWTFhobmpOXzkyZUN6MU41OWxxMGhhV056dw",
-      "publishedAt": "2026-11-26T10:46:17Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
