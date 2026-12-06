@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-06T09:25:45Z",
-  "collectedAt": "2026-12-06T09:25:45Z",
+  "checkedAt": "2026-12-06T18:11:02Z",
+  "collectedAt": "2026-12-06T18:11:02Z",
   "articles": [
+    {
+      "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+      "publishedAt": "2026-12-06T14:23:08Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
       "url": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
@@ -225,6 +235,16 @@
       "via": "rss"
     },
     {
+      "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb19xaHlNSXluZzVoM0JuamtEbmtTbzBzSkJEbDBUQTQxZnNLQkhWWkp2S1BoTmEyS1M2MUpHNDFNcU1tc1cxU1NwTnBpbkhSWDVhalZ1alRna0M4V205THBkaGdJaUtfd2hyMDR1OGtKR0FhcWhnMVFsX3RGTFNuLWpFNlMydnFDWkYw",
+      "publishedAt": "2026-12-04T11:19:33Z",
+      "source": "The New York Times",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Venezuelan crude keeps flowing to Spain at record pace",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTZ5b28yQjlYcHAxT1VyUTlDTm82N1Zac2VWa1ViOEpFZzdxcnRPbXlGSUZkWUhGaFVfMlJNbm5ySHhxUjluTGRCZm1KbGkzcnJjbFJvcE1QdnpaWWNoZy1GS0wwYWpnaUotUXlfTVJYeHJUVENrRHlwVzAtdXloS0ZWaGtqdE4wZDFNT21HYmRCNVI1R1JVMDZmcS1Jbl9PSFE",
       "publishedAt": "2026-12-04T10:27:43Z",
@@ -266,7 +286,7 @@
       "via": "google"
     },
     {
-      "title": "Malaysian Palm Oil Eyes Weekly Loss as Weak Exports Weigh",
+      "title": "Palm Oil Eyes Weekly Loss as Weak Exports Weigh",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cVA2QkNpRlQtZjhfY0daTV9HY3hxQlVmTmhwWGhBTGJLOENxenJXUzhMWkg0cldubTIzSnY3SWNKdWVCcmhheU9JdFIzQ1VqZ2NqbUYybEYyVFJ2ZVRCNkxZazgzMGpDUm9n",
       "publishedAt": "2026-12-04T04:14:54Z",
       "source": "Trading Economics",
@@ -1437,16 +1457,6 @@
       "via": "rss"
     },
     {
-      "title": "OPEC+ Delays Decisions on Output, Capacity at Key Meeting",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnVXdVB0dnZadGNmV25uUFZFUWlURUJKcXAzRmJEU0cyRWczZVN5LWQ0cUZyWEljd3VZR3c1T1cwbTJmdGhQMEQ2alkzOVVTbkVrZmxMRnFRc01vM1M4d294d09Bek85cl9pQk1fNTQ3M1JUcm1hdkN5VEIzcFRRZng4eUJmd2FZcm5CR3Nvdks0T2hiRWdHQXA2di1rU0Q1S3JneUVaUkQ",
-      "publishedAt": "2026-11-29T19:21:11Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
       "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
       "publishedAt": "2026-11-29T15:08:11Z",
@@ -2174,16 +2184,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "U.S. crude oil imports from Venezuela in July were highest since 2017",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
-      "publishedAt": "2026-11-06T14:00:00Z",
-      "source": "EIA",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2214,7 +2214,7 @@
         "google",
         "rss"
       ],
-      "articles": 19
+      "articles": 20
     },
     {
       "name": "UkrAgroConsult",
@@ -2242,7 +2242,7 @@
       "channels": [
         "rss"
       ],
-      "articles": 3
+      "articles": 2
     },
     {
       "name": "AIE",
