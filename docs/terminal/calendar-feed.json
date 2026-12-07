@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-06",
  "forexWeekEnd": "2026-12-12",
- "forexCheckedAt": "2026-12-07T03:36:16+00:00",
+ "forexCheckedAt": "2026-12-07T15:41:33+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -681,24 +681,6 @@
    "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/6604",
    "status": "official",
    "period": ""
-  },
-  {
-   "id": "bcba-2026-10-22",
-   "kind": "bcba",
-   "date": "2026-10-22",
-   "at": "",
-   "url": "https://www.bolsadecereales.com/estimaciones-informes",
-   "status": "usual",
-   "period": ""
-  },
-  {
-   "id": "fas-export-sales-2026-10-22",
-   "kind": "fas-export-sales",
-   "date": "2026-10-22",
-   "at": "2026-10-22T08:30:00-04:00",
-   "url": "https://www.fas.usda.gov/programs/export-sales-reporting-program",
-   "status": "rule",
-   "period": "Semaine close le 15/10"
   },
   {
    "id": "usda-inspections-2026-10-26",
@@ -2105,6 +2087,24 @@
    "period": ""
   },
   {
+   "id": "bcba-2027-05-06",
+   "kind": "bcba",
+   "date": "2027-05-06",
+   "at": "",
+   "url": "https://www.bolsadecereales.com/estimaciones-informes",
+   "status": "usual",
+   "period": ""
+  },
+  {
+   "id": "fas-export-sales-2027-05-06",
+   "kind": "fas-export-sales",
+   "date": "2027-05-06",
+   "at": "2027-05-06T08:30:00-04:00",
+   "url": "https://www.fas.usda.gov/programs/export-sales-reporting-program",
+   "status": "rule",
+   "period": "Semaine close le 29/04"
+  },
+  {
    "id": "wasde-2027-05-12",
    "kind": "wasde",
    "date": "2027-05-12",
@@ -2177,7 +2177,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-07T03:36:16+00:00",
+ "reportsCheckedAt": "2026-12-07T15:41:33+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2558,8 +2558,8 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-07T03:36:16+00:00",
+ "latestCheckedAt": "2026-12-07T15:41:33+00:00",
  "failingSince": {
-  "Rapports · usda-inspections": "2026-12-07T03:36:16+00:00"
+  "WASDE": "2026-12-07T15:41:33+00:00"
  }
 }
