@@ -1,8 +1,48 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-06T18:11:02Z",
-  "collectedAt": "2026-12-06T18:11:02Z",
+  "checkedAt": "2026-12-07T00:35:51Z",
+  "collectedAt": "2026-12-07T00:35:51Z",
   "articles": [
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 7",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+      "publishedAt": "2026-12-06T23:03:02Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
+      "url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
+      "publishedAt": "2026-12-06T22:41:01Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0bTRxaEJBZmplMFAxZGVLdW4wclF1WUpJSkxtVzdhajBXbkoyMkh3eFVoZE1FQVdmZG5VNzU4bXg2WFVkRElXVTRRWDdLYS1Na3lTVU4yZTRFWmV5SUFFa0NDN3g2ajV0NEtfdA",
+      "publishedAt": "2026-12-06T21:51:50Z",
+      "source": "The New York Times",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP",
+      "publishedAt": "2026-12-06T21:40:04Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
       "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
@@ -1247,16 +1287,6 @@
       "via": "rss"
     },
     {
-      "title": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemZ0VjlObG5vbzU4Q1pndEJWeXp2RkJWNTVNekJaRmRFNi1wY0N6WE5kUFVMeDFKOVFzTEpLdHN1Tl83VGdjSnlGZWE2TUg1MXVWaExHVnhUZE1nN0Y2NGdiYmd4LU8yV2V1MmJtZV8wV1hNZkZaRmEwTVhqT05yam1nWk1qN1RJOE9nZ0V3Z2tuUW1QWjhyck1scndTWkZTUnZVUTR2d3ZRWGpncmVIN0NwcTB1UUFVU2o0eHplNA",
-      "publishedAt": "2026-11-30T15:49:32Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
       "publishedAt": "2026-11-30T15:48:08Z",
@@ -1445,16 +1475,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Nov. 30",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
-      "publishedAt": "2026-11-29T23:08:36Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
@@ -1826,16 +1846,6 @@
       "source": "gCaptain",
       "topics": [
         "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Drone-Hit Russian Cargo Ship Leaves Finnish Waters Despite Sanctions Hold",
-      "url": "https://gcaptain.com/drone-hit-russian-cargo-ship-leaves-finnish-waters-despite-sanctions-hold/",
-      "publishedAt": "2026-11-23T16:01:55Z",
-      "source": "gCaptain",
-      "topics": [
-        "policy"
       ],
       "via": "rss"
     },
@@ -2214,7 +2224,7 @@
         "google",
         "rss"
       ],
-      "articles": 20
+      "articles": 21
     },
     {
       "name": "UkrAgroConsult",
