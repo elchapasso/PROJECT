@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:12:16.215Z",
+  "updatedAt": "2026-12-07T07:05:54.654Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -78,6 +78,12 @@
           "value": 796,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-vlsfo-lsmgo-and-hsfo-prices-all-fall-8504"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 827,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-and-lsmgo-prices-rise-over-the-weekend-hsfo-falls-8514"
         }
       ]
     },
@@ -148,6 +154,12 @@
           "value": 61100,
           "source": "Baltic Exchange",
           "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 62861,
+          "source": "Baltic Exchange (via The Edge Malaysia)",
+          "url": "https://theedgemalaysia.com/node/828559"
         }
       ]
     },
@@ -224,6 +236,12 @@
           "value": 52300,
           "source": "Baltic Exchange",
           "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 68483,
+          "source": "Baltic Exchange (via The Edge Malaysia)",
+          "url": "https://theedgemalaysia.com/node/828559"
         }
       ]
     }

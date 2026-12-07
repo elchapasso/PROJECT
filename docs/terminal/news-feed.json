@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-05T07:12:23.864Z",
+  "updatedAt": "2026-12-07T07:08:59.609Z",
   "items": [
+    {
+      "id": "2026-12-07-mys-fcpo-troisieme-baisse",
+      "date": "2026-12-07",
+      "time": "Mi-séance Kuala Lumpur",
+      "product": "palm",
+      "origin": "mys",
+      "category": "trade",
+      "title": "FCPO février cède 22 MYR à 4 264 MYR/t à la mi-séance, troisième baisse d’affilée avant les chiffres MPOB de jeudi",
+      "summary": "Le contrat de février sur Bursa Malaysia perdait 22 MYR (−0,51 %) à 4 264 MYR/t à la mi-journée lundi, après une ouverture en hausse dans le sillage de Dalian (huile de soja +0,1 %, palme +0,75 %). Une enquête Reuters annonce un nouveau record des stocks malaisiens fin novembre : le repli de la production après le record d’octobre ne compense pas la chute des exportations. Le ringgit s’est raffermi de 0,31 % face au dollar et le Brent gagnait 1,5 % à 93 USD/b.",
+      "number": "4 264 MYR/t",
+      "variation": "−22 MYR/t (−0,51 %) à la mi-journée",
+      "period": "Séance du 7 déc. 2026, mi-journée",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Des stocks malaisiens attendus à un nouveau record et une demande d’exportation atone pèsent sur la palme ; un ringgit plus ferme la renchérit en outre pour les acheteurs étrangers.",
+      "caveat": "Un brut qui reste au-dessus de 93 USD/b ou des chiffres MPOB moins lourds que prévu jeudi relanceraient les achats.",
+      "morocco": "Pour Casablanca, une palme sous pression avant le MPOB du 10 décembre creuse l’écart avec le tournesol ; la couverture des lots de janvier-février se jouera sur ces chiffres.",
+      "source": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40452419/palm-slips-for-third-day-on-stock-worries-weak-exports"
+    },
+    {
+      "id": "2026-12-07-world-soutes-singapour-827",
+      "date": "2026-12-07",
+      "time": "12:00 Singapour",
+      "product": "freight",
+      "origin": "world",
+      "category": "energy",
+      "title": "Soutes : le VLSFO remonte de 31 USD/t à 827 USD/t à Singapour sur le week-end, le HSFO recule à 583 USD/t",
+      "summary": "Selon ENGINE, le VLSFO valait 827 USD/t à Singapour lundi à midi (heure locale), en hausse de 31 USD/t par rapport à vendredi, à son plus haut depuis plusieurs jours. Le gazole marin à basse teneur en soufre (LSMGO) gagne 7 USD/t à 1 069 USD/t, tandis que le fioul à haute teneur en soufre (HSFO) perd 11 USD/t à 583 USD/t.",
+      "number": "827 USD/t",
+      "variation": "+31 USD/t sur le week-end",
+      "period": "7 déc. 2026",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Des soutes plus chères augmentent directement le coût des voyages, surtout pour les lots de palme d’Indonésie et de Malaisie qui se ravitaillent à Singapour.",
+      "caveat": "Le mouvement efface tout juste la baisse de vendredi : un repli du brut suffirait à le défaire.",
+      "morocco": "Avec ce relevé et le rapport Baltic, l’estimation de la page Fret pour un lot de 4 kt de palme de Dumai via Suez passe d’environ 92 à 100 USD/t.",
+      "source": "ENGINE",
+      "url": "https://www.engine.online/news/singapores-vlsfo-and-lsmgo-prices-rise-over-the-weekend-hsfo-falls-8514"
+    },
+    {
+      "id": "2026-12-07-world-brent-attaques-emirats",
+      "date": "2026-12-07",
+      "time": "05:13 GMT",
+      "product": "energy",
+      "origin": "world",
+      "category": "energy",
+      "title": "Brent à 93,05 USD/b (+1,55 %) lundi matin après des attaques de pétroliers au large des Émirats",
+      "summary": "Le Brent gagnait 1,42 USD à 93,05 USD/b et le WTI 1,27 USD à 84,42 USD/b lundi à 05:13 GMT, après un recul d’environ 1,4 % vendredi. La société Marisks recense six attaques possibles de pétroliers au large de la côte est des Émirats en 48 heures, dont le pétrolier indien Desh Viraat touché le 5 décembre au mouillage de Fujaïrah. Les retards au Bosphore renchérissent les exportations russes via la Méditerranée, mais l’AIE prévoit toujours un excédent mondial au quatrième trimestre.",
+      "number": "93,05 USD/b",
+      "variation": "+1,42 USD (+1,55 %)",
+      "period": "7 déc. 2026, 05:13 GMT",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Un brut plus cher améliore l’intérêt économique du biodiesel et de l’HVO, ce qui soutient les huiles de soja et de palme, et pousse les soutes à la hausse.",
+      "caveat": "L’excédent attendu par l’AIE et la baisse des prix saoudiens pour l’Asie peuvent effacer ce rebond si les attaques restent sans suite.",
+      "morocco": "Le rebond du brut efface une partie de la détente des soutes de la semaine dernière : le fret des lots vers Casablanca ne baissera pas tant qu’Ormuz reste sous tension.",
+      "source": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40452406/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks"
+    },
+    {
+      "id": "2026-12-07-rus-sfo-saint-petersbourg",
+      "date": "2026-12-07",
+      "time": "",
+      "product": "sfo",
+      "origin": "rus",
+      "category": "logistics",
+      "title": "Russie : l’huile de tournesol cote 1 180-1 190 USD/t FOB Saint-Pétersbourg, nouvelle base d’export faute de ports du Sud",
+      "summary": "Avec des ports du Sud presque à l’arrêt depuis la mi-juillet (infrastructures endommagées, risques de navigation), Saint-Pétersbourg devient la base de cotation de l’huile de tournesol russe : 1 180-1 190 USD/t FOB début décembre selon ProZerno, 1 177 USD/t selon OleoScope, soit −4,3 % sur novembre et −10,2 % sous le pic d’octobre. Les expéditions maritimes de novembre sont estimées à environ 220 000 t (ProZerno, provisoire), contre 530 000 t pour l’ensemble des exportations de novembre 2025. L’Inde, premier client (1,02 Mt sur dix mois), est surtout servie depuis la Baltique.",
+      "number": "1 180-1 190 USD/t",
+      "variation": "−4,3 % sur novembre (OleoScope)",
+      "period": "Début déc. 2026, FOB Saint-Pétersbourg",
+      "impact": "mixed",
+      "intensity": 1,
+      "horizon": "medium",
+      "status": "estimate",
+      "transmission": "Les prix FOB russes reculent avec la demande, mais le détour par la Baltique allonge les trajets et plafonne les volumes exportables : l’huile russe est moins disponible pour la Méditerranée, ce qui limite la baisse.",
+      "caveat": "Une réouverture durable de Novorossiïsk et des ports de la mer d’Azov remettrait d’importants volumes sur le marché et accentuerait la baisse.",
+      "morocco": "Une huile russe chargée en Baltique ne correspond plus au lot type de Novorossiïsk de la page Fret : le trajet vers Casablanca est plus long et le fret plus cher que l’estimation mer Noire.",
+      "source": "UkrAgroConsult (ProZerno, OleoScope)",
+      "url": "https://ukragroconsult.com/en/news/fob-st-petersburg-is-becoming-the-new-export-basis-for-russian-sunflower-oil/"
+    },
+    {
+      "id": "2026-12-07-world-fret-attaques-fujairah",
+      "date": "2026-12-07",
+      "time": "",
+      "product": "freight",
+      "origin": "world",
+      "category": "geo",
+      "title": "Golfe d’Oman : un VLCC indien touché à Fujaïrah, six attaques possibles de pétroliers en 48 heures au large des Émirats",
+      "summary": "Selon Marisks, cité par Reuters, six attaques de pétroliers ont pu avoir lieu en 48 heures au large de la côte est des Émirats, autour des mouillages de Fujaïrah, Khor Fakkan et Dibba, visant notamment deux pétroliers de brut, un pétrolier de produits et un gazier. Le Desh Viraat, sous pavillon indien, a été touché le 5 décembre par un projectile à Fujaïrah ; ses 33 marins sont sains et saufs. Marisks y voit une dégradation sérieuse de la sûreté maritime dans la zone.",
+      "number": "6 attaques possibles",
+      "variation": "en 48 heures",
+      "period": "5-6 déc. 2026",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Fujaïrah est le premier port de soutage du Moyen-Orient : la menace sur ses mouillages entretient la hausse des soutes et des surprimes de risque, qui se diffusent aux taux des tankers produits utilisés aussi pour les huiles végétales.",
+      "caveat": "Si les attaques restent sans suite et que les chargements du Golfe se maintiennent, l’effet sur le fret des huiles vers la Méditerranée resterait limité.",
+      "morocco": "Aucune route d’huile vers Casablanca ne passe par Ormuz, mais la palme d’Asie paie des soutes et des affrètements plus chers ; la page Fret intègre la hausse des soutes à Singapour au 7 décembre.",
+      "source": "Reuters (via Arab News)",
+      "url": "https://www.arabnews.com/middle-east/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend-3015501"
+    },
+    {
+      "id": "2026-12-05-bra-secheresse-mato-grosso",
+      "date": "2026-12-05",
+      "time": "12:21 Brasília",
+      "product": "soy",
+      "origin": "bra",
+      "category": "weather",
+      "title": "Brésil : pluies inférieures de 30 à 50 % à la normale au Mato Grosso, jusqu’à −80 % dans le Matopiba selon EarthDaily",
+      "summary": "Le suivi satellitaire d’EarthDaily publié vendredi montre que les pluies du 23 novembre au 2 décembre ont été de 30 à 50 % inférieures à la moyenne historique sur une grande partie du Mato Grosso, et jusqu’à 80 % inférieures dans certaines zones du Matopiba (moins de 15 mm). L’humidité des sols du Mato Grosso est sous la moyenne et sous celle de 2024/25, sans atteindre la sévérité de 2023/24. Les pertes ne sont pas chiffrables à ce stade ; Conab prévoit 30 à 70 mm de pluie sur une grande partie du Centre-Ouest jusqu’au 8 décembre.",
+      "number": "−30 à −50 %",
+      "variation": "jusqu’à −80 % dans le Matopiba",
+      "period": "Pluies du 23 nov. au 2 déc. 2026",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "medium",
+      "status": "estimate",
+      "transmission": "Un déficit de pluie pendant l’installation des cultures menace les rendements du premier exportateur mondial, après une première révision en baisse de la récolte par AgResource : un soutien pour le soja et le tourteau.",
+      "caveat": "Si les pluies prévues jusqu’au 8 décembre se confirment, les cultures se rétabliraient et une récolte record resterait possible.",
+      "morocco": "Un Brésil moins abondant soutiendrait l’huile de soja sud-américaine, y compris argentine, achetée par le Maroc ; à suivre avant le relevé Conab du 15 décembre.",
+      "source": "Dinheiro Rural (EarthDaily, Conab)",
+      "url": "https://dinheirorural.com.br/falta-chuva-soja-mato-grosso-matopiba-safra-2026-2027"
+    },
     {
       "id": "2026-12-05-arg-tournesol-stocks-graines",
       "date": "2026-12-05",
@@ -66,6 +198,28 @@
       "morocco": "Davantage d’huile triturée dans l’UE élargit l’offre de proximité (Bulgarie, Roumanie) pour des lots vers Casablanca, en complément de la mer Noire.",
       "source": "UkrAgroConsult (OleoScope)",
       "url": "https://ukragroconsult.com/en/news/eu-increases-sunseed-imports-by-35-amid-declining-meal-purchases/"
+    },
+    {
+      "id": "2026-12-05-world-palmiste-record-banque-mondiale",
+      "date": "2026-12-05",
+      "time": "",
+      "product": "pko",
+      "origin": "world",
+      "category": "trade",
+      "title": "Huile de palmiste : record historique à 2 630 USD/t en novembre (+15 %), l’huile de palme recule à 1 086 USD/t",
+      "summary": "D’après les prix mensuels de la Banque mondiale repris par UkrAgroConsult, l’huile de palmiste a atteint en moyenne 2 630 USD/t en novembre, un record, contre 2 287 USD/t en octobre (+15 %). L’huile de coco suit (+5,2 % à 2 134 USD/t), tandis que l’huile de palme recule de 3,5 % à 1 086 USD/t et l’huile de soja de 8,2 % à 1 420 USD/t. L’écart entre palmiste et palme atteint 1 544 USD/t.",
+      "number": "2 630 USD/t",
+      "variation": "+15 % sur octobre",
+      "period": "Moyenne de novembre 2026",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Un palmiste à plus du double de la palme rend les huiles lauriques très chères pour l’oléochimie et l’alimentaire, qui cherchent des substituts comme la coco : un soutien pour les lauriques, sans effet direct sur le CPO, lui-même en baisse.",
+      "caveat": "Une reprise saisonnière de la production de régimes en Indonésie et en Malaisie détendrait l’offre de palmiste et ferait refluer la prime.",
+      "morocco": "Peu d’effet sur les achats d’huile de palme brute pour Casablanca ; en revanche, les utilisateurs marocains de palmiste (margarines, biscuiterie) font face à des offres nettement plus chères.",
+      "source": "UkrAgroConsult (Banque mondiale)",
+      "url": "https://ukragroconsult.com/en/news/global-palm-kernel-oil-prices-reach-an-all-time-high/"
     },
     {
       "id": "2026-12-04-world-brent-semaine-4pct",
@@ -154,6 +308,28 @@
       "morocco": "Le fret des lots de palme de Dumai et Port Klang vers Casablanca profite de ce repli ; la page Fret intègre ce relevé du 4 décembre.",
       "source": "ENGINE",
       "url": "https://www.engine.online/news/singapores-vlsfo-lsmgo-and-hsfo-prices-all-fall-8504"
+    },
+    {
+      "id": "2026-12-04-arg-girasol-rosario-430",
+      "date": "2026-12-04",
+      "time": "",
+      "product": "sun",
+      "origin": "arg",
+      "category": "trade",
+      "title": "Argentine : le tournesol livré en décembre recule de 10 USD à 430 USD/t à Rosario, 440 USD/t proposés sur janvier-mai",
+      "summary": "Sur le marché physique de Rosario, la graine de tournesol pour livraison en décembre est passée de 440 à 430 USD/t lors de la séance du 3 décembre. Les acheteurs proposent jusqu’à 440 USD/t pour janvier à mai 2027 : janvier et février sont stables, mars, avril et mai cèdent 10 USD/t. Aucune offre n’est faite sur le tournesol à haute teneur oléique.",
+      "number": "430 USD/t",
+      "variation": "−10 USD/t",
+      "period": "Séance du 3 déc. 2026, livraison décembre",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "À l’approche de la récolte, les usines argentines baissent leurs prix d’achat : une graine moins chère allège le coût de trituration et, à terme, le prix de l’huile argentine.",
+      "caveat": "Le faible niveau des stocks de graines avant la récolte peut pousser les usines à relever leurs prix pour s’approvisionner jusqu’en janvier.",
+      "morocco": "Une graine argentine moins chère à la récolte rend plus probables des offres d’huile argentine compétitives pour février-mars, face aux lots de mer Noire.",
+      "source": "DataPortuaria (marché physique de Rosario)",
+      "url": "https://dataportuaria.com/en/argentina/current-affairs/el-girasol-bajo-a-us-430-por-tonelada-para-entrega-en-diciembre-en-rosario"
     },
     {
       "id": "2026-12-04-bra-paranagua-real-faible",
@@ -308,6 +484,28 @@
       "morocco": "À 1 370 USD/t CFR en Méditerranée orientale, l’huile de tournesol de mer Noire se détend : un repère utile pour négocier les lots de 6-8 kt vers Casablanca.",
       "source": "UkrAgroConsult",
       "url": "https://ukragroconsult.com/en/news/rising-logistics-costs-limit-sunseed-price-recovery-in-ukraine/"
+    },
+    {
+      "id": "2026-12-04-world-baltic-tankers-s49",
+      "date": "2026-12-04",
+      "time": "",
+      "product": "freight",
+      "origin": "world",
+      "category": "logistics",
+      "title": "Tankers produits : le panier MR Atlantique bondit de 16 180 USD/jour à 68 483 USD/jour, TC6 en Méditerranée à 62 861 USD/jour",
+      "summary": "Le rapport hebdomadaire du Baltic Exchange du 4 décembre (semaine 49) montre un net raffermissement des MR dans l’Atlantique : le panier de triangulation passe de 52 303 à 68 483 USD/jour, avec TC14 (golfe des États-Unis-Europe) à WS408, soit 59 158 USD/jour, et TC21 (golfe des États-Unis-Caraïbes) à 82 337 USD/jour contre 41 191. En Méditerranée, TC6 (30 kt) gagne environ 6 points à WS348, soit 62 861 USD/jour en aller-retour (+1 753 USD).",
+      "number": "68 483 USD/jour (MR Atlantique)",
+      "variation": "+16 180 USD/jour sur la semaine",
+      "period": "Semaine 49, au 4 déc. 2026",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Le panier MR Atlantique sert de référence à l’affrètement des tankers Handy qui chargent l’huile de soja argentine : sa hausse renchérit directement les lots de 18 à 24 kt, alors que TC6 ne progresse que modestement pour les petits tankers de mer Noire.",
+      "caveat": "Les taux MR de l’Atlantique sont très volatils : la tension du golfe des États-Unis peut retomber en une ou deux semaines, comme fin novembre.",
+      "morocco": "Sur la page Fret, l’estimation pour un lot de 18 kt d’huile de soja de Rosario passe d’environ 84 à 95 USD/t avec ce rapport ; les lots de tournesol de mer Noire (6-8 kt) bougent peu.",
+      "source": "Baltic Exchange (via The Edge Malaysia)",
+      "url": "https://theedgemalaysia.com/node/828559"
     },
     {
       "id": "2026-12-04-world-brent-production-us",
@@ -2290,56 +2488,53 @@
     }
   ],
   "brief": {
-    "date": "2026-12-05",
-    "headline": "Brut en baisse de 4 % sur la semaine : palme et huile de soja reculent vendredi, l’huile de tournesol russe au plus bas depuis 11 mois, l’Argentine à court de graines.",
+    "date": "2026-12-07",
+    "headline": "Brut et soutes rebondissent après des attaques de pétroliers au large des Émirats ; la palme recule avant le MPOB et le fret MR Atlantique s’envole.",
     "points": [
       {
         "complex": "soy",
-        "impact": "negative",
-        "text": "L’huile de soja mars cède 62 points à 59,86 ¢/lb vendredi mais reste stable sur la semaine ; le soja janvier perd 8,25 cents en une semaine. Le real faible (5,86 BRL/USD) pousse les ventes brésiliennes. Léger soutien : la trituration argentine ralentit en octobre (−5,7 %).",
+        "impact": "positive",
+        "text": "Le Mato Grosso a reçu 30 à 50 % de pluie de moins que la normale fin novembre, jusqu’à −80 % dans le Matopiba : un soutien si les pluies annoncées jusqu’au 8 décembre manquent. Dernière clôture à Chicago vendredi : huile de soja mars à 59,86 ¢/lb.",
         "ids": [
-          "2026-12-04-us-cbot-huile-semaine-stable",
-          "2026-12-04-bra-paranagua-real-faible",
-          "2026-12-05-arg-trituration-soja-octobre"
+          "2026-12-05-bra-secheresse-mato-grosso",
+          "2026-12-04-us-cbot-huile-semaine-stable"
         ]
       },
       {
         "complex": "sun",
-        "impact": "negative",
-        "text": "L’huile FOB mer Noire recule à 1 165 USD/t (−95 USD sur un mois), le printemps 2027 au plus bas depuis 11 mois ; la Méditerranée orientale cote 1 370 USD/t CFR. Contrepoint : l’Argentine manque de graines (stocks −34 %) jusqu’à la récolte de janvier et l’UE importe 35 % de graines en plus.",
+        "impact": "mixed",
+        "text": "La Russie exporte désormais son huile depuis Saint-Pétersbourg (1 180-1 190 USD/t FOB) et n’aurait expédié qu’environ 220 000 t par mer en novembre ; en Argentine, la graine recule à 430 USD/t à Rosario à l’approche de la récolte.",
         "ids": [
-          "2026-12-04-rus-sfo-fob-plus-bas-11-mois",
-          "2026-12-04-ukr-graine-fret-routier",
-          "2026-12-05-arg-tournesol-stocks-graines",
-          "2026-12-05-eu-imports-graines-tournesol"
+          "2026-12-07-rus-sfo-saint-petersbourg",
+          "2026-12-04-arg-girasol-rosario-430"
         ]
       },
       {
         "complex": "palm",
-        "impact": "mixed",
-        "text": "FCPO février à 4 284 MYR/t vendredi, −0,56 % sur la semaine, faute de demande nouvelle. Les stocks malaisiens sont attendus au record, mais la production de novembre recule de 10,53 % et la marge d’importation chinoise redevient positive.",
+        "impact": "negative",
+        "text": "FCPO février à 4 264 MYR/t à la mi-séance (−0,51 %), troisième baisse d’affilée, une enquête Reuters annonçant encore des stocks records fin novembre. Le palmiste atteint un record de 2 630 USD/t en novembre selon la Banque mondiale.",
         "ids": [
-          "2026-12-04-mys-fcpo-baisse-hebdo",
-          "2026-12-04-mys-mpoa-production-novembre",
-          "2026-12-04-chn-marge-import-palme-positive"
+          "2026-12-07-mys-fcpo-troisieme-baisse",
+          "2026-12-05-world-palmiste-record-banque-mondiale"
         ]
       },
       {
         "complex": "macro",
-        "impact": "negative",
-        "text": "Brent à 91,63 USD/b (−4 % sur la semaine) après un recul de l’emploi américain ; VLSFO Singapour à 796 USD/t (−31 USD). Fret : Moscou revendique des frappes sur deux cargos près d’Odessa, Ormuz reste le principal risque pour les soutes.",
+        "impact": "positive",
+        "text": "Brent à 93,05 USD/b (+1,55 %) après six attaques possibles de pétroliers au large des Émirats ; VLSFO Singapour à 827 USD/t (+31). Le panier MR Atlantique bondit à 68 483 USD/jour : l’estimation Rosario-Casablanca (18 kt) passe d’environ 84 à 95 USD/t.",
         "ids": [
-          "2026-12-04-world-brent-semaine-4pct",
-          "2026-12-04-world-soutes-singapour-796",
-          "2026-12-03-ukr-odesa-cargos-frappes"
+          "2026-12-07-world-brent-attaques-emirats",
+          "2026-12-07-world-fret-attaques-fujairah",
+          "2026-12-07-world-soutes-singapour-827",
+          "2026-12-04-world-baltic-tankers-s49"
         ]
       }
     ],
     "watch": [
-      "Jeudi 10 décembre : USDA WASDE et MPOB (stocks malaisiens de novembre, record attendu par l’enquête Reuters).",
+      "Mercredi 9 décembre : décision de la Fed à l’issue du FOMC des 8 et 9 décembre.",
+      "Jeudi 10 décembre : USDA WASDE et MPOB (stocks malaisiens de novembre, nouveau record attendu par l’enquête Reuters).",
       "Mardi 15 décembre : NOPA (trituration américaine de novembre) et Conab (3e relevé de la récolte brésilienne 2026/27).",
-      "Baltic Exchange : rapport tanker de la semaine 49 (TC6 Méditerranée, panier MR Atlantique), non intégré ce matin.",
-      "Indonésie : montant définitif de la redevance DSI annoncé en décembre, avant une perception au 1er janvier."
+      "Soutes de Gibraltar : aucun relevé public récent (dernier au 13 novembre) pour caler les routes Atlantique et mer Noire."
     ]
   }
 }
