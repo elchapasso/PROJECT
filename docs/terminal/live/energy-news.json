@@ -1,8 +1,58 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-07T00:35:51Z",
-  "collectedAt": "2026-12-07T00:35:51Z",
+  "checkedAt": "2026-12-07T08:55:46Z",
+  "collectedAt": "2026-12-07T08:55:46Z",
   "articles": [
+    {
+      "title": "US Diesel Falls Below $5.50 for the First Time Since August",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-diesel-falls-below-5-50-for-the-first-time-since-august",
+      "publishedAt": "2026-12-07T08:30:37Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "FOB St. Petersburg is becoming the new export basis for Russian sunflower oil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHhzOC1KSG9YVmExYzI4anZpVk5FNXFha0RJOWo5T1BGWWdSd1BSdExDSlE3Q2FRSHRDWW01SjU3WnRuTjV1d2Q0cTdpOUVTWXQxZHowQlR6VV9fbFE5R3NfM0UyX1ZMbk82SVV5VFc3alRZZGJhb0JXbkFiemZ6c1I0d1FDbVlFRHJZZWVfMVBQYnVNWWpWcjdpWlRyRF94UmdPU0dweFJxQkRCYzhJYkdn",
+      "publishedAt": "2026-12-07T05:32:42Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk",
+      "publishedAt": "2026-12-07T05:17:17Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNk12ajZjbUczR0M4UURCUC1odE5HTG01VlUtYkU1NDY4N0xvRThMV0pVazVDWGhsaUpaU1ZqeEpFU0YtZDYyVWh2S2hXWFlTdTE1SGhnQi1uUGV1SDBHb1l4RUowVm9vMVdNT1EyQlpKa1prblJxUEl4YkVXTHVHaHFFRXRmNkpLY3NaREJmMlBVNDNEdU42Y054LU85U2Q3aTMyTkszLXg4ZjJMV01yV1JzRDhfdw",
+      "publishedAt": "2026-12-07T04:57:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP",
+      "publishedAt": "2026-12-07T02:28:09Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 7",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
@@ -28,16 +78,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0bTRxaEJBZmplMFAxZGVLdW4wclF1WUpJSkxtVzdhajBXbkoyMkh3eFVoZE1FQVdmZG5VNzU4bXg2WFVkRElXVTRRWDdLYS1Na3lTVU4yZTRFWmV5SUFFa0NDN3g2ajV0NEtfdA",
       "publishedAt": "2026-12-06T21:51:50Z",
       "source": "The New York Times",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP",
-      "publishedAt": "2026-12-06T21:40:04Z",
-      "source": "Reuters",
       "topics": [
         "shipping"
       ],
@@ -231,6 +271,17 @@
       "source": "Reuters",
       "topics": [
         "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Capsized diesel tanker towed to mainland Spain for fuel extraction",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVg0c0tSQ3NJTm10UHZtSGM4ckZnZEh3TG0xUmdDdGpYMjd1YXFxZVlGcGI3OFhiYXJWY0pERkhrTUE2WGlmbHFhcDlZX0RBRUtSSHNlNzgzblRfSE9YaWNGX2prdkJVbEtfZmRUWG0zcFRCeGxLOFlwa2w5cWpFNWhEYUg1UDBBYWxuTEN5SEJ1cHplU09SaVJCVzdCR0FVNHNHOU85NFJ4eXE0V05lTElDUkRGdw",
+      "publishedAt": "2026-12-04T12:45:43Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "energy"
       ],
       "via": "google"
     },
@@ -1206,16 +1257,6 @@
       "via": "google"
     },
     {
-      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ",
-      "publishedAt": "2026-11-30T23:06:40Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Latest Oil Market News and Analysis for Dec. 1",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
       "publishedAt": "2026-11-30T23:01:29Z",
@@ -1224,16 +1265,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Kyiv hospital races to keep lights on as Russia strikes worsen",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWdmOWw4MkVLWVVHdnNmR1BZOGRXYTZ1blhpRlpLUDhUZXFSOFNuMmdYNXNNYlZWRW9KRTJUWDZfVG4zbWJ6S0JKbURSTEY4QWVtN1dFUTZRa3h4MjJLNGhndWp3WDBXSW1GRW05WHIxOFpEQ1R3eHhDYk9oSUh2TFZpUVNJSGhiT0pmVjNFQ08wMXBmT0NhWWFPRQ",
-      "publishedAt": "2026-11-30T20:52:57Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
     },
     {
       "title": "50% export duty effectively keeps Russia’s entire sunseed crop on the domestic market",
@@ -1420,26 +1451,6 @@
       "title": "Ampol Hits Pause on Australia’s Largest Green Fuel Refinery Plan",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFBUaGhwLUxjc3JySFNxV0phblRla2JuQVAyX0d1Ri03cUpGVERpYzFYeTA0VnFwYUxucVRxVVNlNUdLZFl5Y0x1dGVWNVZUanE2c2d6R3ZDcDRiRS1rRHNaX1NIUy1aanU1ckMxYldzbHFTbHVGbUtEVWtyTXdzMWxtakNPbnAyUFFFTGQ5YWNGdVNTWmYyVXI3MHFtWUlYdDFmV2pJam5UeWVXT2N4cWJOTTU4dw",
       "publishedAt": "2026-11-30T05:57:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTkdmQnRGV0xpYUp4a1hBd0VGaHYyT3hNY1hMSk8xM3BYaUp0aURuVzBmVDhFVURKNHlwVWZ2Z0Y4eURDRFpkTnpmSnRfMUt1NnRJQ0U0VFZmbFQ5bUdoYXZHMXplYTZKVVNfVUZDUzE4bnN4RElwSzZ5UFA2ZzlRME9DanhOaUg2eDRpcTY5YnVkMWFaOXNZeFRCZkRoTTNBVFNTQ1ZxTzgxcmdyTW5BZQ",
-      "publishedAt": "2026-11-30T05:52:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Watch Diesel Prices for Any Signs of Shock Inflation",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQl9yVE5rdVZqcGE5SHZWczRtTDVsZjE1LVVjRFBnTksyZjJwY0dLdTlSSmJ3WWxvWS0wclJGTEFJZ0dnYlhadWMwVlA5dWcybUR4SWxNdGpBdTVKWlQtNHhFQXN1dVE2azZvODZhOU9GRm5iNEdiVmljMWNabi1VZ3E2OXJOLWtNVFJIOWVRVG9LRkZJQlZkV2lmX3pNTS1wZEs5WVpGWnlyUUI1b295WjFTeTU4X1VseEFueA",
-      "publishedAt": "2026-11-30T05:00:00Z",
       "source": "Bloomberg",
       "topics": [
         "energy"
@@ -1662,16 +1673,6 @@
       "title": "Palm oil prices rise amid Indonesia’s plans to introduce a new export fee",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzctR0gyU3dkUVZubi1ZVHQ5RklTMXk4NFBCSl9ocGE3MGd4MjZqTDVvUGVOVVJtOGFqeXpGdHFYWU1Cb09kRzExMUlnSlp2WUJaTFNYOTkwQjFxYUFrbFJ6UEJSME1qWVRKNkphZmtOOTdtY2k4NktRek1lVEUzQjRKMFFvX0MyV29MbXBfZ1kwYUNrZ0dLVDhacHgzMl9LdGFRRkZIRDBXb29x",
       "publishedAt": "2026-11-26T14:41:01Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Indonesia may introduce an additional 0.5% palm oil export fee",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEFYT0lXNGtXTm9rN2V4MzRPM0xNaW5uQ3BHZnNLVlg5YnpFYW96QmFQZ1V1eWhxN2tiWk9xdXRhckI4cGUxVEc3MTY0QXBfV1pVUkZ0LVY5MEdEd3U0XzJlbkJiZVFvSm9ZUF9obXdVbVB4WFlBRVNqU3dMUjZVa21mT1lrS1M0REVIa3lZR1BOaHgwREVFUV9MZXRaQQ",
-      "publishedAt": "2026-11-26T12:16:36Z",
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
