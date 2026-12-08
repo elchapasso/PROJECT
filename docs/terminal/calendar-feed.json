@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-06",
  "forexWeekEnd": "2026-12-12",
- "forexCheckedAt": "2026-12-08T05:09:37+00:00",
+ "forexCheckedAt": "2026-12-08T18:45:42+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -452,6 +452,15 @@
    "forecast": "",
    "previous": "",
    "url": "https://www.forexfactory.com/calendar/935-ez-ecb-president-designate-hernandez-de-cos-speaks"
+  },
+  {
+   "title": "Treasury Sec Bessent Speaks",
+   "country": "USD",
+   "date": "2026-12-08T09:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/917-us-treasury-sec-bessent-speaks"
   },
   {
    "title": "ECB President Lagarde Speaks",
@@ -2177,7 +2186,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-08T05:09:37+00:00",
+ "reportsCheckedAt": "2026-12-08T18:45:42+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2566,6 +2575,6 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-08T05:09:37+00:00",
+ "latestCheckedAt": "2026-12-08T18:45:42+00:00",
  "failingSince": {}
 }
