@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-06",
  "forexWeekEnd": "2026-12-12",
- "forexCheckedAt": "2026-12-07T15:41:33+00:00",
+ "forexCheckedAt": "2026-12-08T05:09:37+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -2177,7 +2177,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-07T15:41:33+00:00",
+ "reportsCheckedAt": "2026-12-08T05:09:37+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2455,8 +2455,8 @@
    ]
   },
   "usda-inspections": {
-   "date": "2026-11-30",
-   "title": "Semaine close le 26/11",
+   "date": "2026-12-07",
+   "title": "Semaine close le 03/12",
    "url": "https://www.ams.usda.gov/mnreports/wa_gr101.txt",
    "documents": [
     {
@@ -2466,12 +2466,20 @@
    ],
    "figures": [
     {
-     "label": "Soja inspecté · semaine au 26/11",
-     "value": 1123.659,
+     "label": "Soja inspecté · semaine au 03/12",
+     "value": 1420.216,
      "unit": "kt",
-     "previous": 1631.43,
+     "previous": 1272.976,
      "previousLabel": "semaine précédente",
-     "note": "campagne : 18,66 Mt"
+     "note": "campagne : 20,23 Mt"
+    },
+    {
+     "label": "Tournesol inspecté · semaine au 03/12",
+     "value": 0.1,
+     "unit": "kt",
+     "previous": 0.0,
+     "previousLabel": "semaine précédente",
+     "note": "campagne : 0,00 Mt"
     }
    ]
   },
@@ -2558,8 +2566,6 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-07T15:41:33+00:00",
- "failingSince": {
-  "WASDE": "2026-12-07T15:41:33+00:00"
- }
+ "latestCheckedAt": "2026-12-08T05:09:37+00:00",
+ "failingSince": {}
 }
