@@ -1,8 +1,49 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-07T23:13:37Z",
-  "collectedAt": "2026-12-07T23:13:37Z",
+  "checkedAt": "2026-12-08T08:32:25Z",
+  "collectedAt": "2026-12-08T08:32:25Z",
   "articles": [
+    {
+      "title": "Three Tankers Hit Near Fujairah as Attacks Threaten Gulf Oil Recovery",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/horizons-middle-east-africa-12-8-2026-video",
+      "publishedAt": "2026-12-08T07:42:15Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMy1UcE9uRkdHOTIyLU15eW9WVS1iOHFfSTZWdjZ3QWRKUkdtMEdPTVdwUEk4WDMzdl9qUzR1eERjeFg3eHV3d3VJVWFaVXJUZ09wU3RDaHhUVGJwYWtRMFpUYk1UQkhZZk5FSXNhWHhlRG8zQUdjQzdsZGdndlFEZkI2TUphWDlRYkdhTy1UNWJTZzBVZ3RCenZ1R3lsb1Y3UldfUlllNnlfTFdka3pQNVEzdw",
+      "publishedAt": "2026-12-08T02:40:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw",
+      "publishedAt": "2026-12-08T00:08:18Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
+      "publishedAt": "2026-12-07T23:30:12Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 8",
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
@@ -10,6 +51,16 @@
       "source": "Bloomberg",
       "topics": [
         "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+      "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+      "publishedAt": "2026-12-07T22:27:56Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
       ],
       "via": "rss"
     },
@@ -93,6 +144,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Israel must prevent more sanctions and cut debt, central bank chief says",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWt0dExlbjd0NWNGZVVmVzRMYnZxUkdYNjFtRVFONDJSUGlJUE9LaldWV2NsUzY0ZzBJRWxJUzlzQ3d2YTBUQmpCZTNXWk5rbGthZ2taa2xCZDFyTkZGNjVSTVpuYUVDcGJXUThjT2VUcV9nMTZBU0NjVV9VdmY3QnA2OGxkbjBCdTFlZTR2dndSYWhVaGpBbUJ6QTc1MGFZQ0FMYWdmNko5QXhpTVZsVFltY3U2LTZNWHJxb0Rn",
+      "publishedAt": "2026-12-07T11:52:43Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
     },
     {
       "title": "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs",
@@ -1147,16 +1208,6 @@
       "via": "google"
     },
     {
-      "title": "POLL Resurgent US dollar pushes FX forecasters' weakness calls further into 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3FlbGdyVF9QTUhaWHc0NkRYb2VHZGJuRWUzVGtOVlJvb05HaHlFU1l1WG0wQzdCTnUxbUxscUQ2bmRkRU5LZnNVQU5NY0p0YzRFT0t5d2RzaUVNbHJBX0tKUjlrN3BpX0FvTzhWOE9KaW9ZclU5WjJfYlF5VlZIbnJON2wzd2hjMTRQYzMwc29FLVdYQmZYQ1U0RkNOWlo3Q1FpcHl5LXRsQkV2NWZUVTJibkVwRld5T2pZ",
-      "publishedAt": "2026-12-01T15:14:00Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Brent Rebounds from 3-Month Low",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tUjI3WXNFbGwwcjlVUUxtWmkyUFdOUldSeDhpcFI3Vl9WVTNucmV0RlpwR3M0eUpFTDI1RmgyUDZXMmRuX0tEb2JtOEdkMGtfX0lVZTI2Ty1VeFhBUFNIclFlbUJ1LTV4QVdGQkUzRG5RS29z",
       "publishedAt": "2026-12-01T14:54:27Z",
@@ -1175,16 +1226,6 @@
         "fx"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Nigeria's Dangote refinery shares jump 30% in record Africa IPO debut",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw",
-      "publishedAt": "2026-12-01T14:28:34Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "How Romania is strengthening its position in the European sunseed and sunoil markets",
@@ -1409,16 +1450,6 @@
       "via": "google"
     },
     {
-      "title": "OPEC’s Survival Faces Two Tests After Fumbled Deal",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR21nSnBrWWQwcHBQM0YwVFVzeGpnWktFUExoZFBLQWVPVmYwZExCRmN6Zk9vdFZTVFFTYU5qaThvSnQwN1BPLWw5WGk2UU12dGpVT0FVdDZobXNPbExJeFFYaUZoTjlCT3Z2by1KWkstVWx0cW9RZG91TzhzbWJyMGpJWlBZMnVEd3FOWFdZWkpGbkZkaTdQczNpdUFkVk55WDE5cEE5Yw",
-      "publishedAt": "2026-11-30T13:02:17Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Global olive oil production to rise by 6.4%, while exports decline by 11.4%",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnFOUEdiTmxrUlg4Sm1EaVFEYXJxQkdjSFM3SmV3OG1zRFZsU3pqeFBJaDRCdlBMLU1oZGhKZ0xfck5rRnZpb1NnYXZycW1hcTBaWnotS3dVTlN1ZHVWN1BmRGVXeWlmZ1dHLW9VMHNvQXp4YV8tVlBKUC1DVnVoRjFQMlBiZkV5d1JBNG5WbS1lUFNzb0FDOFZWWG93NDZuWFVNdUlFdEVCdGh5",
       "publishedAt": "2026-11-30T12:31:50Z",
@@ -1427,26 +1458,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDhPUExpWW1LenBzaGJlUlVpMVNaU0JjckR6QkUySXNFYVZMVVRpUW5pMU0wZWctMHdiaUJFVFBUNkJBUWl6UURVaU9XMGEyTVprWTZRS2RwdUlwRnc1Xy10U2xqUklHYnYzUldzVldEeFMyQ2VHVi1JTUw2UkoxQ09lQXhkR195UFhoOVhCU3hLOWxfVjU3SXdTOHZ6UUV3eWpTQmhIUmQ5c3JibEpORWhNSQ",
-      "publishedAt": "2026-11-30T12:18:22Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles",
-      "publishedAt": "2026-11-30T10:15:10Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Soybean oil prices in China fall by 5% amid high inventories and competition from palm oil",
@@ -1828,16 +1839,6 @@
       "source": "gCaptain",
       "topics": [
         "energy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Swedish Club Urges Ships to Avoid Strait of Hormuz as Security Situation Deteriorates",
-      "url": "https://gcaptain.com/swedish-club-urges-ships-to-avoid-strait-of-hormuz-as-security-situation-deteriorates/",
-      "publishedAt": "2026-11-24T16:47:06Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
       ],
       "via": "rss"
     },
