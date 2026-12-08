@@ -1,154 +1,199 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-08T04:37:57Z",
- "dataChangedAt": "2026-12-08T04:37:57Z",
+ "checkedAt": "2026-12-08T21:23:40Z",
+ "dataChangedAt": "2026-12-08T21:23:40Z",
  "today": "2026-12-08",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 17.5,
-   "lastSuccess": "2026-12-08T04:37:57Z"
+   "seconds": 29.9,
+   "lastSuccess": "2026-12-08T21:23:40Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.7,
-   "lastSuccess": "2026-12-08T04:37:57Z"
+   "seconds": 2.0,
+   "lastSuccess": "2026-12-08T21:23:40Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
    "seconds": 1.5,
-   "lastSuccess": "2026-12-08T04:37:57Z"
+   "lastSuccess": "2026-12-08T21:23:40Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.8,
-   "lastSuccess": "2026-12-08T04:37:57Z"
+   "seconds": 0.5,
+   "lastSuccess": "2026-12-08T21:23:40Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 5.8,
-   "lastSuccess": "2026-12-08T04:37:57Z"
+   "seconds": 6.0,
+   "lastSuccess": "2026-12-08T21:23:40Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.7,
-   "lastSuccess": "2026-12-08T04:37:57Z"
+   "seconds": 18.2,
+   "lastSuccess": "2026-12-08T21:23:40Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     1158
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 280,
-   "last": "2026-12-07",
-   "lastValue": 1147
+   "count": 281,
+   "last": "2026-12-08",
+   "lastValue": 1158
   },
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     394
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 280,
-   "last": "2026-12-07",
+   "count": 281,
+   "last": "2026-12-08",
    "lastValue": 394
   },
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 280,
-   "last": "2026-12-07",
-   "lastValue": 485
-  },
-  "arSunOil": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     486
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
    "count": 281,
-   "last": "2026-12-07",
-   "lastValue": 1307
+   "last": "2026-12-08",
+   "lastValue": 486
+  },
+  "arSunOil": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-08",
+     1310
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 282,
+   "last": "2026-12-08",
+   "lastValue": 1310
   },
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     193
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 294,
-   "last": "2026-12-07",
+   "count": 295,
+   "last": "2026-12-08",
    "lastValue": 193
   },
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     581
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 294,
-   "last": "2026-12-07",
+   "count": 295,
+   "last": "2026-12-08",
    "lastValue": 581
   },
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     1.0846
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 496,
-   "last": "2026-12-07",
-   "lastValue": 1.0865
+   "count": 497,
+   "last": "2026-12-08",
+   "lastValue": 1.0846
   },
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     4.493
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 496,
-   "last": "2026-12-07",
-   "lastValue": 4.5231
+   "count": 497,
+   "last": "2026-12-08",
+   "lastValue": 4.493
   },
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     19955.01
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 496,
-   "last": "2026-12-07",
-   "lastValue": 19963.79
+   "count": 497,
+   "last": "2026-12-08",
+   "lastValue": 19955.01
   },
   "ulsdNy": {
    "source": "fred",
@@ -201,43 +246,62 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [
+   "added": [],
+   "addedCount": 0,
+   "revised": [
     [
      "2026-12-07",
-     4023
+     4023,
+     4022.5
     ]
    ],
-   "addedCount": 1,
-   "revised": [],
    "confirmed": [],
    "rejected": [],
    "count": 466,
    "last": "2026-12-07",
-   "lastValue": 4023
+   "lastValue": 4022.5
   },
   "idPalmFob": {
    "source": "iposs",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-07",
+     1050
+    ],
+    [
+     "2026-12-08",
+     1045
+    ]
+   ],
+   "addedCount": 2,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 22,
-   "last": "2026-12-04",
-   "lastValue": 1055
+   "count": 24,
+   "last": "2026-12-08",
+   "lastValue": 1045
   },
   "myPalmFob": {
    "source": "iposs",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-07",
+     959
+    ],
+    [
+     "2026-12-08",
+     950
+    ]
+   ],
+   "addedCount": 2,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 19,
-   "last": "2026-12-04",
-   "lastValue": 972
+   "count": 21,
+   "last": "2026-12-08",
+   "lastValue": 950
   },
   "b100": {
    "source": "anp",
