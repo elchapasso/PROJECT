@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-09T01:27:42Z",
- "dataChangedAt": "2026-12-08T21:23:40Z",
+ "checkedAt": "2026-12-09T05:53:04Z",
+ "dataChangedAt": "2026-12-09T05:53:04Z",
  "today": "2026-12-09",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": false,
-   "seconds": 42.4,
+   "seconds": 17.6,
    "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-10-25&endPeriod=2026-12-09&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "failingSince": "2026-12-09T01:27:42Z",
    "lastSuccess": "2026-12-08T21:23:40Z"
@@ -15,32 +15,32 @@
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 4.3,
-   "lastSuccess": "2026-12-09T01:27:42Z"
+   "seconds": 1.5,
+   "lastSuccess": "2026-12-09T05:53:04Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 3.4,
-   "lastSuccess": "2026-12-09T01:27:42Z"
+   "seconds": 1.6,
+   "lastSuccess": "2026-12-09T05:53:04Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.5,
-   "lastSuccess": "2026-12-09T01:27:42Z"
+   "seconds": 0.4,
+   "lastSuccess": "2026-12-09T05:53:04Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 5.2,
-   "lastSuccess": "2026-12-09T01:27:42Z"
+   "seconds": 5.9,
+   "lastSuccess": "2026-12-09T05:53:04Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.6,
-   "lastSuccess": "2026-12-09T01:27:42Z"
+   "seconds": 19.4,
+   "lastSuccess": "2026-12-09T05:53:04Z"
   }
  },
  "series": {
@@ -191,14 +191,19 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-08",
+     3906.5
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 466,
-   "last": "2026-12-07",
-   "lastValue": 4022.5
+   "count": 467,
+   "last": "2026-12-08",
+   "lastValue": 3906.5
   },
   "idPalmFob": {
    "source": "iposs",
