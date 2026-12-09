@@ -1,57 +1,54 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-08T21:23:40Z",
+ "checkedAt": "2026-12-09T01:27:42Z",
  "dataChangedAt": "2026-12-08T21:23:40Z",
- "today": "2026-12-08",
+ "today": "2026-12-09",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
-   "ok": true,
-   "seconds": 29.9,
+   "ok": false,
+   "seconds": 42.4,
+   "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-10-25&endPeriod=2026-12-09&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
+   "failingSince": "2026-12-09T01:27:42Z",
    "lastSuccess": "2026-12-08T21:23:40Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 2.0,
-   "lastSuccess": "2026-12-08T21:23:40Z"
+   "seconds": 4.3,
+   "lastSuccess": "2026-12-09T01:27:42Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.5,
-   "lastSuccess": "2026-12-08T21:23:40Z"
+   "seconds": 3.4,
+   "lastSuccess": "2026-12-09T01:27:42Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.5,
-   "lastSuccess": "2026-12-08T21:23:40Z"
+   "lastSuccess": "2026-12-09T01:27:42Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 6.0,
-   "lastSuccess": "2026-12-08T21:23:40Z"
+   "seconds": 5.2,
+   "lastSuccess": "2026-12-09T01:27:42Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.2,
-   "lastSuccess": "2026-12-08T21:23:40Z"
+   "seconds": 18.6,
+   "lastSuccess": "2026-12-09T01:27:42Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     1158
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -62,13 +59,8 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     394
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -79,13 +71,8 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     486
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -96,13 +83,8 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     1310
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -113,13 +95,8 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     193
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -130,13 +107,8 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     581
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -146,51 +118,24 @@
   },
   "eurUsd": {
    "source": "ecb",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     1.0846
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-10-25&endPeriod=2026-12-09&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "count": 497,
    "last": "2026-12-08",
    "lastValue": 1.0846
   },
   "eurMyr": {
    "source": "ecb",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     4.493
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-10-25&endPeriod=2026-12-09&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "count": 497,
    "last": "2026-12-08",
    "lastValue": 4.493
   },
   "eurIdr": {
    "source": "ecb",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-08",
-     19955.01
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-10-25&endPeriod=2026-12-09&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "count": 497,
    "last": "2026-12-08",
    "lastValue": 19955.01
@@ -248,13 +193,7 @@
    "status": "ok",
    "added": [],
    "addedCount": 0,
-   "revised": [
-    [
-     "2026-12-07",
-     4023,
-     4022.5
-    ]
-   ],
+   "revised": [],
    "confirmed": [],
    "rejected": [],
    "count": 466,
@@ -264,17 +203,8 @@
   "idPalmFob": {
    "source": "iposs",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-07",
-     1050
-    ],
-    [
-     "2026-12-08",
-     1045
-    ]
-   ],
-   "addedCount": 2,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -285,17 +215,8 @@
   "myPalmFob": {
    "source": "iposs",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-07",
-     959
-    ],
-    [
-     "2026-12-08",
-     950
-    ]
-   ],
-   "addedCount": 2,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
