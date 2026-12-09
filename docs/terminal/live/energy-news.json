@@ -1,8 +1,188 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-09T06:04:59Z",
-  "collectedAt": "2026-12-09T06:04:59Z",
+  "checkedAt": "2026-12-09T21:38:07Z",
+  "collectedAt": "2026-12-09T21:38:07Z",
   "articles": [
+    {
+      "title": "Apollo's Slok Calls Fed Rate Hike a Mistake",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/apollo-s-slok-calls-fed-rate-hike-a-mistake-video",
+      "publishedAt": "2026-12-09T21:04:15Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "US Federal Reserve Raises Benchmark Rate 25 Basis Points",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video",
+      "publishedAt": "2026-12-09T20:11:39Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening",
+      "publishedAt": "2026-12-09T19:43:29Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
+      "url": "https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc/",
+      "publishedAt": "2026-12-09T19:31:16Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "What a Fed rate increase means for credit cards, mortgages and more.",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
+      "publishedAt": "2026-12-09T19:09:07Z",
+      "source": "The New York Times",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "source": "Fed",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "source": "Fed",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil falls on larger-than-expected build in US crude stockpiles",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA",
+      "publishedAt": "2026-12-09T18:46:32Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Sweden Releases Suspected Shadow Fleet Tanker After Seven-Month Detention",
+      "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/",
+      "publishedAt": "2026-12-09T17:31:35Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London",
+      "url": "https://gcaptain.com/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london/",
+      "publishedAt": "2026-12-09T17:27:06Z",
+      "source": "gCaptain",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWTZlZ1d0MHdldlRpaXZIY0F2WndSZ2lYUl90VV9pYV9IM1JvbE5OSGpmRUdoVGdvaFkwWldKcExicElpaDRKalc4SlQ4Y1BRQWQ1S1FNVFIwcXJ6ZTc0TVRRTTNQcUYtTWhJdmM3SmpyWWU2blJBOWYtQmp5bHNJc2otbUthWkYwSk92NHU0OXBiT21xRGJCUHFWc00tanRuMngwMHpYVTktMjJQejlBb0phQTI",
+      "publishedAt": "2026-12-09T16:43:14Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
+      "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
+      "publishedAt": "2026-12-09T16:05:05Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "source": "EIA",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Maritime Security Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YZ1FWWWdCcW11Q1RFNFgwZVRUQXc5OEFueUNlN0NzM3F3X1A2YXNwanNzZmsyQk5USzlLN3JwdndVQzFkaTF5dFgzUWZDRGFfYkhaZkxzdldvZw",
+      "publishedAt": "2026-12-09T12:58:47Z",
+      "source": "UKMTO",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Egypt signs $1.4 billion in Suez zone deals, led by Chinese tyre projects",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFByWDRRS2RIemFpWHRwVDJrclNTZU9lQXFKMHEyTGJQd2FzYnh5akhFaDctUEx5MlpQRGNBTlp5eGVhVlFXOXhjc251N0FEMVFpb2hsQi14WndvaUFBcnFEc1pmVnA4alJUbzA2allvYUhCako0Rk5jbnY0TGpnRk9Fdi1ibTVGeVR1OThvYUw0SnI2OVVDbzV0bzhPNTlsdzFKT1lkdWV1ODFXNnJjd3N2RGdtMDQ",
+      "publishedAt": "2026-12-09T11:12:37Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8",
+      "publishedAt": "2026-12-09T10:47:36Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "US crude production to hit record high for fourth straight year in 2026, EIA says",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2hZOEFNekZ6ajFSaHIzYnhZSHpsaFJXQ3FGam1VRWpnTmJkYmMtUDlMQ2F1N3Ata25nN0tGYkZ6UmZBdmhSTEh3UXAwSTlFZ3BUX2czVW9pVjFkZEduTVp3SDMyNzJkZ0NLOWFETXRzSEZfVlVNY0NydDFDV25yTFNiNjJyQ1BPdjd1clJFR2FrclFpbTdHcnIweEZiR1lDb1FPNG5BQ0ctclhaWkdjUHVHN3VOU0tKR0xIcUpyMA",
+      "publishedAt": "2026-12-09T07:35:43Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Houthis Injure 13 in Strike on Saudi Prince Alwaleed’s Tower",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFhkUTltdkdLU0VFWTZQblAxMmdqMExuRnJPZnpHZlNTSkZRU3VGekdpM1BlUnpSVmVRaGkwMktFV2JhcTNZaWtJVnNhUFg1LTBxUU5sTFVPWjJmSXlqVnhrckc4SzBxNkdNdU9NZUJrdU4xdk9PaXZCTDRMeUYxcHpHNnRzZnVLSm5ZN2JodndXRWF2dS1XamJFTWpxSkRTR092am55LXZiSXpvYWZSLWRzRFg",
+      "publishedAt": "2026-12-09T07:24:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
     {
       "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
@@ -14,22 +194,32 @@
       "via": "rss"
     },
     {
+      "title": "Don’t Count on Oil Prices to Restrain Inflation",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQem55MnN1SG9qeHJlbU9IVXljX1J1WlJrTGQ3eFR4NEVBM3JTTTctSTRubVpobnBzcGhGYUJKZFpqMC1PWVVKMmVRbjFwYklFSUFTZWYxZWFOODdCa29haExDUkRnNnptVGtmdmtPYnk2VS1jZUx3U1diblZWc3dBLTA1NjFFQm1IZXVYM2ZPQld0bHczdTQwcWtWbXdWclVhSUZoWWc4SQ",
+      "publishedAt": "2026-12-09T05:02:49Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkJnQ28tSU5UNU9jLTkwbkt3T3hyTEc2R2tEVlo1MWpnc0FIZEJTSmFkRDk3RzAxWXFWTk5YbUQyYUg4VDc5SmE5S09icHI3TndsRF9Zd0xkdllackUzNHMycDRlQS1hQ3o5cnQ0bDNZRFFhTjZsZ2R1X1gyRFBXV0pVQ2xuLUkxT1Q3cFlPLUtBU1dLVU1qOUROMnlXdk9paEdLTmNrUXhyTGtGaUFoUjdYOA",
+      "publishedAt": "2026-12-09T04:49:11Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT",
       "publishedAt": "2026-12-09T04:42:00Z",
       "source": "Bloomberg",
       "topics": [
         "fx"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA",
-      "publishedAt": "2026-12-09T04:36:02Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -64,16 +254,6 @@
       "via": "rss"
     },
     {
-      "title": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8",
-      "publishedAt": "2026-12-09T01:03:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY",
       "publishedAt": "2026-12-09T01:00:00Z",
@@ -83,6 +263,16 @@
         "energy"
       ],
       "via": "google"
+    },
+    {
+      "title": "Gold Rises as Warsh’s Tone Offsets Signal of More Fed Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
+      "publishedAt": "2026-12-08T23:26:45Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
     },
     {
       "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
@@ -133,6 +323,16 @@
         "biofuels"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Oil prices rise as Middle East supply concerns offset demand fears",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E",
+      "publishedAt": "2026-12-08T20:43:27Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
     },
     {
       "title": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
@@ -217,8 +417,18 @@
       "via": "google"
     },
     {
+      "title": "Two Ukrainian cities in blackout as Russia steps up energy strikes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3NDcUJFQmxTRENicGFRaFVadlh6Mi05MFItQ1lHdmhFZGxyelg4ZFRtcUJXNURCRVUyVm01MHVsOXdBMDlrcjlLY2FmeEFoWjNnYnhpcnpTbU5RdEd6UFJtN0o3d0xxTUlUWVVqZjBHbW9LbVJ1UURLQXYzN0h1WWtFajY0ZTNXZTlKX0s2cW1vc3c3UlI4c3JtdTExakUwSjEyam1ZOGtZNms",
+      "publishedAt": "2026-12-08T14:40:00Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "publishedAt": "2026-12-08T14:00:00Z",
       "source": "EIA",
       "topics": [
@@ -243,6 +453,16 @@
       "source": "Reuters",
       "topics": [
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Tanker Strikes Risk Holding Up Persian Gulf Shuttle Oil Trade",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLVJabTJYanJyRzduNGcxTnVKcl9faGJoaU5iTl9EREhnUGxHM090TzY1X2xic045MTkwaTdPRTQ3R01MaVZqVVQxclQ1WFlmN0VmZXBsVzRaVGlMclM4R2FPaHN2RVpWSzBEdUNucjExMUFwSTduM3FmYThmWHY2dUttZnhIemRqME1nMjhtWkJGOEFDODRWSWRMc1dTWnlET1JXYVdaaVRUbGZiYnlwZmJB",
+      "publishedAt": "2026-12-08T12:00:52Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -425,6 +645,16 @@
       "topics": [
         "shipping",
         "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "source": "EIA",
+      "topics": [
+        "energy"
       ],
       "via": "rss"
     },
@@ -872,36 +1102,6 @@
       "via": "google"
     },
     {
-      "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-      "publishedAt": "2026-12-03T23:49:51Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 4",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-      "publishedAt": "2026-12-03T23:02:34Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Oil Retreats as Trading Thins, Hormuz Clashes Remain in Focus",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlM5aExlSkk5NG4za0xZZUdjaXhYSGVNZjFHdWxfUFFWMVVfQU1XTDI2TGt6eUZFTEhvSEVoNzc5OXZfVDhyTVJwb0NZbTVuMV8yUzJxT3dBX3lmSWxtWm9laDFSNjFFcDVyVFBlT1ZHZWFZeV90SEl4cEJ5Rmp3cklsS2tpMWVGWWRRcS1aa09rQW1kY2FPTGp1aGo",
-      "publishedAt": "2026-12-03T20:40:02Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ",
       "publishedAt": "2026-12-03T20:03:28Z",
@@ -942,16 +1142,6 @@
       "via": "rss"
     },
     {
-      "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg",
-      "publishedAt": "2026-12-03T17:29:30Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
       "url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
       "publishedAt": "2026-12-03T17:25:15Z",
@@ -970,16 +1160,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa",
-      "publishedAt": "2026-12-03T17:19:06Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
     },
     {
       "title": "Spain Prepares Major Salvage Operation to Bring Capsized Diesel Tanker Into Port",
@@ -1001,16 +1181,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Nigeria's Dangote refinery shares briefly fall back to near IPO price",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnBQX0ZVRmRxVjZYeWRjZlYtV1pnd1dGdnVHOFF5d2tSbUZibnJLYnZYNXJNT3F3VERSblAtaXZ6QnE5SDZRM1ZXeGxHV21obUZGWGt2dXFESjF0N1ZDXzFHMk9rYjUzTFpjM3R4UWNkc0pHazFZVHQxdXN1VWlMZi1LcHZBOGsyTWk0dkE0MnVxWkVxOHFTZ2E5VWxxMV9ZZE5wa0NCZnAxNEpFYktRSTU0VEtzbjU2SVk2ODk2eUFDY2M",
-      "publishedAt": "2026-12-03T16:04:16Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz",
@@ -1039,16 +1209,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9KVUw3aTllT1dpMmo3N0V4bHZxdTN3S3lZREVKLWJlb2I3MjJQU1NWa1FBU3ZaWGhyYllkWTlsd2RfZGloQnozLURiOWtIZmkzTkRackZmeE5YdUVJQnRHeC1rQVZIVWtRQzU2LVdmbzJsVlYyNjI3NnZFa2ljVVFIWlpTdkNydUROakMtSUxyN2t1QU9LUmwtZGJsUTZxX0hpLVktdGRrdl9kUXFKNzRVX2ZobUJjSWc",
-      "publishedAt": "2026-12-03T11:18:05Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
@@ -1083,16 +1243,6 @@
       "via": "google"
     },
     {
-      "title": "Russia hits Ukraine's Kharkiv, cargo vessels near Odesa",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVJvUU9maHJlYUFZVGxOdEZ6SVozSktjSWVVeHE2Z051SUtuSnpFUko1cXdOVjBwd3BwWXR3WjBVeTF4SE91TWFLb0tXOVl3TWdSWWZpRlFodGxSZ2s4Mkdzc0pURFhvSTVVd19JNzVyMEdrOFZja2JNQTd2bF9MTEtLTlYxbjFPTm5USXBrUlNWelQxUVpNNWpaaw",
-      "publishedAt": "2026-12-03T05:35:32Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Retreats from 3-Week High",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44WnhyeURMd0wtdWlTbUExOE5NTHhBeGdScnA4MHRNTTZvS2JyMHZMT2JuQVdab3RpajgtaWM1b2x3aXd3MEhxT3dKQTQxQWJ1aC1ydGEzdU1ydDQxbUs4ZERNWHNaYkEyLTY4",
       "publishedAt": "2026-12-03T04:04:03Z",
@@ -1111,16 +1261,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 3",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
-      "publishedAt": "2026-12-02T23:03:31Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
@@ -1217,16 +1357,6 @@
       "via": "google"
     },
     {
-      "title": "Russia Ships Less Crude as Winter Storms Batter Major Ports",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/russia-ships-less-crude-as-winter-storms-batter-major-ports",
-      "publishedAt": "2026-12-02T12:46:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Rapeseed oil prices in China rise, but further upside remains limited",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZnJXNXVDRDV6Z0hRRFVzNF9fdHhqUU12d2hPWUlDbU91UVNiZ1QyLTEtMlR2Z3lVRVBKbHVVS25oNWJPRlZEbkJPeFZRSThqbHEyQnhiaHE1Vnozd3RkNGVRUm50U3FVSDA0VEVZQ1dzb0V5eDMyM0N6VmlCajNQTS1SbEQ5ZDRtTmo4bS1YNzRJWXBkZ1NHbnVieHF4ZlQ1VDR0N1Jodw",
       "publishedAt": "2026-12-02T12:38:22Z",
@@ -1235,16 +1365,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Why Dangote’s Nigeria Refinery IPO Is Such a Big Deal for Africa",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/why-dangote-s-nigeria-refinery-ipo-is-such-a-big-deal-for-africa",
-      "publishedAt": "2026-12-02T12:21:16Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.",
@@ -1273,26 +1393,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Palm Oil Rises as Chinese and Indian Buying Boost Sentiment",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS2ZVUkZBRWJYWVNWXzM0d0pWVmZpSzFfY3ZKWGpOSVZhMXNBcjlZNmJIMjZEN0lqYzFiVjJWbTBuaWhHWjRPajZfeWphTGFOTTUzM1d2dWdJeVl1TnFRRHlpS21WMGZXS0lsYVlEZ1NwUHI3V0Rna1hUY3BWTm5WVDBOT0tkclk2czF1b3plNGNpbjhlaF85YnZtY3ZKSF9mb0ZPZXRtY3V6YnBzUlZN",
-      "publishedAt": "2026-12-02T06:08:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Former Soviet Outpost Reaps Rewards From Russian Sanctions",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHp1Y1dsbDFIVW5WU2FfanFYWjlIcmNzUFVnNTRRbEtVUEY0djhmajY5b1VlUXI1WHNNZFI2MUxrYmJJQTRMVVE3OEY2ZmN4alBtcUZYTWU5clVSdHNHdDI1ME44a2JQR0lkVjlRTngtRkx3eEFvUDhGQnBKWU55dk5fQUNPOVVaMXRZR3M4d2pYUzNzbjYxckhRcnMzYm55NVZOUkNTc0pXLVZwX0RTY0RLdjVWeW5C",
-      "publishedAt": "2026-12-02T05:00:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "policy"
       ],
       "via": "google"
     },
@@ -1521,16 +1621,6 @@
       "via": "rss"
     },
     {
-      "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
-      "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
-      "publishedAt": "2026-11-30T16:42:32Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
       "publishedAt": "2026-11-30T15:48:08Z",
@@ -1651,26 +1741,6 @@
       "via": "google"
     },
     {
-      "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
-      "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
-      "publishedAt": "2026-11-29T15:08:11Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-      "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
-      "publishedAt": "2026-11-29T01:16:14Z",
-      "source": "gCaptain",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Kernel posts $143 mln first-quarter loss amid declining grain and oil exports",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQU1jbTZwS3FqdDFJZFFjSEh5ZGJMTl81OGJFbUdlbW9uX3A0TFZnMEZOSWVacGgzNS0tM0o0bnl4WUJIZkZDanc0MU5BNV9ScVRHcUtJTFlYY2VjdFFhdmtGSFpKcm1WTWt3OTR0M0RISmJnc1N1MkpOV1VmQjVldUNKcVlyMU1MWTV3QTBFc093OUdaTVFkODJCaFdhbjM5VlM5V3dVSG9KVFVyU2dpdURB",
       "publishedAt": "2026-11-28T17:16:03Z",
@@ -1696,16 +1766,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdnpGT2k1QlEwSzE5RUNvdFRqVEg1VkhUSDNqQlNoeXRURUFzWV9WODA2OEMwVGVSYXNqeVM3c2wybDJBaENyN3JRMW05Vm5Iclp2M0xWQzh6Nlp0TW5sby1sMFJ3U3dqUmNvTktEaVVpcm11aG1jN2VTa0ZMUVh2c2U4TjRKamFaM0M0WG1CcGtxa29lc2hhLTFYUllBbk1DYTFteVRpOEtuWUZnQVY0dl9CTG1halNp",
       "publishedAt": "2026-11-28T08:00:00Z",
       "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Hormuz bound ships drive rush for GPS resilience technology",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWZLeDlKdnc1X29SSUFNN28wSHhxWmU1aUJkTGV3YkpsM1ZwWm80Q3lwMjVzRWZyN01QRllrT1lxVlJpUTNDeXZqUnRrZm5jQ3VMVzRvSDVsMW5DRm1SblFLZVJZcWZYdHkzNXo2SFU0TXVCeHU3TmpEcjVlb3h2Qjl4YkxPMkRERVVJLXNiZHBmTzdDRHBsQm9R",
-      "publishedAt": "2026-11-27T23:35:57Z",
-      "source": "gCaptain",
       "topics": [
         "shipping"
       ],
@@ -2256,7 +2316,7 @@
         "google",
         "rss"
       ],
-      "articles": 23
+      "articles": 24
     },
     {
       "name": "UkrAgroConsult",
@@ -2284,7 +2344,7 @@
       "channels": [
         "rss"
       ],
-      "articles": 3
+      "articles": 5
     },
     {
       "name": "AIE",
@@ -2312,7 +2372,7 @@
       "channels": [
         "google"
       ],
-      "articles": 9
+      "articles": 10
     },
     {
       "name": "Fed",
@@ -2321,7 +2381,7 @@
       "channels": [
         "rss"
       ],
-      "articles": 3
+      "articles": 5
     },
     {
       "name": "Federal Register · EPA",
@@ -2335,26 +2395,6 @@
   ],
   "spot": {
     "brent": [
-      [
-        "2025-10-17",
-        61.23
-      ],
-      [
-        "2025-10-20",
-        60.71
-      ],
-      [
-        "2025-10-21",
-        61.0
-      ],
-      [
-        "2025-10-22",
-        62.28
-      ],
-      [
-        "2025-10-23",
-        66.32
-      ],
       [
         "2025-10-24",
         65.8
@@ -3474,29 +3514,29 @@
       [
         "2026-12-01",
         98.28
+      ],
+      [
+        "2026-12-02",
+        101.81
+      ],
+      [
+        "2026-12-03",
+        99.52
+      ],
+      [
+        "2026-12-04",
+        96.89
+      ],
+      [
+        "2026-12-07",
+        95.19
+      ],
+      [
+        "2026-12-08",
+        101.36
       ]
     ],
     "wti": [
-      [
-        "2025-10-10",
-        59.75
-      ],
-      [
-        "2025-10-14",
-        59.52
-      ],
-      [
-        "2025-10-15",
-        59.08
-      ],
-      [
-        "2025-10-16",
-        58.29
-      ],
-      [
-        "2025-10-17",
-        58.3
-      ],
       [
         "2025-10-20",
         58.34
@@ -4616,6 +4656,26 @@
       [
         "2026-12-01",
         86.72
+      ],
+      [
+        "2026-12-02",
+        87.39
+      ],
+      [
+        "2026-12-03",
+        84.71
+      ],
+      [
+        "2026-12-04",
+        85.15
+      ],
+      [
+        "2026-12-07",
+        83.58
+      ],
+      [
+        "2026-12-08",
+        84.21
       ]
     ]
   }
