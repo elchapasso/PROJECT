@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-08T05:53:38Z",
- "dataChangedAt": "2026-12-08T05:53:38Z",
- "today": "2026-12-08",
+ "checkedAt": "2026-12-09T05:53:50Z",
+ "dataChangedAt": "2026-12-09T05:53:50Z",
+ "today": "2026-12-09",
  "window": [
-  20261116,
-  20261207
+  20261117,
+  20261208
  ],
  "sources": {
   "tradingview": {
    "name": "TradingView",
    "ok": true,
-   "lastSuccess": "2026-12-08T05:53:38Z"
+   "lastSuccess": "2026-12-09T05:53:50Z"
   }
  },
  "series": {
@@ -21,16 +21,16 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-07",
-     57.37
+     "2026-12-08",
+     58
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 485,
-   "last": "2026-12-07",
-   "lastValue": 57.37
+   "count": 486,
+   "last": "2026-12-08",
+   "lastValue": 58
   },
   "zs": {
    "source": "tradingview",
@@ -38,16 +38,16 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-07",
-     1254.75
+     "2026-12-08",
+     1264.5
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 485,
-   "last": "2026-12-07",
-   "lastValue": 1254.75
+   "count": 486,
+   "last": "2026-12-08",
+   "lastValue": 1264.5
   },
   "zm": {
    "source": "tradingview",
@@ -55,16 +55,16 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-07",
-     353.4
+     "2026-12-08",
+     352.1
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 485,
-   "last": "2026-12-07",
-   "lastValue": 353.4
+   "count": 486,
+   "last": "2026-12-08",
+   "lastValue": 352.1
   },
   "ho": {
    "source": "tradingview",
@@ -72,16 +72,16 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-07",
-     3.3659
+     "2026-12-08",
+     3.4046
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 485,
-   "last": "2026-12-07",
-   "lastValue": 3.3659
+   "count": 486,
+   "last": "2026-12-08",
+   "lastValue": 3.4046
   },
   "gasoil": {
    "source": "tradingview",
@@ -89,16 +89,16 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-07",
-     1037.5
+     "2026-12-08",
+     1045
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 499,
-   "last": "2026-12-07",
-   "lastValue": 1037.5
+   "count": 500,
+   "last": "2026-12-08",
+   "lastValue": 1045
   },
   "fcpo": {
    "source": "tradingview",
@@ -106,16 +106,16 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-07",
-     4211
+     "2026-12-08",
+     4138
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 472,
-   "last": "2026-12-07",
-   "lastValue": 4211
+   "count": 473,
+   "last": "2026-12-08",
+   "lastValue": 4138
   }
  },
  "held": []
