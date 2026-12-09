@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-06",
  "forexWeekEnd": "2026-12-12",
- "forexCheckedAt": "2026-12-09T04:52:43+00:00",
+ "forexCheckedAt": "2026-12-09T21:20:42+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -1286,6 +1286,15 @@
    "period": "Semaine close le 31/12"
   },
   {
+   "id": "nass-fats-oils-2027-01-04",
+   "kind": "nass-fats-oils",
+   "date": "2027-01-04",
+   "at": "2027-01-04T15:00:00-05:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12126",
+   "status": "official",
+   "period": ""
+  },
+  {
    "id": "conab-progress-2027-01-04",
    "kind": "conab-progress",
    "date": "2027-01-04",
@@ -1337,6 +1346,24 @@
    "at": "2027-01-11T19:00:00-03:00",
    "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
    "status": "rule",
+   "period": ""
+  },
+  {
+   "id": "nass-production-2027-01-12",
+   "kind": "nass-production",
+   "date": "2027-01-12",
+   "at": "2027-01-12T12:00:00-05:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12134",
+   "status": "official",
+   "period": ""
+  },
+  {
+   "id": "nass-stocks-2027-01-12",
+   "kind": "nass-stocks",
+   "date": "2027-01-12",
+   "at": "2027-01-12T12:00:00-05:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12136",
+   "status": "official",
    "period": ""
   },
   {
@@ -1484,6 +1511,15 @@
    "period": "Semaine close le 28/01"
   },
   {
+   "id": "nass-fats-oils-2027-02-01",
+   "kind": "nass-fats-oils",
+   "date": "2027-02-01",
+   "at": "2027-02-01T15:00:00-05:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12163",
+   "status": "official",
+   "period": ""
+  },
+  {
    "id": "conab-progress-2027-02-01",
    "kind": "conab-progress",
    "date": "2027-02-01",
@@ -1526,6 +1562,15 @@
    "at": "2027-02-08T19:00:00-03:00",
    "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
    "status": "rule",
+   "period": ""
+  },
+  {
+   "id": "nass-production-2027-02-10",
+   "kind": "nass-production",
+   "date": "2027-02-10",
+   "at": "2027-02-10T12:00:00-05:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12174",
+   "status": "official",
    "period": ""
   },
   {
@@ -2186,7 +2231,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-09T04:52:43+00:00",
+ "reportsCheckedAt": "2026-12-09T21:20:42+00:00",
  "latest": {
   "wasde": {
    "date": "2026-11-10",
@@ -2575,8 +2620,6 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-09T04:52:43+00:00",
- "failingSince": {
-  "WASDE": "2026-12-09T04:52:43+00:00"
- }
+ "latestCheckedAt": "2026-12-09T21:20:42+00:00",
+ "failingSince": {}
 }
