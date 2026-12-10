@@ -1,44 +1,45 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-10T05:57:03Z",
- "dataChangedAt": "2026-12-10T05:57:03Z",
+ "checkedAt": "2026-12-10T09:45:21Z",
+ "dataChangedAt": "2026-12-10T09:45:21Z",
  "today": "2026-12-10",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 11.2,
-   "lastSuccess": "2026-12-10T05:57:03Z"
+   "seconds": 13.4,
+   "lastSuccess": "2026-12-10T09:45:21Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.8,
-   "lastSuccess": "2026-12-10T05:57:03Z"
+   "seconds": 1.5,
+   "lastSuccess": "2026-12-10T09:45:21Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.5,
-   "lastSuccess": "2026-12-10T05:57:03Z"
+   "seconds": 3.3,
+   "lastSuccess": "2026-12-10T09:45:21Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.6,
-   "lastSuccess": "2026-12-10T05:57:03Z"
+   "seconds": 0.8,
+   "lastSuccess": "2026-12-10T09:45:21Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 6.4,
-   "lastSuccess": "2026-12-10T05:57:03Z"
+   "seconds": 5.7,
+   "lastSuccess": "2026-12-10T09:45:21Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.6,
-   "lastSuccess": "2026-12-10T05:57:03Z"
+   "seconds": 19.5,
+   "lastSuccess": "2026-12-10T09:45:21Z",
+   "warning": "1 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON"
   }
  },
  "series": {
@@ -50,6 +51,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON",
    "count": 282,
    "last": "2026-12-09",
    "lastValue": 1142
@@ -62,6 +64,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON",
    "count": 282,
    "last": "2026-12-09",
    "lastValue": 391
@@ -74,6 +77,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON",
    "count": 282,
    "last": "2026-12-09",
    "lastValue": 492
@@ -86,6 +90,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON",
    "count": 283,
    "last": "2026-12-09",
    "lastValue": 1290
@@ -98,6 +103,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON",
    "count": 296,
    "last": "2026-12-09",
    "lastValue": 193
@@ -110,6 +116,7 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-10-30 : MAGyP 2026-10-30 : réponse non JSON",
    "count": 296,
    "last": "2026-12-09",
    "lastValue": 581
@@ -201,43 +208,55 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [
+    [
+     "2026-12-09",
+     3933,
+     3931.5
+    ]
+   ],
+   "confirmed": [],
+   "rejected": [],
+   "count": 468,
+   "last": "2026-12-09",
+   "lastValue": 3931.5
+  },
+  "idPalmFob": {
+   "source": "iposs",
+   "status": "ok",
    "added": [
     [
      "2026-12-09",
-     3933
+     1040
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 468,
+   "count": 25,
    "last": "2026-12-09",
-   "lastValue": 3933
-  },
-  "idPalmFob": {
-   "source": "iposs",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 24,
-   "last": "2026-12-08",
-   "lastValue": 1035
+   "lastValue": 1040
   },
   "myPalmFob": {
    "source": "iposs",
    "status": "ok",
    "added": [],
    "addedCount": 0,
-   "revised": [],
+   "revised": [
+    [
+     "2026-12-09",
+     951,
+     959
+    ]
+   ],
    "confirmed": [],
    "rejected": [],
    "count": 22,
    "last": "2026-12-09",
-   "lastValue": 951
+   "lastValue": 959
   },
   "b100": {
    "source": "anp",
