@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:03:50.340Z",
+  "updatedAt": "2026-12-10T06:51:21.336Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -96,6 +96,12 @@
           "value": 817,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-vlsfo-lsmgo-and-hsfo-prices-all-rise-8535"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 810,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-hsfo-price-edges-up-vlsfo-and-lsmgo-fall-8547"
         }
       ]
     },
@@ -259,6 +265,28 @@
     }
   },
   "quotes": [
+    {
+      "id": "2026-12-04-amsud-inde-ouest",
+      "date": "2026-12-04",
+      "from": "Amérique du Sud (côte est), huile de soja",
+      "to": "Inde (côte ouest)",
+      "size": "40 kt",
+      "low": 106.6,
+      "previous": "108,50 USD/t la semaine précédente (−1,75 %)",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report"
+    },
+    {
+      "id": "2026-12-04-detroits-europe-nord",
+      "date": "2026-12-04",
+      "from": "Détroits (Malaisie / Indonésie), huile de palme",
+      "to": "Europe du Nord-Ouest",
+      "size": "40 kt",
+      "low": 124.25,
+      "previous": "141,75 USD/t la semaine précédente (−12,35 %)",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report"
+    },
     {
       "id": "2026-12-03-amsud-inde-ouest",
       "date": "2026-12-03",
