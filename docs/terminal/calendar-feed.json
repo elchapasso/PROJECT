@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-06",
  "forexWeekEnd": "2026-12-12",
- "forexCheckedAt": "2026-12-10T10:30:03+00:00",
+ "forexCheckedAt": "2026-12-11T05:58:12+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -692,30 +692,12 @@
    "period": ""
   },
   {
-   "id": "usda-inspections-2026-10-26",
-   "kind": "usda-inspections",
-   "date": "2026-10-26",
-   "at": "2026-10-26T11:00:00-04:00",
-   "url": "https://esmis.nal.usda.gov/publication/grains-inspected-export-weekly",
-   "status": "usual",
-   "period": "Semaine close le 22/10"
-  },
-  {
    "id": "nass-progress-2026-10-26",
    "kind": "nass-progress",
    "date": "2026-10-26",
    "at": "2026-10-26T16:00:00-04:00",
    "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/6616",
    "status": "official",
-   "period": ""
-  },
-  {
-   "id": "conab-progress-2026-10-26",
-   "kind": "conab-progress",
-   "date": "2026-10-26",
-   "at": "2026-10-26T19:00:00-03:00",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
-   "status": "rule",
    "period": ""
   },
   {
@@ -1079,15 +1061,6 @@
    "period": ""
   },
   {
-   "id": "anec-2026-12-10",
-   "kind": "anec",
-   "date": "2026-12-10",
-   "at": "",
-   "url": "https://anec.com.br/estatisticas/",
-   "status": "usual",
-   "period": ""
-  },
-  {
    "id": "bcba-2026-12-10",
    "kind": "bcba",
    "date": "2026-12-10",
@@ -1185,6 +1158,15 @@
    "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
    "status": "official",
    "period": "2026-11"
+  },
+  {
+   "id": "anec-2026-12-17",
+   "kind": "anec",
+   "date": "2026-12-17",
+   "at": "",
+   "url": "https://anec.com.br/estatisticas/",
+   "status": "usual",
+   "period": ""
   },
   {
    "id": "bcba-2026-12-17",
@@ -1336,7 +1318,7 @@
    "date": "2027-01-11",
    "at": "2027-01-11T12:30:00+08:00",
    "url": "https://bepi.mpob.gov.my/",
-   "status": "rule",
+   "status": "official",
    "period": "2026-12"
   },
   {
@@ -2159,6 +2141,33 @@
    "period": "Semaine close le 29/04"
   },
   {
+   "id": "usda-inspections-2027-05-10",
+   "kind": "usda-inspections",
+   "date": "2027-05-10",
+   "at": "2027-05-10T11:00:00-04:00",
+   "url": "https://esmis.nal.usda.gov/publication/grains-inspected-export-weekly",
+   "status": "usual",
+   "period": "Semaine close le 06/05"
+  },
+  {
+   "id": "mpob-2027-05-10",
+   "kind": "mpob",
+   "date": "2027-05-10",
+   "at": "2027-05-10T12:30:00+08:00",
+   "url": "https://bepi.mpob.gov.my/",
+   "status": "rule",
+   "period": "2027-04"
+  },
+  {
+   "id": "conab-progress-2027-05-10",
+   "kind": "conab-progress",
+   "date": "2027-05-10",
+   "at": "2027-05-10T19:00:00-03:00",
+   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
+   "status": "rule",
+   "period": ""
+  },
+  {
    "id": "wasde-2027-05-12",
    "kind": "wasde",
    "date": "2027-05-12",
@@ -2231,65 +2240,65 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-10T10:30:03+00:00",
+ "reportsCheckedAt": "2026-12-11T05:58:12+00:00",
  "latest": {
   "wasde": {
-   "date": "2026-11-10",
+   "date": "2026-12-10",
    "url": "https://esmis.nal.usda.gov/publication/world-agricultural-supply-and-demand-estimates",
    "documents": [
     {
      "label": "PDF",
-     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf"
+     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.pdf"
     },
     {
      "label": "Texte",
-     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt"
+     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt"
     },
     {
      "label": "Excel",
-     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.xls"
+     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.xls"
     },
     {
      "label": "XML",
-     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.xml"
+     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.xml"
     }
    ],
-   "source": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.txt",
+   "source": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt",
    "figures": [
     {
      "label": "Soja US · production 2026/27",
      "value": 4574.0,
      "unit": "M bu",
-     "previous": 4562.0,
-     "previousLabel": "WASDE Oct"
+     "previous": 4574.0,
+     "previousLabel": "WASDE Nov"
     },
     {
      "label": "Soja US · stocks finaux 2026/27",
      "value": 300.0,
      "unit": "M bu",
-     "previous": 315.0,
-     "previousLabel": "WASDE Oct"
+     "previous": 300.0,
+     "previousLabel": "WASDE Nov"
     },
     {
      "label": "Huile de soja US · biocarburants 2026/27",
      "value": 17800.0,
      "unit": "M lb",
      "previous": 17800.0,
-     "previousLabel": "WASDE Oct"
+     "previousLabel": "WASDE Nov"
     },
     {
      "label": "Huile de soja US · stocks finaux 2026/27",
-     "value": 1698.0,
+     "value": 1688.0,
      "unit": "M lb",
-     "previous": 1797.0,
-     "previousLabel": "WASDE Oct"
+     "previous": 1698.0,
+     "previousLabel": "WASDE Nov"
     },
     {
      "label": "Huile de soja US · prix moyen 2026/27",
      "value": 68.0,
      "unit": "¢/lb",
-     "previous": 70.0,
-     "previousLabel": "WASDE Oct"
+     "previous": 68.0,
+     "previousLabel": "WASDE Nov"
     }
    ],
    "title": "Campagne 2026/27"
@@ -2351,35 +2360,24 @@
    "title": ""
   },
   "nass-production": {
-   "date": "2026-11-10",
+   "date": "2026-12-10",
    "url": "https://esmis.nal.usda.gov/publication/crop-production",
    "documents": [
     {
      "label": "PDF",
-     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf"
+     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796184/crop1226_0.pdf"
     },
     {
      "label": "Texte",
-     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.txt"
+     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796184/crop1226_0.txt"
     },
     {
      "label": "Tableaux (zip)",
-     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.zip"
+     "url": "https://esmis.nal.usda.gov/sites/default/release-files/796184/crop1226_0.zip"
     }
    ],
-   "source": "https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.txt",
-   "figures": [
-    {
-     "label": "Soja US · production",
-     "value": 4570.0,
-     "unit": "M bu"
-    },
-    {
-     "label": "Soja US · rendement",
-     "value": 53.3,
-     "unit": "bu/acre"
-    }
-   ],
+   "source": "https://esmis.nal.usda.gov/sites/default/release-files/796184/crop1226_0.txt",
+   "figures": [],
    "title": ""
   },
   "nass-stocks": {
@@ -2467,35 +2465,35 @@
    "title": ""
   },
   "fas-export-sales": {
-   "date": "2026-12-03",
-   "title": "Semaine close le 26/11",
+   "date": "2026-12-10",
+   "title": "Semaine close le 03/12",
    "figures": [
     {
      "label": "Graines de soja · ventes nettes",
-     "value": 1427.074,
+     "value": 2268.869,
      "unit": "kt",
-     "previous": 755.816,
+     "previous": 1427.074,
      "previousLabel": "semaine précédente",
-     "note": "expéditions 1 311 kt"
+     "note": "expéditions 1 552 kt"
     },
     {
      "label": "Tourteau de soja · ventes nettes",
-     "value": 317.709,
+     "value": 74.286,
      "unit": "kt",
-     "previous": 543.547,
+     "previous": 317.709,
      "previousLabel": "semaine précédente",
-     "note": "expéditions 381 kt"
+     "note": "expéditions 270 kt"
     },
     {
      "label": "Huile de soja · ventes nettes",
-     "value": 1.442,
+     "value": 1.879,
      "unit": "kt",
-     "previous": 0.258,
+     "previous": 1.442,
      "previousLabel": "semaine précédente",
      "note": "expéditions 2 kt"
     }
    ],
-   "stamp": "2026-12-03T08:33:09.833",
+   "stamp": "2026-12-10T18:15:53.64",
    "url": "https://www.fas.usda.gov/programs/export-sales-reporting-program",
    "documents": [
     {
@@ -2620,8 +2618,8 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-10T10:30:03+00:00",
+ "latestCheckedAt": "2026-12-11T05:58:12+00:00",
  "failingSince": {
-  "MPOB": "2026-12-10T10:30:03+00:00"
+  "WASDE": "2026-12-11T05:58:12+00:00"
  }
 }
