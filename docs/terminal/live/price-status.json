@@ -1,59 +1,52 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-12T02:30:45Z",
+ "checkedAt": "2026-12-12T11:12:37Z",
  "dataChangedAt": "2026-12-12T02:30:45Z",
  "today": "2026-12-12",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 12.7,
-   "lastSuccess": "2026-12-12T02:30:45Z"
+   "seconds": 3.1,
+   "lastSuccess": "2026-12-12T11:12:37Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 37.5,
-   "lastSuccess": "2026-12-12T02:30:45Z"
+   "seconds": 35.2,
+   "lastSuccess": "2026-12-12T11:12:37Z"
   },
   "mpob": {
    "name": "MPOB",
-   "ok": false,
-   "seconds": 80.3,
-   "error": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2026 : <urlopen error timed out>",
-   "failingSince": "2026-12-12T02:30:45Z",
-   "lastSuccess": "2026-12-11T02:39:22Z"
+   "ok": true,
+   "seconds": 3.2,
+   "lastSuccess": "2026-12-12T11:12:37Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 2.1,
-   "lastSuccess": "2026-12-12T02:30:45Z"
+   "seconds": 0.4,
+   "lastSuccess": "2026-12-12T11:12:37Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 8.0,
-   "lastSuccess": "2026-12-12T02:30:45Z"
+   "seconds": 4.8,
+   "lastSuccess": "2026-12-12T11:12:37Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 21.6,
-   "lastSuccess": "2026-12-12T02:30:45Z"
+   "seconds": 18.7,
+   "lastSuccess": "2026-12-12T11:12:37Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     1122
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -64,13 +57,8 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     386
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -81,13 +69,8 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     485
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -98,13 +81,8 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     1278
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -115,13 +93,8 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     193
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -132,13 +105,8 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     562
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -149,13 +117,8 @@
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     1.082
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -166,13 +129,8 @@
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     4.5152
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -183,13 +141,8 @@
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-11",
-     19898.95
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -247,8 +200,12 @@
   },
   "mpobCpo": {
    "source": "mpob",
-   "status": "error",
-   "message": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2026 : <urlopen error timed out>",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 468,
    "last": "2026-12-09",
    "lastValue": 3931.5
@@ -280,13 +237,8 @@
   "b100": {
    "source": "anp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-06",
-     5.87728
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
