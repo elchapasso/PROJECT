@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-11T22:20:33Z",
-  "collectedAt": "2026-12-11T22:20:33Z",
+  "checkedAt": "2026-12-12T11:57:26Z",
+  "collectedAt": "2026-12-12T11:57:26Z",
   "articles": [
     {
       "title": "Oil Prices Drop to Lowest Level in Months",
@@ -22,6 +22,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT2ZtVDIxeV9YQ2tRbkN2azRXbFpTS3cxM1ZsYUhOSzJ6NktRMTRiYVhQdW9YMGNBLVE5MEVyYlFlQnF3b0ZvQXhGUFhlM3hsYTQxZWdReHhDM29taUJzLXF5UURnRmRVWWNQM2JkbUUzdXVmVTdvcmkzVnJOaGZxWmRhRXlIZVV0TGhaRWJpZVRkWTRGb1RaN0EtQ29LbVZCRzM5NHNxT2dZUHZBdml3SjJmWHZUUQ",
+      "publishedAt": "2026-12-11T18:16:47Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
     },
     {
       "title": "World Oil Market to See Smaller Surplus in 2027",
@@ -166,6 +176,16 @@
       "via": "google"
     },
     {
+      "title": "Higher rate expectations boost US dollar",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ",
+      "publishedAt": "2026-12-10T23:11:05Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Latest Oil Market News and Analysis for Dec. 11",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
       "publishedAt": "2026-12-10T23:04:47Z",
@@ -182,16 +202,6 @@
       "source": "Reuters",
       "topics": [
         "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Higher rate expectations boost US dollar",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ",
-      "publishedAt": "2026-12-10T20:58:51Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
       ],
       "via": "google"
     },
@@ -379,6 +389,16 @@
       "title": "Oil settles $1 lower on hefty US crude stock build",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA",
       "publishedAt": "2026-12-09T22:26:59Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Crude market likely to be oversupplied entering 2027, Centalion says",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbjdUUnhXVjdlYUtPem5ZOTdQOURwNmt0R0k4MzZkTlJCRXQtek0xckRoTUxSU1BoVVRfRnFhcVdtS1ZEM0lKOHdMVEVzb2lKOWpmdzJROEJpcXBGNHJSSlF0QnJRRnpuaVR5dnpZMnZ4dU1GblhmV0o0NWtWdHRaa0UxcTEyaFBJcG1ERmZnS0xORXRQMnAtSHFBTkhRWnhra05CNThIbzZzNFJFVEtxRWphZ01HS1k",
+      "publishedAt": "2026-12-09T22:02:09Z",
       "source": "Reuters",
       "topics": [
         "energy"
@@ -990,16 +1010,6 @@
       "via": "google"
     },
     {
-      "title": "Dollar eases before likely Fed rate hike this week",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg",
-      "publishedAt": "2026-12-07T19:59:23Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Brent Slips on Middle East Exports Rebound Hopes",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PUTR2MDlTd2JYQWppZEdzREpkNm1sOFRHZF9veTJudG1kSjVfcm9RX1BFSXo5d3JDX1N5elZrQzdaeVlxUnRXc0ZFeHRMRnQ0QmhuVWRxdVJDMVRrWlVsWG5zTDJTOXNiQWpfc2hrWC1Gdndj",
       "publishedAt": "2026-12-07T19:52:13Z",
@@ -1179,16 +1189,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-      "publishedAt": "2026-12-05T10:35:45Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
     },
     {
       "title": "Joint Maritime Information Center Update 120 to JMIC Advisory Note: 01 March – 06 December 2026",
