@@ -1,44 +1,46 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-11T02:39:22Z",
- "dataChangedAt": "2026-12-11T02:39:22Z",
- "today": "2026-12-11",
+ "checkedAt": "2026-12-12T02:30:45Z",
+ "dataChangedAt": "2026-12-12T02:30:45Z",
+ "today": "2026-12-12",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 4.2,
-   "lastSuccess": "2026-12-11T02:39:22Z"
+   "seconds": 12.7,
+   "lastSuccess": "2026-12-12T02:30:45Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 39.3,
-   "lastSuccess": "2026-12-11T02:39:22Z"
+   "seconds": 37.5,
+   "lastSuccess": "2026-12-12T02:30:45Z"
   },
   "mpob": {
    "name": "MPOB",
-   "ok": true,
-   "seconds": 1.7,
+   "ok": false,
+   "seconds": 80.3,
+   "error": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2026 : <urlopen error timed out>",
+   "failingSince": "2026-12-12T02:30:45Z",
    "lastSuccess": "2026-12-11T02:39:22Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.2,
-   "lastSuccess": "2026-12-11T02:39:22Z"
+   "seconds": 2.1,
+   "lastSuccess": "2026-12-12T02:30:45Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 5.0,
-   "lastSuccess": "2026-12-11T02:39:22Z"
+   "seconds": 8.0,
+   "lastSuccess": "2026-12-12T02:30:45Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.5,
-   "lastSuccess": "2026-12-11T02:39:22Z"
+   "seconds": 21.6,
+   "lastSuccess": "2026-12-12T02:30:45Z"
   }
  },
  "series": {
@@ -47,59 +49,8 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-10",
-     1144
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 283,
-   "last": "2026-12-10",
-   "lastValue": 1144
-  },
-  "arSoyMeal": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-10",
-     387
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 283,
-   "last": "2026-12-10",
-   "lastValue": 387
-  },
-  "arSoySeed": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-10",
-     491
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 283,
-   "last": "2026-12-10",
-   "lastValue": 491
-  },
-  "arSunOil": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-10",
-     1284
+     "2026-12-11",
+     1122
     ]
    ],
    "addedCount": 1,
@@ -107,15 +58,66 @@
    "confirmed": [],
    "rejected": [],
    "count": 284,
-   "last": "2026-12-10",
-   "lastValue": 1284
+   "last": "2026-12-11",
+   "lastValue": 1122
+  },
+  "arSoyMeal": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-11",
+     386
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 284,
+   "last": "2026-12-11",
+   "lastValue": 386
+  },
+  "arSoySeed": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-11",
+     485
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 284,
+   "last": "2026-12-11",
+   "lastValue": 485
+  },
+  "arSunOil": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-11",
+     1278
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 285,
+   "last": "2026-12-11",
+   "lastValue": 1278
   },
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
    "added": [
     [
-     "2026-12-10",
+     "2026-12-11",
      193
     ]
    ],
@@ -123,8 +125,8 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 297,
-   "last": "2026-12-10",
+   "count": 298,
+   "last": "2026-12-11",
    "lastValue": 193
   },
   "arSunSeed": {
@@ -132,68 +134,68 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-10",
-     581
+     "2026-12-11",
+     562
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 297,
-   "last": "2026-12-10",
-   "lastValue": 581
+   "count": 298,
+   "last": "2026-12-11",
+   "lastValue": 562
   },
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
    "added": [
     [
-     "2026-12-10",
-     1.0855
+     "2026-12-11",
+     1.082
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 499,
-   "last": "2026-12-10",
-   "lastValue": 1.0855
+   "count": 500,
+   "last": "2026-12-11",
+   "lastValue": 1.082
   },
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
    "added": [
     [
-     "2026-12-10",
-     4.5016
+     "2026-12-11",
+     4.5152
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 499,
-   "last": "2026-12-10",
-   "lastValue": 4.5016
+   "count": 500,
+   "last": "2026-12-11",
+   "lastValue": 4.5152
   },
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
    "added": [
     [
-     "2026-12-10",
-     19954.1
+     "2026-12-11",
+     19898.95
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 499,
-   "last": "2026-12-10",
-   "lastValue": 19954.1
+   "count": 500,
+   "last": "2026-12-11",
+   "lastValue": 19898.95
   },
   "ulsdNy": {
    "source": "fred",
@@ -245,12 +247,8 @@
   },
   "mpobCpo": {
    "source": "mpob",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2026 : <urlopen error timed out>",
    "count": 468,
    "last": "2026-12-09",
    "lastValue": 3931.5
@@ -282,14 +280,19 @@
   "b100": {
    "source": "anp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-06",
+     5.87728
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 100,
-   "last": "2026-11-29",
-   "lastValue": 5.79164
+   "count": 101,
+   "last": "2026-12-06",
+   "lastValue": 5.87728
   }
  },
  "held": []
