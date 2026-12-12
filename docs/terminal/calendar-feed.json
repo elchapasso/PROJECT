@@ -2240,7 +2240,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-11T23:43:33+00:00",
+ "reportsCheckedAt": "2026-12-12T14:54:49+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2590,25 +2590,25 @@
    "figures": []
   },
   "cftc-cot": {
-   "title": "Positions au 01/12/2026",
-   "asOf": "2026-12-01",
+   "title": "Positions au 08/12/2026",
+   "asOf": "2026-12-08",
    "figures": [
     {
      "label": "Huile de soja (ZL) · position nette des fonds",
-     "value": -1329,
+     "value": 2150,
      "unit": "contrats",
-     "previous": -3632,
+     "previous": -1329,
      "previousLabel": "semaine précédente"
     },
     {
      "label": "Graines de soja (ZS) · position nette des fonds",
-     "value": 146347,
+     "value": 133904,
      "unit": "contrats",
-     "previous": 127690,
+     "previous": 146347,
      "previousLabel": "semaine précédente"
     }
    ],
-   "date": "2026-12-04",
+   "date": "2026-12-11",
    "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "documents": [
     {
@@ -2618,6 +2618,9 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-11T23:43:33+00:00",
- "failingSince": {}
+ "latestCheckedAt": "2026-12-12T14:54:49+00:00",
+ "failingSince": {
+  "MPOB": "2026-12-12T14:54:49+00:00",
+  "Forex Factory": "2026-12-12T14:54:49+00:00"
+ }
 }
