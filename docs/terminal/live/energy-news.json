@@ -1,8 +1,48 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-13T04:51:32Z",
-  "collectedAt": "2026-12-13T04:51:32Z",
+  "checkedAt": "2026-12-13T20:17:19Z",
+  "collectedAt": "2026-12-13T20:17:19Z",
   "articles": [
+    {
+      "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
+      "url": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/",
+      "publishedAt": "2026-12-13T16:28:15Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz",
+      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+      "publishedAt": "2026-12-13T16:07:20Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
+      "url": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/",
+      "publishedAt": "2026-12-13T15:51:25Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+      "publishedAt": "2026-12-13T05:46:45Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
       "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
@@ -124,6 +164,16 @@
       "via": "rss"
     },
     {
+      "title": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmNpMlM4Nno4bGh4ZFlBYXlLWTdDeU05MHgwSDFuTlRSZTBRblZBdTZ3c0g2X1MtcjJuMm8zVlp0S1ItTXk3NlZTanEyY2ZyN1BUeDAwbEtVWDhwcU5WMURyUHk1cjI0dmV0UWtreXZnRkpFVDdvVm1pVG43VjQxVVR3NHVOSTVnY1RWTUduRmg5MW9VTjlncXYxUlRyTmtQOXY4VDl1aGFFV3YxeG4wR2dTYjNlRDZCeVRkM3VyeW9LR28",
+      "publishedAt": "2026-12-11T14:58:35Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s",
       "publishedAt": "2026-12-11T14:36:52Z",
@@ -181,16 +231,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmNpMlM4Nno4bGh4ZFlBYXlLWTdDeU05MHgwSDFuTlRSZTBRblZBdTZ3c0g2X1MtcjJuMm8zVlp0S1ItTXk3NlZTanEyY2ZyN1BUeDAwbEtVWDhwcU5WMURyUHk1cjI0dmV0UWtreXZnRkpFVDdvVm1pVG43VjQxVVR3NHVOSTVnY1RWTUduRmg5MW9VTjlncXYxUlRyTmtQOXY4VDl1aGFFV3YxeG4wR2dTYjNlRDZCeVRkM3VyeW9LR28",
-      "publishedAt": "2026-12-11T10:04:40Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -616,6 +656,16 @@
       "via": "rss"
     },
     {
+      "title": "Commodity Brent Crude Oil News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qNDBpZDlGakwxc2hzbzFTRzlvQUo4aXphWEljaUZNajVKWUR0RjRiZVVYSDR2OHJUREdxYkV6MTFNRXF3XzFTd1QtTlVYdDlzUWpMdlJGdzJRMTRVRW93UWZhRlhYdW0wQ2dR",
+      "publishedAt": "2026-12-09T13:04:47Z",
+      "source": "Trading Economics",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Maritime Security Alerts",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YZ1FWWWdCcW11Q1RFNFgwZVRUQXc5OEFueUNlN0NzM3F3X1A2YXNwanNzZmsyQk5USzlLN3JwdndVQzFkaTF5dFgzUWZDRGFfYkhaZkxzdldvZw",
       "publishedAt": "2026-12-09T12:58:47Z",
@@ -753,6 +803,16 @@
       "topics": [
         "shipping",
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Watch Federal Reserve Rate Decision: What to Expect",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWRZRnhiWEloSUNKc1c5WFp5TjVTRkQzRHJOQUprYnJUWGNjeVNIdEN4YkkzVUp6WFYxZEtaX3JIQjR2RFVuTndHREVDdWFmUks5cUhIN0dXVWI3QUJiYnhjTlZHR2xqZ2VMSHBLMUhrUDlpWmY2MHVfRXlCeHRFYVZZcGt1anIwNGZseU9YMUxwa1lmYlhDakJCTVdmdGM",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
       ],
       "via": "google"
     },
@@ -1171,16 +1231,6 @@
       "via": "google"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 7",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
-      "publishedAt": "2026-12-06T23:03:02Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
       "url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
       "publishedAt": "2026-12-06T22:41:01Z",
@@ -1211,14 +1261,14 @@
       "via": "google"
     },
     {
-      "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
-      "publishedAt": "2026-12-06T14:23:08Z",
-      "source": "Bloomberg",
+      "title": "Joint Maritime Information Center Update 120 to JMIC Advisory Note: 01 March – 06 December 2026",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGdwQ3lsV2JSOWNpRWtpVUlCelAtc3o0U2JqazgxMUZYTFJpdHBlVlQ0TUhENlpvQ1Vud3drQXhUb0pUbHhySjdTVkFoM2FlY1dPUGJZckdQWmtvMjJqNEdfZnlrTlE2eVhsQ2x5Q3N4a1AzS21JNzUzaVlDTTZLSzBDTU9Ya1cxWG5Bag",
+      "publishedAt": "2026-12-06T19:50:56Z",
+      "source": "UKMTO",
       "topics": [
-        "fx"
+        "shipping"
       ],
-      "via": "rss"
+      "via": "google"
     },
     {
       "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
@@ -1245,16 +1295,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA",
       "publishedAt": "2026-12-05T10:48:00Z",
       "source": "The New York Times",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 120 to JMIC Advisory Note: 01 March – 06 December 2026",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0llMHpobEdxSWdqUVUySXpjbFhuaXpmbXRfQ3ZLa0t5di15VXc5ZzFMSDNvNk9hYTRtYVZPTERvd1RiVnh2d2pIaUlhbVZ5ZDlHdk01OUM5V1Y1NURWRUVLQ1psb3BwWUxZLWZ5UGp6bm4tQ29kQ2FOcjI4MnJtTGxCblVkQzFPMFJqZWRjLUQwSG04MWtkX2Q5M2Y3b19kb0toNnBQZ3FmTWswS2s4SGpfeV96amZpeUNlODRn",
-      "publishedAt": "2026-12-05T08:00:00Z",
-      "source": "UKMTO",
       "topics": [
         "shipping"
       ],
@@ -1352,42 +1392,12 @@
       "via": "google"
     },
     {
-      "title": "Panama Canal Cuts Draft Limit After Record-Low November Rainfall",
-      "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
-      "publishedAt": "2026-12-03T19:14:10Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
       "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
       "publishedAt": "2026-12-03T17:34:19Z",
       "source": "The New York Times",
       "topics": [
         "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
-      "url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
-      "publishedAt": "2026-12-03T17:25:15Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
-      "url": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/",
-      "publishedAt": "2026-12-03T17:23:57Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
       ],
       "via": "rss"
     },
@@ -1955,16 +1965,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Commodity Brent Crude Oil News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qNDBpZDlGakwxc2hzbzFTRzlvQUo4aXphWEljaUZNajVKWUR0RjRiZVVYSDR2OHJUREdxYkV6MTFNRXF3XzFTd1QtTlVYdDlzUWpMdlJGdzJRMTRVRW93UWZhRlhYdW0wQ2dR",
-      "publishedAt": "2026-11-25T18:10:27Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "Brent Crude Rises for 2nd Day",
