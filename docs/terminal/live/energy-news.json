@@ -1,8 +1,48 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-12T11:57:26Z",
-  "collectedAt": "2026-12-12T11:57:26Z",
+  "checkedAt": "2026-12-13T04:51:32Z",
+  "collectedAt": "2026-12-13T04:51:32Z",
   "articles": [
+    {
+      "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
+      "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
+      "publishedAt": "2026-12-13T01:58:03Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "US Wants More Oil Tankers Through Strait Of Hormuz",
+      "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/",
+      "publishedAt": "2026-12-13T01:32:28Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Indonesia’s palm oil exports could decline by 20% in 2026/27",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczdHWXN0dlBiUkk0VnVxVUZYT3BVaEpDeTZvekVfVWVYOW5iOW9GZ2pvNEdYWmFBb0lvU2FjZ1Z0Z2VPZGtlUjk5U1BjZXpYcVZ6c3BfUHhKWV9lanA5WHVEaEZMY3A0ZF9uNjd5TjlEcFZEa25YV0J1a0J1M01hLVRYZFg0NUFORHZfUy1vbXFMZkJmdWRDcURn",
+      "publishedAt": "2026-12-12T06:21:43Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Ukraine sees no grounds for lifting soybean and rapeseed export duties",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVG1fNW1yNU9RdE84NEpGVkgtOExrcWs0R254bkhob3g5d2YzdmxET183R0JfbFZycFM5NGoteTdnVlluZFUzaGFFM2dvejByeU9ZbkZneFIzWng2anUwVkFjM1kxTE5uSHBxa3l4LVJlb1EtaXZIaFc3UHVTYV9hUnRLRFBqQkNmTXBIbTc3Ti1WMzVEdGFGOVhtOHFzVEJhb0kxUV9Cak9VQQ",
+      "publishedAt": "2026-12-12T06:12:18Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
     {
       "title": "Oil Prices Drop to Lowest Level in Months",
       "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
@@ -12,6 +52,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "US Wants More Oil Tankers Going Through Hormuz, Energy Boss Says",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEt4N3lBU2FSMnNsdF9Xc29nZnR5eGxMUzF2ckdnd3Q2S2E1M2d3Tkt5X3A4SkxGbHFSNkYxMjVvREMxbDRaWUJSa01fcUU2QWVJcVFtcERudkZRYzBuZm1GQUcxQml0dkxPMnM1WU94VjM0V0UxbnhNWHhQMnM2RDFLQ25Yc2xSZU1NNDdLTVlmcFZTWXN6M1cydmNzdy1IYmpXYmRHWjU1ZnI4R1FwNkw1LUw",
+      "publishedAt": "2026-12-11T19:38:35Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
     },
     {
       "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
@@ -105,12 +155,32 @@
       "via": "google"
     },
     {
+      "title": "China could nearly double sunflower oil imports",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3ZHdDdxZmFsYnFYWjA5YXh2NnRrU2ZQLVMzVkxWbEZKdjVnMS12ZXIyOFFMLTNsUTFBSXVLREVSM3ZWZnJmU3p5dVhtaWxvQ29qRjRyNEhOOUpUbC1XTHN6amZUc2ZpR2dLVExJT0NwVllWZTNxZ29YNjhac3FNWWVaakp5WU1UdFdn",
+      "publishedAt": "2026-12-11T12:34:42Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Indian shares log weekly gains as lower crude offsets US rate woes",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3",
       "publishedAt": "2026-12-11T10:32:15Z",
       "source": "Reuters",
       "topics": [
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Global palm oil exports to decline by 6.5% in 2026/27",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOThQVGRSNkhkZWNhSk5jTU1EeHphN2xyWllhc2R5YUVoYVplSmFGN0lqODdiSkFfM3ItZHpQajlFQ3RNdHNuT0JJWjcydjMtdEN4c0gxRjZ0VFZaNmRod0hKb1YyMm0wYjRIOTd1bFlGOGhjcjdRbWhtWjFmblY1MGRnemtpczRqUFdNQzVtZmZPdw",
+      "publishedAt": "2026-12-11T10:08:09Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
@@ -1171,16 +1241,6 @@
       "via": "rss"
     },
     {
-      "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWtITzQwMXhuVDhsbEJKRVl0R1Nqd3E2OWdzQ0tIaF9YM2FmNDZMVmVJb0ROOGFPb2ZDbVVQSjZEdWszellFT1hjR1hnVnJBdmJiS2doaEROSmttS2w2bjkxdTdtaEVsbF9vZUFtR2l6RV9NUHFNd1FMQVk2NGRMREVPOTRYTndrbGM2SXNqa0J5clVQVzQwT2pkSll6b0FtTG9MUkZrcTRoV202a0JrQ3BUU08",
-      "publishedAt": "2026-12-05T14:33:35Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA",
       "publishedAt": "2026-12-05T10:48:00Z",
@@ -1328,27 +1388,6 @@
       "source": "gCaptain",
       "topics": [
         "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Spain Prepares Major Salvage Operation to Bring Capsized Diesel Tanker Into Port",
-      "url": "https://gcaptain.com/spain-prepares-major-salvage-operation-to-bring-capsized-diesel-tanker-into-port/",
-      "publishedAt": "2026-12-03T17:00:59Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping",
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High",
-      "url": "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/",
-      "publishedAt": "2026-12-03T16:52:08Z",
-      "source": "gCaptain",
-      "topics": [
-        "energy"
       ],
       "via": "rss"
     },
@@ -1878,46 +1917,6 @@
       "via": "google"
     },
     {
-      "title": "EU may impose antidumping duties on aviation biofuel from China and Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHFwRmI4bVFEbWlRZk1YQUVuU2pLeDVDU0tWWkZCX3hBYVZHS0FLMHc0M3kzY184dEVHeHo0azJVNGpSUmVoaVR3YzBna241UVg4NTNMVXU2RWZ3c0VjUnpVbktQRk4yc3g2ejZxWGlBa0pjLTEwYVJtdHhtajJyX251VG5ud3Fna0FidUNQMnBYNzhVbHBJaTBJRDVqSFVmRHdscWs0c1V5LUZGa0xXNW9VNA",
-      "publishedAt": "2026-11-27T12:39:07Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "biofuels"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Malaysian palm oil prices rise amid gains in other vegetable oils",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTZ3Mko4cXpOdXVHa2J1bTRUbnhpejV5X2pZWFpKQWpFSmU1RGhGaF9ITHhOVVNZT2FRTk54UFd3ZlRJYXByS0dVc01oZ1dKbDRfY0EwUnBiNXZtc2NXLXBxeE5KWmR3RkZGX2NMb3c0cGFyQVR5bC1FbnBuSGNnc3paeUQxSXFXYWhTalZOQjJRMF9EN3RDZkxTMjBTX3VvcFZ3",
-      "publishedAt": "2026-11-27T12:35:07Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Ethiopia increases oilseed and pulse exports, but export earnings decline",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3ZZVHhwY0VBdzhkbGtvUGR5UjBIOUF6ZWxIaDBDb3cxV1EyQkVFVzJZa2h3SHVvT1hjUGNyZ1Z1R3JnY1ZsZXZ1WVRNTUhmSzFFQXFmSzVSWVFFRXc0TVc0QWdpVTAwUV9xQnFRYnpFYTVoRVo1MFBOQlBfNlpFU1FtSmhqUk1tUEZzS0taMkU5WFFMZHNxbUc1b0xsaVQ5Y1hSWG1lRmljNnNk",
-      "publishedAt": "2026-11-27T09:04:35Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "European Parliament calls for stronger protection of merchant vessels in the Black Sea",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVgzRERIckZBMkpDWG5tbmlFTWFhaXNydWVBQ0tEcUFDWWVFQ1VIU28zamVIejF2NFVyeUVDMy1ua3Focmp3djlMeGZIX05jTnZIdnJlOW1YNkF1Q2l3dzYwYUFnczJ0ZTRudXA0dHkyc2dhSmpoNU91eEU3TlJHcHdqRHFzMDBLZm5ZOEpoaE1aYUtTeEVuV0xuMlhkWmNOQ1pfYWF6UVpVcGlZMDBwUjRkVUFSaGpMQmZfamtmMA",
-      "publishedAt": "2026-11-27T08:44:30Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Malaysian Palm Oil Heads for Strong Weekly Advance",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VZWVXVFBGTEM0TlAwT0EyVEo5Mk5VbHBUOVlIVmJxYmtBVnpEME5RLXRlT0FLemZHb1FpUXRSazhydGdpNlFVc0p4NE1IMlhLVHQzRU1CSWc2Q2dhZGNPR1dmQ1pvdEhiUktj",
       "publishedAt": "2026-11-27T04:26:03Z",
@@ -2247,49 +2246,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Rapport pétrolier de novembre de l’AIE",
-      "originalTitle": "Oil Market Report - November 2026",
-      "source": "AIE",
-      "url": "https://www.iea.org/reports/oil-market-report-november-2026",
-      "publishedAt": "2026-11-13T00:00:00Z",
-      "dateOnly": true,
-      "topics": [
-        "energy"
-      ],
-      "via": "editorial",
-      "summary": "Le rapport mensuel donne les perspectives d’offre et de demande, les stocks et l’activité de raffinage."
-    },
-    {
-      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-      "publishedAt": "2026-11-12T17:45:00Z",
-      "source": "Fed",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 113 to JMIC Advisory Note: 01 March – 12 November 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk1vVGtQVFpBbkRRNUowUFZrZUQ0UV9zR3NiYk1hRi1hY281YzRiLVdLYzNLRlNZX1c0Q3FldS00ZkdVVXVhUFg2R0xVY1RFMXZ3ZDEwVjQ2VzEwd3NUUFZFZUNvbUdCanIwMzAyZTZTbHJ4SmFaQnFRV2puSmR5ZVJEN0FTM1RUcEd2TmVRMTdCNzA0UE0ycUJRQ1FoRVN1Mk0tMHQxSkZnMEsxQ2tEb1ZjcXdLenN1",
-      "publishedAt": "2026-11-12T15:33:51Z",
-      "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "EIA forecasts Alaskan crude oil production to grow 13% in 2027",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68444",
-      "publishedAt": "2026-11-12T14:00:00Z",
-      "source": "EIA",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2348,7 +2304,7 @@
       "channels": [
         "rss"
       ],
-      "articles": 5
+      "articles": 4
     },
     {
       "name": "AIE",
@@ -2357,7 +2313,7 @@
       "channels": [
         "google"
       ],
-      "articles": 8
+      "articles": 7
     },
     {
       "name": "gCaptain",
@@ -2376,7 +2332,7 @@
       "channels": [
         "google"
       ],
-      "articles": 10
+      "articles": 9
     },
     {
       "name": "Fed",
@@ -2385,7 +2341,7 @@
       "channels": [
         "rss"
       ],
-      "articles": 5
+      "articles": 4
     },
     {
       "name": "Federal Register · EPA",
