@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:15:50.814Z",
+  "updatedAt": "2026-12-14T06:52:58.565Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -108,6 +108,12 @@
           "value": 780,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-vlsfo-lsmgo-and-hsfo-prices-fall-8555"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 790,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-price-rises-over-the-weekend-lsmgo-and-hsfo-fall-856e"
         }
       ]
     },
@@ -271,6 +277,78 @@
     }
   },
   "quotes": [
+    {
+      "id": "2026-12-11-amsud-chine-huile-soja",
+      "date": "2026-12-11",
+      "from": "Amérique du Sud, huile de soja",
+      "to": "Chine",
+      "size": "n. d.",
+      "low": 150,
+      "high": 160,
+      "previous": "Grille indicative ETI (semaine 49), niveau antérieur non précisé",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report-a9a"
+    },
+    {
+      "id": "2026-12-11-amsud-europe-huile-soja",
+      "date": "2026-12-11",
+      "from": "Amérique du Sud, huile de soja",
+      "to": "Europe",
+      "size": "n. d.",
+      "low": 77,
+      "high": 80,
+      "previous": "Grille indicative ETI (semaine 49), niveau antérieur non précisé",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report-a9a"
+    },
+    {
+      "id": "2026-12-11-detroits-inde-est",
+      "date": "2026-12-11",
+      "from": "Détroits (Malaisie / Indonésie), huile de palme",
+      "to": "Inde (côte est)",
+      "size": "n. d.",
+      "low": 48,
+      "high": 50,
+      "previous": "Grille indicative ETI (semaine 49), niveau antérieur non précisé",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report-a9a"
+    },
+    {
+      "id": "2026-12-11-detroits-inde-ouest-pakistan",
+      "date": "2026-12-11",
+      "from": "Détroits (Malaisie / Indonésie), huile de palme",
+      "to": "Inde (côte ouest) et Pakistan",
+      "size": "n. d.",
+      "low": 69,
+      "high": 71,
+      "previous": "Grille indicative ETI (semaine 49), niveau antérieur non précisé",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report-a9a"
+    },
+    {
+      "id": "2026-12-11-detroits-rotterdam-10kt",
+      "date": "2026-12-11",
+      "from": "Détroits (Malaisie / Indonésie), huile de palme",
+      "to": "Rotterdam",
+      "size": "10 kt",
+      "low": 180,
+      "high": 210,
+      "previous": "Grille indicative ETI (semaine 49), niveau antérieur non précisé",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report-a9a"
+    },
+    {
+      "id": "2026-12-11-detroits-rotterdam-40kt",
+      "date": "2026-12-11",
+      "from": "Détroits (Malaisie / Indonésie), huile de palme",
+      "to": "Rotterdam",
+      "size": "40 kt",
+      "low": 126,
+      "high": 130,
+      "previous": "Grille indicative ETI (semaine 49), niveau antérieur non précisé",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report-a9a"
+    },
     {
       "id": "2026-12-04-amsud-inde-ouest",
       "date": "2026-12-04",
