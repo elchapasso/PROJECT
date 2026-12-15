@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:52:58.565Z",
+  "updatedAt": "2026-12-15T06:56:15.138Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -32,6 +32,24 @@
           "value": 827,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/biofuel-bunker-snapshot-rotterdams-b30-vlsfo-price-jumps-as-singapores-slides-8411"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 715,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
+        },
+        {
+          "date": "2026-12-11",
+          "value": 678,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 675,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
         }
       ]
     },
@@ -114,6 +132,12 @@
           "value": 790,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-vlsfo-price-rises-over-the-weekend-lsmgo-and-hsfo-fall-856e"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 751,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-lsmgo-price-rises-vlsfo-and-hsfo-fall-858d"
         }
       ]
     },
@@ -392,6 +416,29 @@
       "previous": "147,75 USD/t la semaine précédente (−4,06 %)",
       "source": "ETI (Energy Transit Intelligence)",
       "url": "https://etint.substack.com/p/eti-tmwo-week-48-2026-delayed-report"
+    },
+    {
+      "id": "2026-11-27-ukraine-espagne",
+      "date": "2026-11-27",
+      "from": "Ukraine, huile végétale",
+      "to": "Espagne",
+      "size": "n. d.",
+      "low": 250,
+      "high": 300,
+      "previous": "Niveau antérieur non précisé ; assurance Pivdennyi-Bosphore de 35-40 USD/t citée à part",
+      "source": "Latifundist (Sunstone Brokers)",
+      "url": "https://latifundist.com/blog/read/3241-chomu-zupinka-ukrayinskih-olijnih-zavodiv-uzhe-ne-lyakaye-svitovij-rinok-i-chogo-chekati-v-drugij-polovini-sezonu--poyasnyuye-sergij-repetskij"
+    },
+    {
+      "id": "2026-11-27-ukraine-turquie",
+      "date": "2026-11-27",
+      "from": "Ukraine, huile végétale",
+      "to": "Turquie",
+      "size": "n. d.",
+      "low": 200,
+      "previous": "40 USD/t avant le 1er juin 2026",
+      "source": "Latifundist (Sunstone Brokers)",
+      "url": "https://latifundist.com/blog/read/3241-chomu-zupinka-ukrayinskih-olijnih-zavodiv-uzhe-ne-lyakaye-svitovij-rinok-i-chogo-chekati-v-drugij-polovini-sezonu--poyasnyuye-sergij-repetskij"
     },
     {
       "id": "2026-11-25-amsud-inde-ouest",
