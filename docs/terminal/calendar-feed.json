@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-13",
  "forexWeekEnd": "2026-12-19",
- "forexCheckedAt": "2026-12-14T14:29:27+00:00",
+ "forexCheckedAt": "2026-12-15T12:48:08+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -566,7 +566,7 @@
    "country": "USD",
    "date": "2026-12-15T08:30:00-05:00",
    "impact": "High",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "previous": "0.3%",
    "url": "https://www.forexfactory.com/calendar/86-us-ppi-mm"
   },
@@ -575,7 +575,7 @@
    "country": "EUR",
    "date": "2026-12-16T03:15:00-05:00",
    "impact": "Medium",
-   "forecast": "48.0",
+   "forecast": "47.9",
    "previous": "47.9",
    "url": "https://www.forexfactory.com/calendar/268-fr-flash-manufacturing-pmi"
   },
@@ -602,7 +602,7 @@
    "country": "EUR",
    "date": "2026-12-16T03:30:00-05:00",
    "impact": "Medium",
-   "forecast": "54.7",
+   "forecast": "54.6",
    "previous": "54.0",
    "url": "https://www.forexfactory.com/calendar/267-ge-flash-services-pmi"
   },
@@ -656,7 +656,7 @@
    "country": "USD",
    "date": "2026-12-17T08:30:00-05:00",
    "impact": "Medium",
-   "forecast": "11.8",
+   "forecast": "12.3",
    "previous": "6.3",
    "url": "https://www.forexfactory.com/calendar/325-us-philly-fed-manufacturing-index"
   },
@@ -2402,7 +2402,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-14T14:29:27+00:00",
+ "reportsCheckedAt": "2026-12-15T12:48:08+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2669,8 +2669,8 @@
    ]
   },
   "usda-inspections": {
-   "date": "2026-12-07",
-   "title": "Semaine close le 03/12",
+   "date": "2026-12-14",
+   "title": "Semaine close le 10/12",
    "url": "https://www.ams.usda.gov/mnreports/wa_gr101.txt",
    "documents": [
     {
@@ -2680,49 +2680,37 @@
    ],
    "figures": [
     {
-     "label": "Soja inspecté · semaine au 03/12",
-     "value": 1420.216,
+     "label": "Soja inspecté · semaine au 10/12",
+     "value": 1265.376,
      "unit": "kt",
-     "previous": 1272.976,
+     "previous": 1502.157,
      "previousLabel": "semaine précédente",
-     "note": "campagne : 20,23 Mt"
-    },
-    {
-     "label": "Tournesol inspecté · semaine au 03/12",
-     "value": 0.1,
-     "unit": "kt",
-     "previous": 0.0,
-     "previousLabel": "semaine précédente",
-     "note": "campagne : 0,00 Mt"
+     "note": "campagne : 21,63 Mt"
     }
    ]
   },
   "conab": {
-   "title": "2e relevé · récolte 2026/27",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/2o-levantamento-safra-2026-27/2o-levantamento-safra-2026-27",
+   "title": "3e relevé · récolte 2026/27",
+   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/3o-levantamento-safra-2026-27",
    "documents": [
     {
-     "label": "Présentation",
-     "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/2o-levantamento-safra-2026-27/apresentacao-2o-lev-safra-graos-nov.pdf"
-    },
-    {
      "label": "Bulletin (PDF)",
-     "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/2o-levantamento-safra-2026-27/e-book_boletim-de-safras-2o-levantamento_2026.pdf"
+     "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/e-book_boletim-de-safras-3o-levantamento_2026.pdf"
     },
     {
      "label": "Tableur",
-     "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/2o-levantamento-safra-2026-27/site_previsao_de_safra-por_produto-nov-2026.xlsx"
+     "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/site_previsao_de_safra-por_produto-dez-2026.xlsx"
     }
    ],
-   "date": "2026-11-13",
-   "source": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/2o-levantamento-safra-2026-27/site_previsao_de_safra-por_produto-nov-2026.xlsx",
+   "date": "2026-12-15",
+   "source": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27/site_previsao_de_safra-por_produto-dez-2026.xlsx",
    "figures": [
     {
      "label": "Soja Brésil · production",
-     "value": 181.6166,
+     "value": 181.6271,
      "unit": "Mt",
      "previous": 181.6166,
-     "previousLabel": "relevé de octobre 2026",
+     "previousLabel": "relevé de novembre 2026",
      "note": "+0,7 % sur la récolte précédente"
     }
    ]
@@ -2780,6 +2768,9 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-14T14:29:27+00:00",
- "failingSince": {}
+ "latestCheckedAt": "2026-12-15T12:48:08+00:00",
+ "failingSince": {
+  "MPOB": "2026-12-15T12:48:08+00:00",
+  "Rapports · sea": "2026-12-15T12:48:08+00:00"
+ }
 }
