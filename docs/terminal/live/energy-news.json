@@ -1,8 +1,59 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-16T03:07:40Z",
-  "collectedAt": "2026-12-16T03:07:40Z",
+  "checkedAt": "2026-12-16T14:48:51Z",
+  "collectedAt": "2026-12-16T14:48:51Z",
   "articles": [
+    {
+      "title": "Oil prices rise almost 3% on Middle East tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V",
+      "publishedAt": "2026-12-16T13:45:35Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Landmark Legal Fight Over Oil Tanker Rates Ends With Few Winners",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/landmark-legal-fight-over-oil-tanker-rates-ends-with-few-winners",
+      "publishedAt": "2026-12-16T13:16:21Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
+      "publishedAt": "2026-12-16T11:42:17Z",
+      "source": "The New York Times",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc",
+      "publishedAt": "2026-12-16T11:04:47Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+      "url": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
+      "publishedAt": "2026-12-16T10:14:09Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 16",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
@@ -12,6 +63,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Canada's Imperial Oil forecasts higher 2027 output despite weaker crude price outlook",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1pzeUY4ZkpRRjBXXy1pN1NUN2RJazlDQS16Y3VPVWpONW1VbnJCVWJsZUJQMUc3UW5HOVZYZ3Rqa3pJX1JiTUpvOFJ3NkRGbF9hWXRMMU9MaDZGQlZ1S2lYMUhRbUVfMlhYS0JLYWhJbXVBaDl6ZFJJN3NSRG9sQ3I0d0Y0c0FTN19kNFUwdU5iSk9rOXJBdVp5NWYzQU05dlJkb2ZlbFlxbmhmZlNGNg",
+      "publishedAt": "2026-12-15T22:33:36Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
     },
     {
       "title": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
@@ -30,6 +91,16 @@
       "source": "Reuters",
       "topics": [
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw",
+      "publishedAt": "2026-12-15T20:18:42Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -84,16 +155,6 @@
       "via": "rss"
     },
     {
-      "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw",
-      "publishedAt": "2026-12-15T16:24:44Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
       "url": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/",
       "publishedAt": "2026-12-15T16:16:33Z",
@@ -140,6 +201,18 @@
       "source": "Bloomberg",
       "topics": [
         "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Malaysia to lower crude palm oil export duty to 9.5% in January",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV2R4RzBXODRGV0VhczgtTEVMZkVBelQ5OTlWN3JsSnhwaEJfUTNWWlBUa1VJNmdBLXNYeDJadmVFX0dHNl9FdWJaUXlTa3l0eXR5a3ZFaF9tRjAwMDZsRmFuRFdFQVI2dEdlV3NSSmF3eV9ad0dUbUd3Q190Q05YZWwyMWF4LTY0WmZHbHhEaDk3cGI5MTBuRzdpZDhlNGs",
+      "publishedAt": "2026-12-15T09:59:43Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils",
+        "energy",
+        "policy"
       ],
       "via": "google"
     },
@@ -518,6 +591,16 @@
       "via": "rss"
     },
     {
+      "title": "Joint Maritime Information Center Update 122 to JMIC Advisory Note: 01 March – 13 December 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTU9EZzJVOVNnZnZiUEZOcHZhWWpfSmVlYk1QZFlZQm5tVnlwek9QMTN0cURReHN4T0ZSb0ZMYWFfM0hodEpocmpGZE9HNkQ0b0dQQXdKalI3NWhmU0x4YlU5OXJYUFY4ZEFkOW8zRXZ6bW9qa1BDam1NbXBsQ0VTX2RsVmluX3M",
+      "publishedAt": "2026-12-12T08:00:00Z",
+      "source": "UKMTO",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Indonesia’s palm oil exports could decline by 20% in 2026/27",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczdHWXN0dlBiUkk0VnVxVUZYT3BVaEpDeTZvekVfVWVYOW5iOW9GZ2pvNEdYWmFBb0lvU2FjZ1Z0Z2VPZGtlUjk5U1BjZXpYcVZ6c3BfUHhKWV9lanA5WHVEaEZMY3A0ZF9uNjd5TjlEcFZEa25YV0J1a0J1M01hLVRYZFg0NUFORHZfUy1vbXFMZkJmdWRDcURn",
       "publishedAt": "2026-12-12T06:21:43Z",
@@ -746,16 +829,6 @@
       "source": "AIE",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 122 to JMIC Advisory Note: 01 March – 13 December 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdnhTdjVaNXlHNWdHSXBWV1dfUWUyZWhMeWxYRFF0ODc4bk9IT1h5NXN3NVZHclZIOE52d21PT0xremo3cHdGaE5WRlZHVzZoa3A3eW04NDB0d0dGZTJNT3hBZ3dTbVdVU0F5NU5kUmROcGhmWHVhc3pGal9WbVQybThqZldvWktFQXBUZGJHbWJTVzJiUjJKU2MzWWF2WDAzVlJUVlFUbG43cDFHdHIyZjk4ZGpMN3hw",
-      "publishedAt": "2026-12-11T08:00:00Z",
-      "source": "UKMTO",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
@@ -1200,30 +1273,10 @@
       "via": "google"
     },
     {
-      "title": "Egypt signs $1.4 billion in Suez zone deals, led by Chinese tyre projects",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFByWDRRS2RIemFpWHRwVDJrclNTZU9lQXFKMHEyTGJQd2FzYnh5akhFaDctUEx5MlpQRGNBTlp5eGVhVlFXOXhjc251N0FEMVFpb2hsQi14WndvaUFBcnFEc1pmVnA4alJUbzA2allvYUhCako0Rk5jbnY0TGpnRk9Fdi1ibTVGeVR1OThvYUw0SnI2OVVDbzV0bzhPNTlsdzFKT1lkdWV1ODFXNnJjd3N2RGdtMDQ",
-      "publishedAt": "2026-12-09T11:12:37Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Carlyle’s New Kuwait Office Deepens Ties With Wealthy OPEC State",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPanFtalE3SVJpRlpYSTlaWXh4YldTVmdFYTZrRDQzMllJQzdMQkZndlNwRkRKOFF4Vzg3Y1ppUGNUMzhSQXdPYVZIRmxESnRBcFU2Sy16R0N5VUJZanZzQmNpVzgxaU9XaUx5cWZ6X05hRzJTUXJrWlZtUjl4NUZxVmZ1OUpnLWQ2V3RIUGY3VnE3eFl6UXpFWXJxSDRLb3ZLUHhJOU56YnhkZ2c3Q0JtcjFSWEVXQQ",
       "publishedAt": "2026-12-09T09:21:11Z",
       "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "US crude production to hit record high for fourth straight year in 2026, EIA says",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2hZOEFNekZ6ajFSaHIzYnhZSHpsaFJXQ3FGam1VRWpnTmJkYmMtUDlMQ2F1N3Ata25nN0tGYkZ6UmZBdmhSTEh3UXAwSTlFZ3BUX2czVW9pVjFkZEduTVp3SDMyNzJkZ0NLOWFETXRzSEZfVlVNY0NydDFDV25yTFNiNjJyQ1BPdjd1clJFR2FrclFpbTdHcnIweEZiR1lDb1FPNG5BQ0ctclhaWkdjUHVHN3VOU0tKR0xIcUpyMA",
-      "publishedAt": "2026-12-09T07:35:43Z",
-      "source": "Reuters",
       "topics": [
         "energy"
       ],
@@ -1260,16 +1313,6 @@
       "via": "google"
     },
     {
-      "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkJnQ28tSU5UNU9jLTkwbkt3T3hyTEc2R2tEVlo1MWpnc0FIZEJTSmFkRDk3RzAxWXFWTk5YbUQyYUg4VDc5SmE5S09icHI3TndsRF9Zd0xkdllackUzNHMycDRlQS1hQ3o5cnQ0bDNZRFFhTjZsZ2R1X1gyRFBXV0pVQ2xuLUkxT1Q3cFlPLUtBU1dLVU1qOUROMnlXdk9paEdLTmNrUXhyTGtGaUFoUjdYOA",
-      "publishedAt": "2026-12-09T04:49:11Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT",
       "publishedAt": "2026-12-09T04:42:00Z",
@@ -1286,16 +1329,6 @@
       "source": "Bloomberg",
       "topics": [
         "biofuels"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms",
-      "publishedAt": "2026-12-09T02:54:15Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
       ],
       "via": "rss"
     },
@@ -1368,16 +1401,6 @@
       "source": "EIA",
       "topics": [
         "energy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
-      "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
-      "publishedAt": "2026-12-08T13:20:20Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
       ],
       "via": "rss"
     },
@@ -1887,16 +1910,6 @@
       "via": "google"
     },
     {
-      "title": "Global olive oil production to rise by 6.4%, while exports decline by 11.4%",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnFOUEdiTmxrUlg4Sm1EaVFEYXJxQkdjSFM3SmV3OG1zRFZsU3pqeFBJaDRCdlBMLU1oZGhKZ0xfck5rRnZpb1NnYXZycW1hcTBaWnotS3dVTlN1ZHVWN1BmRGVXeWlmZ1dHLW9VMHNvQXp4YV8tVlBKUC1DVnVoRjFQMlBiZkV5d1JBNG5WbS1lUFNzb0FDOFZWWG93NDZuWFVNdUlFdEVCdGh5",
-      "publishedAt": "2026-11-30T12:31:50Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Wheat Rises as Black Sea Shipping Risks Intensify",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OSjJ1ZVF6VHhzNmd4eVJZRlJNUVJuSkFibTRhVGRtU1RoRGpRM0xHdW1GdlZ5UHNOd2lFTHdUYTJRcWJzU2trU05DSEF4QmphMXY5Xy1weThpeThGMjkyVS1EeF9Idlk",
       "publishedAt": "2026-11-30T06:40:48Z",
@@ -2246,26 +2259,6 @@
         "policy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Flood exposure of tanker-handling seaports by region, 2026",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc1BGb1hkWUdzZ0phU0lubkdxdnVOY0laR2w2UFFYRHJzZkpnV1FPMDhGakxVTkN5dTZ6M3V3a1F1N19qcXdScGFqSE1vZUQxSmx4bVhmNFZUYm5JYTRQenlkM2xmUEp0Z19qNno3T29kbXgwOU56M1VBbFo1V2hNVEl4ektYTXZOYU5DMU9NYmRwTFQxZnprNXVObVFNSmZHQlV2QUU1QQ",
-      "publishedAt": "2026-11-16T08:00:00Z",
-      "source": "AIE",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Tropical cyclone exposure of tanker-handling seaports by region, 2026",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDJhandvaXZhOUJKS3lrenR6MkliZlp3YmVLY1NaTVoyTWowRUZxdkptVkFfMUQybi16VFI3T0h1SVdTLWhSOU1Rb3ZXdjBBTGhWSEJQQWg3Ynp0Y1F5MWhtZ2lQekc5bkdIa1Q5enQyVDYwTHEtVVNtZmVKbGJTUnZYT3lwQzMtLTQ4WWhpZWdPUlRsNlhZS2pfY3k3dkliTmlhNzE3UDlKandaN1dpMXhsQnR5Zw",
-      "publishedAt": "2026-11-16T08:00:00Z",
-      "source": "AIE",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2296,7 +2289,7 @@
         "google",
         "rss"
       ],
-      "articles": 26
+      "articles": 27
     },
     {
       "name": "UkrAgroConsult",
@@ -2333,7 +2326,7 @@
       "channels": [
         "google"
       ],
-      "articles": 7
+      "articles": 5
     },
     {
       "name": "gCaptain",
