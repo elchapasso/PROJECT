@@ -1,129 +1,156 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-16T19:28:06Z",
- "dataChangedAt": "2026-12-16T19:28:06Z",
+ "checkedAt": "2026-12-16T22:47:18Z",
+ "dataChangedAt": "2026-12-16T22:47:18Z",
  "today": "2026-12-16",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 4.1,
-   "lastSuccess": "2026-12-16T19:28:06Z"
+   "seconds": 5.4,
+   "lastSuccess": "2026-12-16T22:47:18Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 39.7,
-   "lastSuccess": "2026-12-16T19:28:06Z"
+   "seconds": 40.1,
+   "lastSuccess": "2026-12-16T22:47:18Z"
   },
   "mpob": {
    "name": "MPOB",
-   "ok": true,
-   "seconds": 1.5,
+   "ok": false,
+   "seconds": 80.6,
+   "error": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2026 : <urlopen error timed out>",
+   "failingSince": "2026-12-16T22:47:18Z",
    "lastSuccess": "2026-12-16T19:28:06Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.5,
-   "lastSuccess": "2026-12-16T19:28:06Z"
+   "seconds": 0.6,
+   "lastSuccess": "2026-12-16T22:47:18Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 5.3,
-   "lastSuccess": "2026-12-16T19:28:06Z"
+   "seconds": 7.8,
+   "lastSuccess": "2026-12-16T22:47:18Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.7,
-   "lastSuccess": "2026-12-16T19:28:06Z"
+   "seconds": 21.3,
+   "lastSuccess": "2026-12-16T22:47:18Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 286,
-   "last": "2026-12-15",
-   "lastValue": 1113
-  },
-  "arSoyMeal": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 286,
-   "last": "2026-12-15",
-   "lastValue": 385
-  },
-  "arSoySeed": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 286,
-   "last": "2026-12-15",
-   "lastValue": 474
-  },
-  "arSunOil": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-16",
+     1126
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
    "count": 287,
-   "last": "2026-12-15",
-   "lastValue": 1234
+   "last": "2026-12-16",
+   "lastValue": 1126
+  },
+  "arSoyMeal": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-16",
+     377
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 287,
+   "last": "2026-12-16",
+   "lastValue": 377
+  },
+  "arSoySeed": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-16",
+     473
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 287,
+   "last": "2026-12-16",
+   "lastValue": 473
+  },
+  "arSunOil": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-16",
+     1228
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 288,
+   "last": "2026-12-16",
+   "lastValue": 1228
   },
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-16",
+     193
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 300,
-   "last": "2026-12-15",
+   "count": 301,
+   "last": "2026-12-16",
    "lastValue": 193
   },
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-16",
+     562
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 300,
-   "last": "2026-12-15",
+   "count": 301,
+   "last": "2026-12-16",
    "lastValue": 562
   },
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-16",
-     1.0704
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -134,13 +161,8 @@
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-16",
-     4.4753
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -151,13 +173,8 @@
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-16",
-     19708.26
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -168,14 +185,35 @@
   "ulsdNy": {
    "source": "fred",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-09",
+     3.408
+    ],
+    [
+     "2026-12-10",
+     3.356
+    ],
+    [
+     "2026-12-11",
+     3.228
+    ],
+    [
+     "2026-12-14",
+     3.187
+    ],
+    [
+     "2026-12-15",
+     3.163
+    ]
+   ],
+   "addedCount": 5,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 483,
-   "last": "2026-12-08",
-   "lastValue": 3.407
+   "count": 488,
+   "last": "2026-12-15",
+   "lastValue": 3.163
   },
   "ulsdNyMonth": {
    "source": "fred",
@@ -215,12 +253,8 @@
   },
   "mpobCpo": {
    "source": "mpob",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2026 : <urlopen error timed out>",
    "count": 472,
    "last": "2026-12-15",
    "lastValue": 4048
