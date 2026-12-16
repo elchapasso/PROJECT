@@ -1,45 +1,44 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-16T07:29:00Z",
- "dataChangedAt": "2026-12-16T07:29:00Z",
+ "checkedAt": "2026-12-16T19:28:06Z",
+ "dataChangedAt": "2026-12-16T19:28:06Z",
  "today": "2026-12-16",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 7.6,
-   "lastSuccess": "2026-12-16T07:29:00Z"
+   "seconds": 4.1,
+   "lastSuccess": "2026-12-16T19:28:06Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 35.7,
-   "lastSuccess": "2026-12-16T07:29:00Z"
+   "seconds": 39.7,
+   "lastSuccess": "2026-12-16T19:28:06Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 3.9,
-   "lastSuccess": "2026-12-16T07:29:00Z"
+   "seconds": 1.5,
+   "lastSuccess": "2026-12-16T19:28:06Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.5,
-   "lastSuccess": "2026-12-16T07:29:00Z"
+   "lastSuccess": "2026-12-16T19:28:06Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 5.1,
-   "lastSuccess": "2026-12-16T07:29:00Z"
+   "seconds": 5.3,
+   "lastSuccess": "2026-12-16T19:28:06Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.3,
-   "lastSuccess": "2026-12-16T07:29:00Z",
-   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON"
+   "seconds": 18.7,
+   "lastSuccess": "2026-12-16T19:28:06Z"
   }
  },
  "series": {
@@ -51,7 +50,6 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 286,
    "last": "2026-12-15",
    "lastValue": 1113
@@ -64,7 +62,6 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 286,
    "last": "2026-12-15",
    "lastValue": 385
@@ -77,7 +74,6 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 286,
    "last": "2026-12-15",
    "lastValue": 474
@@ -90,7 +86,6 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 287,
    "last": "2026-12-15",
    "lastValue": 1234
@@ -103,7 +98,6 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 300,
    "last": "2026-12-15",
    "lastValue": 193
@@ -116,7 +110,6 @@
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 300,
    "last": "2026-12-15",
    "lastValue": 562
@@ -124,38 +117,53 @@
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-16",
+     1.0704
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 502,
-   "last": "2026-12-15",
-   "lastValue": 1.0733
+   "count": 503,
+   "last": "2026-12-16",
+   "lastValue": 1.0704
   },
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-16",
+     4.4753
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 502,
-   "last": "2026-12-15",
-   "lastValue": 4.4864
+   "count": 503,
+   "last": "2026-12-16",
+   "lastValue": 4.4753
   },
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-16",
+     19708.26
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 502,
-   "last": "2026-12-15",
-   "lastValue": 19765.89
+   "count": 503,
+   "last": "2026-12-16",
+   "lastValue": 19708.26
   },
   "ulsdNy": {
    "source": "fred",
@@ -208,13 +216,8 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-15",
-     4048
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
