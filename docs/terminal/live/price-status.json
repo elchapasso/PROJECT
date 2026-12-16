@@ -1,60 +1,57 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-16T04:20:47Z",
- "dataChangedAt": "2026-12-16T04:20:47Z",
+ "checkedAt": "2026-12-16T07:29:00Z",
+ "dataChangedAt": "2026-12-16T07:29:00Z",
  "today": "2026-12-16",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 8.2,
-   "lastSuccess": "2026-12-16T04:20:47Z"
+   "seconds": 7.6,
+   "lastSuccess": "2026-12-16T07:29:00Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 38.2,
-   "lastSuccess": "2026-12-16T04:20:47Z"
+   "seconds": 35.7,
+   "lastSuccess": "2026-12-16T07:29:00Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.4,
-   "lastSuccess": "2026-12-16T04:20:47Z"
+   "seconds": 3.9,
+   "lastSuccess": "2026-12-16T07:29:00Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.4,
-   "lastSuccess": "2026-12-16T04:20:47Z"
+   "seconds": 0.5,
+   "lastSuccess": "2026-12-16T07:29:00Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 7.0,
-   "lastSuccess": "2026-12-16T04:20:47Z"
+   "seconds": 5.1,
+   "lastSuccess": "2026-12-16T07:29:00Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 21.9,
-   "lastSuccess": "2026-12-16T04:20:47Z"
+   "seconds": 18.3,
+   "lastSuccess": "2026-12-16T07:29:00Z",
+   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-15",
-     1113
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 286,
    "last": "2026-12-15",
    "lastValue": 1113
@@ -62,16 +59,12 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-15",
-     385
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 286,
    "last": "2026-12-15",
    "lastValue": 385
@@ -79,16 +72,12 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-15",
-     474
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 286,
    "last": "2026-12-15",
    "lastValue": 474
@@ -96,16 +85,12 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-15",
-     1234
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 287,
    "last": "2026-12-15",
    "lastValue": 1234
@@ -113,16 +98,12 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-15",
-     193
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 300,
    "last": "2026-12-15",
    "lastValue": 193
@@ -130,16 +111,12 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-15",
-     562
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
+   "warning": "1 bulletin(s) illisible(s) : 2026-12-09 : MAGyP 2026-12-09 : réponse non JSON",
    "count": 300,
    "last": "2026-12-15",
    "lastValue": 562
@@ -231,14 +208,19 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-15",
+     4048
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 471,
-   "last": "2026-12-14",
-   "lastValue": 4017.5
+   "count": 472,
+   "last": "2026-12-15",
+   "lastValue": 4048
   },
   "idPalmFob": {
    "source": "iposs",
