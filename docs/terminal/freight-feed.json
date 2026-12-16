@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:56:15.138Z",
+  "updatedAt": "2026-12-16T06:54:42.381Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -48,6 +48,12 @@
         {
           "date": "2026-12-14",
           "value": 675,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 677,
           "source": "OilMonster",
           "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
         }
@@ -138,6 +144,12 @@
           "value": 751,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-lsmgo-price-rises-vlsfo-and-hsfo-fall-858d"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 764,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-price-rises-lsmgo-and-hsfo-fall-859d"
         }
       ]
     },
@@ -214,6 +226,12 @@
           "value": 62861,
           "source": "Baltic Exchange (via The Edge Malaysia)",
           "url": "https://theedgemalaysia.com/node/828559"
+        },
+        {
+          "date": "2026-12-11",
+          "value": 117700,
+          "source": "Baltic Exchange (via The Edge Malaysia)",
+          "url": "https://theedgemalaysia.com/node/829425"
         }
       ]
     },
@@ -296,6 +314,12 @@
           "value": 68483,
           "source": "Baltic Exchange (via The Edge Malaysia)",
           "url": "https://theedgemalaysia.com/node/828559"
+        },
+        {
+          "date": "2026-12-11",
+          "value": 106900,
+          "source": "Baltic Exchange (via The Edge Malaysia)",
+          "url": "https://theedgemalaysia.com/node/829425"
         }
       ]
     }
