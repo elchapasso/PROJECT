@@ -1,8 +1,169 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-15T06:59:49Z",
-  "collectedAt": "2026-12-15T06:59:49Z",
+  "checkedAt": "2026-12-16T03:07:40Z",
+  "collectedAt": "2026-12-16T03:07:40Z",
   "articles": [
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 16",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+      "publishedAt": "2026-12-15T23:01:19Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
+      "url": "https://gcaptain.com/exclusive-panama-canal-sells-out-long-term-slots-through-early-april-as-drought-risks-mount/",
+      "publishedAt": "2026-12-15T21:01:54Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli",
+      "publishedAt": "2026-12-15T20:27:43Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
+      "url": "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark/",
+      "publishedAt": "2026-12-15T18:04:17Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUlONURYTzhPZUtGcnVQb1JyRTlHeVlmN2VXbDRrMGNpMWUzenVmNUJiN3E2TEFZRzNMb0JaWmx3dGItYXFOWnFLLWxxQ0VPdnVLV2REczZWRU9VSEtkU1BHMkRBUDZyVHo2TTJ1NjFXUGZoZW01WUVra2QwQzd3YVQ1NlJrWEk5MVZySXdFOVpyUUxicFlZZFZhZktnR0JUM3dGNEY2blpOTlN5Q2pSamI4MXE4bVhXdW1LMHN0NktTSzItYm5QUVpSMWY",
+      "publishedAt": "2026-12-15T17:29:57Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+      "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+      "publishedAt": "2026-12-15T17:03:09Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Drone hits tanker near Iraq's Basra oil port, officials say",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53",
+      "publishedAt": "2026-12-15T16:47:25Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "publishedAt": "2026-12-15T16:29:07Z",
+      "source": "The New York Times",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw",
+      "publishedAt": "2026-12-15T16:24:44Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
+      "url": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/",
+      "publishedAt": "2026-12-15T16:16:33Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Malaysian palm oil prices rise amid expectations of lower production",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc1lBODFlRDhLV2RlbTdidFgyRnE1bGF2X3I2a21QZHJrVGxnckI2NFVRcVc4NGIyYWhKZTJCVzVZanExSWJ0X29ZOV9NTUZxcDM4bVlmV2tyT1d5YWkwdWxOcUxqeXFXS0lSaFlBeE5JQjZ0bWNab2lyc1FRZG5lLS1fV3R1a200S3hiQ3J3U1JZMlB4aFJ5cHAtbVc5bkJaTHZqWUhXMA",
+      "publishedAt": "2026-12-15T14:23:27Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Russia Resumes Crude Shipments to Syria Even as Total Flows Fall",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUjFfbWZCSmxDWmlLMkxQR3puTkp2b2ttRElBaDNpblNfV3NzdnJGdmtIUE1wYmx0bFdKREFua2dTUkhpWjVmT25iOVFJYUVsS0RLc0ZyR2VEYTg3R254ZkljMmRZLVUxbFg1aUUxMzBzQkVQdW0tVGRDNURzeFF6ck5PdjRMRG5fVTFXcHA5aS1FX0ppRUgteFA2Y3VreGhPQUE0YmpzcnAyZjlCeVdINFRUUFVPMTg",
+      "publishedAt": "2026-12-15T13:51:42Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWl1N0M2VkUxQVdnNVY0cWt2bjZXUjRXTDhwM25FTmRaaWVWQmVaTHNTdWpzQjdMM0ZnRTdfYVg4SlgtZ3ZmdHMxRVltQm03dGlNdEtqLVRwdF83V0hpbklXZ2NGYnU0NGtWdDhUcmFPMVNSOFhuTkozbWtPR3Noc1k4c2hlclZxWkVsZFBYX1h5WmRrdTdnejB5RlN0QkNCVUl6ZFpKdFcxbm1KX1FvUjY0WFljcFU4ZVYxcEJqcXI",
+      "publishedAt": "2026-12-15T13:41:30Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW1KT19BV1JTOGE2ZDFwcGNiMGJlRWEzQlhvVExHQWxNYUxnbWVLbE00LVpVUDJKWXhMZ0VWSjFTbm1DcU5oeWJlRXNjS0ZxWmZxdWZNdlpzaENJSUUtaGRFcjdQeFN3dWtVMGxFcXhtN3AtQTgxcTA3ZUprUjNjWlh3MHI4ckY1ZkhTMXZPdTNhckJJVHdBZU5uYThyeUpRT3RmU3Q4MXdmbTFLYkwyWGJ3",
+      "publishedAt": "2026-12-15T11:37:38Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Ukraine’s Black Sea agricultural exports may not resume until the war ends",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDhHLWZVSFBXNEdsWjhHSy0zeXZraDVDVG5tRnl2MU4zMjVoelp1dHR2YUF5SzIyQnZWYTE3WXl1RFliWDdsdXZOdHpwUnctS2U4MjUwUU5MSS1VZlNHUWZLVlppdksxZ1F3djFBblIwRDBVSEJUd3lNOF9ZVkFuWjE4RG1sa0RXWU5WYlVmT1RQVENVMktqUjRxeDNObTV4LXA2eFZ3SHd0OXZXcUE",
+      "publishedAt": "2026-12-15T06:23:56Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Russia may extend caps on sunflower oil and meal export duties until the end of March 2027",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ0ZFMHU1YURLM2Z3djM3eHI1RzNyUUx2UGxQTWdYSzV3Q2dKTURMZmFZSTBRcU5mUzVaN1Q0X3g1aWw4bEhkYXgxU2JXYUVScHUwU3NYaElPREd1TzdFSnR4ZXdTb0dfdlJUNUN5NlJyeTFXNFFveTFsUnIwVFF6VUkwQml5dlNEaWlrMnprUnFmbWctT0hWQVBUVzhoalJkS1d5ZEFyd0o5aDNDejJrTWxkTzRodUgxeVoxS0RGS0JWcXh0",
+      "publishedAt": "2026-12-15T06:23:55Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils",
+        "policy"
+      ],
+      "via": "google"
+    },
     {
       "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz",
@@ -12,16 +173,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw",
-      "publishedAt": "2026-12-15T05:18:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     },
     {
       "title": "Iraq’s Oil Discounts Keep Crude Flowing Through Strait of Hormuz",
@@ -41,6 +192,16 @@
       "source": "Bloomberg",
       "topics": [
         "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "EXCLUSIVE: Indonesia weighs fuel price hike of up to 30% as subsidy bill bites, sources say",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNEloc0xLVjJaU2ZDamZaSGtWNmJyaUktaHBUbDB3ci1MYWdPWW9HNVNpd2pWUERfYldjZFNmSHRGT1ZMcGV2TUZlb0lEbHhWenFqNldSSmQ5dEt4N2xLNDdoN25hczFOSmczbVJrTFVqSVFudEdBRjd6djhxT0hncWN0UmZLZHhjb0prU3ZoR1FiVmhQaDBEaDUwZFpLa3UxOW1rdk9NSU82bXUwYjFEV29CSVo1MnVWNU9oaURR",
+      "publishedAt": "2026-12-15T04:46:15Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
       ],
       "via": "google"
     },
@@ -113,6 +274,16 @@
         "shipping"
       ],
       "via": "rss"
+    },
+    {
+      "title": "MARAD Tightens Tanker Security Rules, Bars New Entries Built in Arms-Embargoed Countries",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX2tHSFpMS2lnSE1LVTFES01RclNpOTktWkNGcE1iREhXZXEzczdraUROVFAyRmR1MVdfa2wtcWtIbDdXNkhpbzRrcTZiY2k0Z0I2dVZZY2dtaW9kMGgwSEZTaVh1cWpTbEotRFJFeThHQnNqb1NlakFPUm15YWEtZGpEcHZUQUNPMnQweF83M2hNMjU1b0VWVUx1NjUxSjdIX2pBOElkWlFwMzlkeFE",
+      "publishedAt": "2026-12-14T16:39:44Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
     },
     {
       "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
@@ -377,7 +548,7 @@
       "via": "rss"
     },
     {
-      "title": "US Wants More Oil Tankers Going Through Hormuz, Energy Boss Says",
+      "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEt4N3lBU2FSMnNsdF9Xc29nZnR5eGxMUzF2ckdnd3Q2S2E1M2d3Tkt5X3A4SkxGbHFSNkYxMjVvREMxbDRaWUJSa01fcUU2QWVJcVFtcERudkZRYzBuZm1GQUcxQml0dkxPMnM1WU94VjM0V0UxbnhNWHhQMnM2RDFLQ25Yc2xSZU1NNDdLTVlmcFZTWXN6M1cydmNzdy1IYmpXYmRHWjU1ZnI4R1FwNkw1LUw",
       "publishedAt": "2026-12-11T19:38:35Z",
       "source": "Bloomberg",
@@ -1109,16 +1280,6 @@
       "via": "google"
     },
     {
-      "title": "China's producer price inflation eases in November amid lower oil prices, soft demand",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw",
-      "publishedAt": "2026-12-09T04:30:24Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
       "publishedAt": "2026-12-09T04:24:38Z",
@@ -1139,47 +1300,6 @@
       "via": "rss"
     },
     {
-      "title": "Stocks rise along with tech shares; US dollar up before Fed decision",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ",
-      "publishedAt": "2026-12-09T01:33:59Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY",
-      "publishedAt": "2026-12-09T01:00:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping",
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Watch Federal Reserve Rate Decision: What to Expect",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWRZRnhiWEloSUNKc1c5WFp5TjVTRkQzRHJOQUprYnJUWGNjeVNIdEN4YkkzVUp6WFYxZEtaX3JIQjR2RFVuTndHREVDdWFmUks5cUhIN0dXVWI3QUJiYnhjTlZHR2xqZ2VMSHBLMUhrUDlpWmY2MHVfRXlCeHRFYVZZcGt1anIwNGZseU9YMUxwa1lmYlhDakJCTVdmdGM",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Gold Rises as Warsh’s Tone Offsets Signal of More Fed Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
-      "publishedAt": "2026-12-08T23:26:45Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
       "url": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/",
       "publishedAt": "2026-12-08T23:07:07Z",
@@ -1188,36 +1308,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q",
-      "publishedAt": "2026-12-08T22:20:09Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Oil prices rise as Middle East supply concerns offset demand fears",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E",
-      "publishedAt": "2026-12-08T21:58:59Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg",
-      "publishedAt": "2026-12-08T20:54:29Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
     },
     {
       "title": "Singapore Eyes U.S. Ethanol as Next Alternative Marine Fuel",
@@ -1302,16 +1392,6 @@
       "via": "google"
     },
     {
-      "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
-      "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
-      "publishedAt": "2026-12-07T22:27:56Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Brent Slips on Middle East Exports Rebound Hopes",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PUTR2MDlTd2JYQWppZEdzREpkNm1sOFRHZF9veTJudG1kSjVfcm9RX1BFSXo5d3JDX1N5elZrQzdaeVlxUnRXc0ZFeHRMRnQ0QmhuVWRxdVJDMVRrWlVsWG5zTDJTOXNiQWpfc2hrWC1Gdndj",
       "publishedAt": "2026-12-07T19:52:13Z",
@@ -1320,27 +1400,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
-      "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
-      "publishedAt": "2026-12-07T16:24:41Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
-      "url": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
-      "publishedAt": "2026-12-07T16:20:25Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping",
-        "policy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
@@ -1353,16 +1412,6 @@
       "via": "rss"
     },
     {
-      "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
-      "url": "https://gcaptain.com/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade/",
-      "publishedAt": "2026-12-07T09:08:40Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "FOB St. Petersburg is becoming the new export basis for Russian sunflower oil",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHhzOC1KSG9YVmExYzI4anZpVk5FNXFha0RJOWo5T1BGWWdSd1BSdExDSlE3Q2FRSHRDWW01SjU3WnRuTjV1d2Q0cTdpOUVTWXQxZHowQlR6VV9fbFE5R3NfM0UyX1ZMbk82SVV5VFc3alRZZGJhb0JXbkFiemZ6c1I0d1FDbVlFRHJZZWVfMVBQYnVNWWpWcjdpWlRyRF94UmdPU0dweFJxQkRCYzhJYkdn",
       "publishedAt": "2026-12-07T05:32:42Z",
@@ -1371,16 +1420,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
-      "url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
-      "publishedAt": "2026-12-06T22:41:01Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
     },
     {
       "title": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz",
@@ -1858,36 +1897,6 @@
       "via": "google"
     },
     {
-      "title": "Soybean oil prices in China fall by 5% amid high inventories and competition from palm oil",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmdWWUFFWWJEV29URmdzMFZwWTQ5QzRHRVNVa2VUWkt5dVhjQjV3NVZvS19nR2w4Yi01cUxudGhyenNHQkw3TTJLUDN3WUxhSmpXWC1hbGJzWDkzVmpNVzlDMEtDOXo4d05VQi1aUVFENS01VzNNSTJFYkNNaTg4NGxOcUIwVU1HYi1ReG9MX2s1aFFWYlY3c0dHMlVaNUdpdkw4dzBab0FqYXQxUVAtQUxUWVdwVnNFMTB0aUNpcDc4N0E",
-      "publishedAt": "2026-11-30T08:56:59Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "International energy trader BGN enters the global grain and oilseed market",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQS05cFJMOUo1bmF3QWRIYUV5M1h2LWRwa0lUX3pwTkVsN3RYdlB5d1R1TGt5dF9RZ0ZqOElOR0trYl9nMVgyUGFmMTZZVXdpVWJvTlFDb2JoX3huYjh2OEJXVlJjdVAyeFV6U2JDalA4SWE0MS0zNjFhTVdKeWNZTmFVOGtuWjJRRWl5SGpmMEoxeHB3anVJZ0ZiWmxDTDd0Z3hFd2VhUjdFMHNlNWs0",
-      "publishedAt": "2026-11-30T08:38:54Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Indonesia faces weak palm oil demand despite tight supply",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXlEZWVDcldZdDVBNmNHOEFvRHpCOGVxdUd5cENXQVB3c0JSUWJoVkZpV2wyZVI3b0w5cFk3anB3Z2NUT1ROX29sZHZZVUtZSmZicVA0Y05hTkp2eTQyaFJVd3Q2Y1JFY3p2UmRsVlE4al9oVW1fUlhReTBoNU02alMxcjh3aFlHS25JNHpkNVNWS1FUSnY3Sw",
-      "publishedAt": "2026-11-30T07:58:48Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Wheat Rises as Black Sea Shipping Risks Intensify",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OSjJ1ZVF6VHhzNmd4eVJZRlJNUVJuSkFibTRhVGRtU1RoRGpRM0xHdW1GdlZ5UHNOd2lFTHdUYTJRcWJzU2trU05DSEF4QmphMXY5Xy1weThpeThGMjkyVS1EeF9Idlk",
       "publishedAt": "2026-11-30T06:40:48Z",
@@ -2220,7 +2229,7 @@
     },
     {
       "title": "Joint Maritime Information Center Update 115 to JMIC Advisory Note: 01 March – 19 November 2026",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaERKVS1HYU9ZZ2lCdHVsZERmR2tTZXJEOFlLZkYxUVlFT1pySjYyQWhmakpJcWxPRFhlUGJCZjZ1VmxuR2M5X2dKZlhrQ0tmQW9JV2RtOXVrQ1RWY1BhUjNVaFloUFpBOXdKbTRpZEJoZElxcG1ZOGJldXZtQlN5Rmd5dTNZMGFZN1ZNUFFaWTJ0bGs5UUVXZEJBcWY1aDdRTHB2ZmpiUVlCTGgxMnBXclNUNDNSZ2dIcHc",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVJza3dRR2ZpUjJUN3dORUJSOWFiNWdQS05VdTVFbEt5eHl5MTFMUmU3QmF3MTRmWDd0SjBiY2tVRWp6WlFuc1JwWTVrcnhyYkRqVXRvcFlGWHJDZV9wdElZN0JGM1RRbGtzQmp1TlcxTm9XMVJ3eUhNWWJTMW05SF92TGd1blE",
       "publishedAt": "2026-11-18T08:00:00Z",
       "source": "UKMTO",
       "topics": [
@@ -2257,26 +2266,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 114 to JMIC Advisory Note: 01 March – 15 November 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWm5IY0ZRejRzdFdtWnJraVk1c3YzSWlyeWxwUXBITjNNVzBfZWZGeUk5aXVTbmJwNWNGTmRGV2c0cGQ2RGdNMjJLc1QwMzJiejlWWmQwZ3N4SzRtVUVvQWQ4M3R4T1A1WnIzTlNDSndfcmdSLXhHR1JWX2h6b0pwVjNucklxRG55bzRzZnhCM3M1QlpQaW9VajE2QU5qTWhlVXQwR1g2UGZJdVJUQ05FS0VfMXBuMVZL",
-      "publishedAt": "2026-11-15T19:14:35Z",
-      "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Saudi-Backed Forces in Yemen Retreat From Red Sea as Houthis Advance",
-      "url": "https://www.nytimes.com/2026/11/15/world/middleeast/saudi-houthis-yemen-red-sea.html",
-      "publishedAt": "2026-11-15T15:42:25Z",
-      "source": "The New York Times",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2363,7 +2352,7 @@
       "channels": [
         "google"
       ],
-      "articles": 10
+      "articles": 9
     },
     {
       "name": "Fed",
