@@ -1,16 +1,96 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-16T14:48:51Z",
-  "collectedAt": "2026-12-16T14:48:51Z",
+  "checkedAt": "2026-12-16T22:45:22Z",
+  "collectedAt": "2026-12-16T22:45:22Z",
   "articles": [
     {
-      "title": "Oil prices rise almost 3% on Middle East tanker attacks",
+      "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V",
-      "publishedAt": "2026-12-16T13:45:35Z",
+      "publishedAt": "2026-12-16T20:15:54Z",
       "source": "Reuters",
       "topics": [
         "shipping",
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc",
+      "publishedAt": "2026-12-16T18:26:27Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "publishedAt": "2026-12-16T17:32:12Z",
+      "source": "The New York Times",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+      "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+      "publishedAt": "2026-12-16T17:29:11Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3",
+      "publishedAt": "2026-12-16T17:26:50Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
+      "publishedAt": "2026-12-16T17:09:26Z",
+      "source": "The New York Times",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc",
+      "publishedAt": "2026-12-16T17:00:17Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw",
+      "publishedAt": "2026-12-16T16:44:53Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Malaysian palm oil prices hit one-month high on expectations of stronger demand",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFN3U21MZjRGLXZBZ0l2TE9MMGRIcnRMTlN3bmVNU2lhWTdTTkRwSFJqYmEzeE5ZaEs5aEZnR1ZFcXVuZGdSb2xpR0NHNjdCX0NZQllVN3JXdk95NURqQ1FQWWplNHpYdnRoazVYUHE4Q2pfUnBtX01DWGstYlRaOVh2S3dlV0RfdzIzZDQwelRnT3ZMZUlLUW01cUd5N3VwQ3Q0cWl6c1FBU2pxOHhia0I0NGlkZw",
+      "publishedAt": "2026-12-16T14:24:37Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
@@ -23,26 +103,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
-      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
-      "publishedAt": "2026-12-16T11:42:17Z",
-      "source": "The New York Times",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc",
-      "publishedAt": "2026-12-16T11:04:47Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
@@ -1243,16 +1303,6 @@
       "via": "rss"
     },
     {
-      "title": "Tanker owners steer windfall profits to fossil-fuel ships, not green vessels, executive says",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0pPdHlZZ1QwcjYyVkdBMHVpNEcwSDFGclFjX1VpSEZzZ1pJb3JIOUJIeDZPano2RnE3ZWJtMjNKa3JIcnlWdmhwQWh5UlFpbEFad2dXVUJxcXlWVEJUaU54dFg0UzZqSVNaQnVHYTlGaXpzT3hHTnlZaHhOYWNUTTNveVRmejJteGRobGxqZ1RZR3VmM19yWkZKWXI5N2RaYkhWWUZKQ2FScHphLUtNOERKVHI3V2FDVWQtMEdVWXFJUQ",
-      "publishedAt": "2026-12-09T15:39:39Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "publishedAt": "2026-12-09T14:00:00Z",
@@ -1313,26 +1363,6 @@
       "via": "google"
     },
     {
-      "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT",
-      "publishedAt": "2026-12-09T04:42:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
-      "publishedAt": "2026-12-09T04:24:38Z",
-      "source": "Bloomberg",
-      "topics": [
-        "biofuels"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
       "url": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/",
       "publishedAt": "2026-12-08T23:07:07Z",
@@ -1371,16 +1401,6 @@
       "topics": [
         "energy",
         "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports",
-      "url": "https://gcaptain.com/india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports/",
-      "publishedAt": "2026-12-08T18:06:57Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
       ],
       "via": "rss"
     },
@@ -1900,16 +1920,6 @@
       "via": "rss"
     },
     {
-      "title": "Palm oil prices in Malaysia decline amid high inventories in India and China",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWtxbDZ0MEFlVEZJSXk5SkxGZHVSbE8yVElnT0R4ektyeVVRZU9vczZEQkZtZGFkaFRqdXJBeDhhX1ExM2lzRkhqcjhCcXk5eG54SVJSVl9EQ1FjLXZ2Sy12N092YnZJXzdueFN6LXUyRHozZW1vbHNNTlRLLWM2Wmg0RTdOUXN0dXhWbzNYaTQ0MmFlc3NYNGZ1MTdIcEF6S3BtWlBueWtlTXUxdE92TUZ3",
-      "publishedAt": "2026-11-30T13:30:40Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Wheat Rises as Black Sea Shipping Risks Intensify",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OSjJ1ZVF6VHhzNmd4eVJZRlJNUVJuSkFibTRhVGRtU1RoRGpRM0xHdW1GdlZ5UHNOd2lFTHdUYTJRcWJzU2trU05DSEF4QmphMXY5Xy1weThpeThGMjkyVS1EeF9Idlk",
       "publishedAt": "2026-11-30T06:40:48Z",
@@ -2249,16 +2259,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Winter Nightmare Looms Early in Ukraine as Russia Strikes Relentlessly",
-      "url": "https://www.nytimes.com/2026/11/16/world/europe/russia-ukraine-winter-campaign.html",
-      "publishedAt": "2026-11-16T19:43:54Z",
-      "source": "The New York Times",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2366,26 +2366,6 @@
   ],
   "spot": {
     "brent": [
-      [
-        "2025-10-24",
-        65.8
-      ],
-      [
-        "2025-10-27",
-        65.52
-      ],
-      [
-        "2025-10-28",
-        64.03
-      ],
-      [
-        "2025-10-29",
-        65.01
-      ],
-      [
-        "2025-10-30",
-        65.11
-      ],
       [
         "2025-10-31",
         65.44
@@ -3505,29 +3485,29 @@
       [
         "2026-12-08",
         101.36
+      ],
+      [
+        "2026-12-09",
+        95.7
+      ],
+      [
+        "2026-12-10",
+        90.83
+      ],
+      [
+        "2026-12-11",
+        84.37
+      ],
+      [
+        "2026-12-14",
+        84.28
+      ],
+      [
+        "2026-12-15",
+        83.33
       ]
     ],
     "wti": [
-      [
-        "2025-10-20",
-        58.34
-      ],
-      [
-        "2025-10-21",
-        58.66
-      ],
-      [
-        "2025-10-22",
-        59.3
-      ],
-      [
-        "2025-10-23",
-        62.44
-      ],
-      [
-        "2025-10-24",
-        62.27
-      ],
       [
         "2025-10-27",
         62.13
@@ -4647,6 +4627,26 @@
       [
         "2026-12-08",
         84.21
+      ],
+      [
+        "2026-12-09",
+        83.93
+      ],
+      [
+        "2026-12-10",
+        83.75
+      ],
+      [
+        "2026-12-11",
+        79.0
+      ],
+      [
+        "2026-12-14",
+        79.19
+      ],
+      [
+        "2026-12-15",
+        77.73
       ]
     ]
   }
