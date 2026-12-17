@@ -1,46 +1,46 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-17T01:48:32Z",
- "dataChangedAt": "2026-12-16T22:47:18Z",
+ "checkedAt": "2026-12-17T15:49:50Z",
+ "dataChangedAt": "2026-12-17T15:49:50Z",
  "today": "2026-12-17",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": false,
-   "seconds": 50.0,
-   "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.MYR.EUR.SP00.A?startPeriod=2026-11-02&endPeriod=2026-12-17&format=csvdata : The read operation timed out",
+   "seconds": 42.2,
+   "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-11-02&endPeriod=2026-12-17&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "failingSince": "2026-12-17T01:48:32Z",
    "lastSuccess": "2026-12-16T22:47:18Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 36.6,
-   "lastSuccess": "2026-12-17T01:48:32Z"
+   "seconds": 34.6,
+   "lastSuccess": "2026-12-17T15:49:50Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.5,
-   "lastSuccess": "2026-12-17T01:48:32Z"
+   "seconds": 2.9,
+   "lastSuccess": "2026-12-17T15:49:50Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.6,
-   "lastSuccess": "2026-12-17T01:48:32Z"
+   "seconds": 0.5,
+   "lastSuccess": "2026-12-17T15:49:50Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 6.4,
-   "lastSuccess": "2026-12-17T01:48:32Z"
+   "seconds": 6.8,
+   "lastSuccess": "2026-12-17T15:49:50Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 20.0,
-   "lastSuccess": "2026-12-17T01:48:32Z"
+   "seconds": 21.1,
+   "lastSuccess": "2026-12-17T15:49:50Z"
   }
  },
  "series": {
@@ -119,7 +119,7 @@
   "eurUsd": {
    "source": "ecb",
    "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.MYR.EUR.SP00.A?startPeriod=2026-11-02&endPeriod=2026-12-17&format=csvdata : The read operation timed out",
+   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-11-02&endPeriod=2026-12-17&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "count": 503,
    "last": "2026-12-16",
    "lastValue": 1.0704
@@ -127,7 +127,7 @@
   "eurMyr": {
    "source": "ecb",
    "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.MYR.EUR.SP00.A?startPeriod=2026-11-02&endPeriod=2026-12-17&format=csvdata : The read operation timed out",
+   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-11-02&endPeriod=2026-12-17&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "count": 503,
    "last": "2026-12-16",
    "lastValue": 4.4753
@@ -135,7 +135,7 @@
   "eurIdr": {
    "source": "ecb",
    "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.MYR.EUR.SP00.A?startPeriod=2026-11-02&endPeriod=2026-12-17&format=csvdata : The read operation timed out",
+   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-11-02&endPeriod=2026-12-17&format=csvdata : HTTP Error 503: Service Temporarily Unavailable",
    "count": 503,
    "last": "2026-12-16",
    "lastValue": 19708.26
@@ -191,14 +191,19 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-16",
+     4038.5
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 472,
-   "last": "2026-12-15",
-   "lastValue": 4048
+   "count": 473,
+   "last": "2026-12-16",
+   "lastValue": 4038.5
   },
   "idPalmFob": {
    "source": "iposs",
