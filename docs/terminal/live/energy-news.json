@@ -1,16 +1,107 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T16:53:20Z",
-  "collectedAt": "2026-12-17T16:53:20Z",
+  "checkedAt": "2026-12-17T21:28:17Z",
+  "collectedAt": "2026-12-17T21:28:17Z",
   "articles": [
     {
-      "title": "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns",
+      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk",
-      "publishedAt": "2026-12-17T16:34:03Z",
+      "publishedAt": "2026-12-17T20:01:35Z",
       "source": "Reuters",
       "topics": [
         "shipping",
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c",
+      "publishedAt": "2026-12-17T19:31:34Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
+      "url": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/",
+      "publishedAt": "2026-12-17T19:03:05Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine",
+      "url": "https://gcaptain.com/u-s-sanctions-bahamas-drug-network-accused-of-using-commercial-ships-to-move-cocaine/",
+      "publishedAt": "2026-12-17T18:50:22Z",
+      "source": "gCaptain",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Mercuria Demands Tanker Back After Losing Baltic Exchange Court Battle",
+      "url": "https://gcaptain.com/mercuria-demands-tanker-back-after-losing-baltic-exchange-court-battle/",
+      "publishedAt": "2026-12-17T18:48:05Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iran hits at least eight oil tankers in a day, sources say",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn",
+      "publishedAt": "2026-12-17T18:40:11Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "publishedAt": "2026-12-17T17:17:26Z",
+      "source": "The New York Times",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
+      "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/",
+      "publishedAt": "2026-12-17T16:40:10Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+      "publishedAt": "2026-12-17T16:37:34Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw",
+      "publishedAt": "2026-12-17T16:01:54Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -32,16 +123,6 @@
       "topics": [
         "shipping",
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Iran hits at least eight oil tankers in a day, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn",
-      "publishedAt": "2026-12-17T15:05:36Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
@@ -83,26 +164,6 @@
       "source": "gCaptain",
       "topics": [
         "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw",
-      "publishedAt": "2026-12-17T12:34:07Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "publishedAt": "2026-12-17T12:09:36Z",
-      "source": "The New York Times",
-      "topics": [
-        "policy"
       ],
       "via": "rss"
     },
@@ -693,7 +754,7 @@
       "via": "google"
     },
     {
-      "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
+      "title": "Saudi Arabia Says Crude Production Retreated 12% Last Month",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw",
       "publishedAt": "2026-12-14T14:09:29Z",
       "source": "Bloomberg",
@@ -743,6 +804,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3",
+      "publishedAt": "2026-12-14T07:56:00Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
     },
     {
       "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
@@ -803,6 +874,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWZQaW1xWUc0MFN0RUZ3RklLMVltWUl1RHo4QnRLMTVZS0lJQlJoSVRDRkZfaEdCTzFXZDFOLVpfYjU0ejJZNmlXN0FLRFdoNlQ2T2tmREhVZTBFSDF0azh0QmdpeWVHdEVocEphY0lyeERrY25mVmwxVGI4dm0tMGJmeXBOVjc0UkhwZFJjSXpMZHE2ZHprcF93dV9NSUdndFBXQ1Y1SHJySU5WZVk0WHZBc3FqUQ",
+      "publishedAt": "2026-12-13T19:51:12Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
     },
     {
       "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
@@ -1197,26 +1278,6 @@
       "via": "google"
     },
     {
-      "title": "Oil settles higher as tanker attacks outweigh oversupply concerns",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg",
-      "publishedAt": "2026-12-10T20:20:01Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVpLaW9pc2ZhbHFPc05ka3N1NUt2VDVmbmRFTFk1R29Ia0F0ZnlJQmxwUEN0bzg1OElhbFJncmZUTkVsSFRvTE5vdEVLVm12S25VUkxjVFdYNURmSWotZHRoVG03cUJkbXRZTGUzbHVhMS15UFhibmRMdlEzTmdxZ3RTRUYzc2NfTmJFMThlQ2w0Xy1oLWFaTlpKcFpPa1NXVVF2Sms0TTRYZmp4bW9wWlZRcGwzdHNzWk5YYTk3RG80MmJoRWNhSzFSY2xXZVE",
-      "publishedAt": "2026-12-10T19:54:21Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
       "url": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
       "publishedAt": "2026-12-10T19:29:04Z",
@@ -1357,16 +1418,6 @@
       "via": "google"
     },
     {
-      "title": "US Federal Reserve Raises Benchmark Rate 25 Basis Points",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video",
-      "publishedAt": "2026-12-09T20:11:39Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
       "url": "https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc/",
       "publishedAt": "2026-12-09T19:31:16Z",
@@ -1407,36 +1458,6 @@
       "via": "rss"
     },
     {
-      "title": "Sweden Releases Suspected Shadow Fleet Tanker After Seven-Month Detention",
-      "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/",
-      "publishedAt": "2026-12-09T17:31:35Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London",
-      "url": "https://gcaptain.com/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london/",
-      "publishedAt": "2026-12-09T17:27:06Z",
-      "source": "gCaptain",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
-      "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
-      "publishedAt": "2026-12-09T16:05:05Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "publishedAt": "2026-12-09T14:00:00Z",
@@ -1455,26 +1476,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
-      "url": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/",
-      "publishedAt": "2026-12-08T23:07:07Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Singapore Eyes U.S. Ethanol as Next Alternative Marine Fuel",
-      "url": "https://gcaptain.com/singapore-eyes-u-s-ethanol-as-next-alternative-marine-fuel/",
-      "publishedAt": "2026-12-08T20:43:42Z",
-      "source": "gCaptain",
-      "topics": [
-        "biofuels"
-      ],
-      "via": "rss"
     },
     {
       "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
@@ -1563,6 +1564,16 @@
       "source": "UKMTO",
       "topics": [
         "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Palm Oil Faces Near-Term Headwinds Ahead of MPOB Data",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05XzBzQlA3UDJtUTEwOXRVMkkwOF9IYS1qTUVuUmxuSWFxZFNPdlhBSVVxMjRGVWY2c1FFX3NzY3ZfU1JTdk15RnFxQk51TzZhbDNoSVdua3BVWkt2LU1mSXl0SUdVaEpTZlgw",
+      "publishedAt": "2026-12-06T08:00:00Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
@@ -2248,16 +2259,6 @@
       "source": "Trading Economics",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Palm Oil Slips Below MYR 4,300 Amid Bearish Supply Outlook",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FYnc2ckFyVDA3RWtWeHd3cTNyZ1JLTzBTelhWLUlwSmFCc1MwVUhOZ2NhMTY5bU9YMmVIQm9CX2hZN0pPTkd4QlA0dG5yV19hQnVFNjJKTDdUa0RfdnBwWk1iSzlERk03aEhv",
-      "publishedAt": "2026-11-19T04:17:06Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
       ],
       "via": "google"
     },
