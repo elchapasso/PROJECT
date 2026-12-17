@@ -1,8 +1,49 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-16T22:45:22Z",
-  "collectedAt": "2026-12-16T22:45:22Z",
+  "checkedAt": "2026-12-17T03:29:12Z",
+  "collectedAt": "2026-12-17T03:29:12Z",
   "articles": [
+    {
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk",
+      "publishedAt": "2026-12-17T01:28:18Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "publishedAt": "2026-12-17T01:16:25Z",
+      "source": "The New York Times",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw",
+      "publishedAt": "2026-12-17T01:06:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 17",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
+      "publishedAt": "2026-12-16T23:01:30Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V",
@@ -23,16 +64,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "publishedAt": "2026-12-16T17:32:12Z",
-      "source": "The New York Times",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
@@ -1183,16 +1214,6 @@
       "via": "google"
     },
     {
-      "title": "EXCLUSIVE: Shell in talks with buyers looking to restart idled Louisiana refinery, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTNVbG9fOHEwY2ZWbGhldFNZVkxVTm5TMHJtdUhvcmdjc2hPZUlsbFpkeUpNR3FucTkxMlBLeW1CODl5XzRfNGVwZHVQamhaOXNza1kxV2FwVU5DVmdSTFBTV2xmQmxLOGtESzE4a0hoV0YwZHU2OVVleDhleU83b1FkakVwUXoyMVV3di1BYXd0Tk5xYXJiZzlKTldYWklJb3JtSjFYcXlBdmVBU1BIUFpfVzN3aVBOTXI5V1diaWIzUzdRNmhUUWU0SQ",
-      "publishedAt": "2026-12-09T21:14:48Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Apollo's Slok Calls Fed Rate Hike a Mistake",
       "url": "https://www.bloomberg.com/news/videos/2026-12-09/apollo-s-slok-calls-fed-rate-hike-a-mistake-video",
       "publishedAt": "2026-12-09T21:04:15Z",
@@ -1339,26 +1360,6 @@
       "source": "Bloomberg",
       "topics": [
         "policy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
-      "publishedAt": "2026-12-09T05:26:20Z",
-      "source": "Bloomberg",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Don’t Count on Oil Prices to Restrain Inflation",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQem55MnN1SG9qeHJlbU9IVXljX1J1WlJrTGQ3eFR4NEVBM3JTTTctSTRubVpobnBzcGhGYUJKZFpqMC1PWVVKMmVRbjFwYklFSUFTZWYxZWFOODdCa29haExDUkRnNnptVGtmdmtPYnk2VS1jZUx3U1diblZWc3dBLTA1NjFFQm1IZXVYM2ZPQld0bHczdTQwcWtWbXdWclVhSUZoWWc4SQ",
-      "publishedAt": "2026-12-09T05:02:49Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
