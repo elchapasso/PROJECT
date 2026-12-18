@@ -1,8 +1,28 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-18T19:14:20Z",
-  "collectedAt": "2026-12-18T19:14:20Z",
+  "checkedAt": "2026-12-18T23:02:42Z",
+  "collectedAt": "2026-12-18T23:02:42Z",
   "articles": [
+    {
+      "title": "Oil set for weekly gain on Middle East tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx",
+      "publishedAt": "2026-12-18T20:23:40Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+      "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
+      "publishedAt": "2026-12-18T18:59:29Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
       "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
@@ -44,16 +64,6 @@
       "via": "google"
     },
     {
-      "title": "Oil set for weekly gain on Middle East tanker attacks",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx",
-      "publishedAt": "2026-12-18T14:13:32Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
       "url": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
       "publishedAt": "2026-12-18T13:03:08Z",
@@ -72,6 +82,16 @@
         "biofuels"
       ],
       "via": "rss"
+    },
+    {
+      "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzY5cEhWMnZWQURKbFFGX09idFgyOFJlenBKMkl1dnVHOWtZaTRsQ3JINFNjUy1nck1YUFlhdnJxaVpVVW1sc2NvbjBvNEY3N0Q5bGFHSWZFOW1rWkV4NGZ6TUtaMnluWWVXeXYxMGxaVjh0YWxZbl85YVA0bTZkUDR0enVhLVpBZFgtN2FuWXg3OEx4SmhfOTExQTAxckJkSjc0X2xKWGY2a0NCT2Y2WkFUYmdHUQ",
+      "publishedAt": "2026-12-18T10:52:52Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
     },
     {
       "title": "Indonesia cuts palm oil exports by nearly 35% in October",
@@ -1237,16 +1257,6 @@
       "via": "google"
     },
     {
-      "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT2ZtVDIxeV9YQ2tRbkN2azRXbFpTS3cxM1ZsYUhOSzJ6NktRMTRiYVhQdW9YMGNBLVE5MEVyYlFlQnF3b0ZvQXhGUFhlM3hsYTQxZWdReHhDM29taUJzLXF5UURnRmRVWWNQM2JkbUUzdXVmVTdvcmkzVnJOaGZxWmRhRXlIZVV0TGhaRWJpZVRkWTRGb1RaN0EtQ29LbVZCRzM5NHNxT2dZUHZBdml3SjJmWHZUUQ",
-      "publishedAt": "2026-12-11T18:16:47Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "World Oil Market to See Smaller Surplus in 2027",
       "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
       "publishedAt": "2026-12-11T17:05:21Z",
@@ -1452,16 +1462,6 @@
       "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
       "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
       "publishedAt": "2026-12-10T16:37:56Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
-      "url": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
-      "publishedAt": "2026-12-10T16:30:55Z",
       "source": "gCaptain",
       "topics": [
         "shipping"
@@ -2271,16 +2271,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Joint Maritime Information Center JMIC Advisory: 017-26 | November 18, 2026",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY3FuNkdHdEtfdXVoVExUNzMwNWsyRVVPMmRQaUk4NV8xYkQybXhSVGRYRFR4cVBDVWNxOEh2Z1NWRGo0blVsMnZTeS00N0tNMUJXeDNPZGVueEtYMzVZTnlLNVFzX21GckxHX1VBNVppS193OXFyTkgzdS15cmYxYlZHZ0tkZmFjUEx5MDcxTm1VQXZ2dUJoT2VBY0tJMXczcTBncmYtSXdYNVhtZ2dpSkZmVEF6X0hVWDhFYW9tbFNmZW1Q",
-      "publishedAt": "2026-11-18T19:30:30Z",
-      "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2367,7 +2357,7 @@
       "channels": [
         "google"
       ],
-      "articles": 8
+      "articles": 7
     },
     {
       "name": "Fed",
