@@ -1,61 +1,52 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-18T00:44:01Z",
- "dataChangedAt": "2026-12-18T00:44:01Z",
+ "checkedAt": "2026-12-18T15:46:55Z",
+ "dataChangedAt": "2026-12-18T15:46:55Z",
  "today": "2026-12-18",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 1.8,
-   "lastSuccess": "2026-12-18T00:44:01Z"
+   "seconds": 14.2,
+   "lastSuccess": "2026-12-18T15:46:55Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 37.1,
-   "lastSuccess": "2026-12-18T00:44:01Z"
+   "seconds": 39.5,
+   "lastSuccess": "2026-12-18T15:46:55Z"
   },
   "mpob": {
    "name": "MPOB",
-   "ok": false,
-   "seconds": 80.3,
-   "error": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2026 : <urlopen error timed out>",
-   "failingSince": "2026-12-18T00:44:01Z",
-   "lastSuccess": "2026-12-17T19:59:13Z"
+   "ok": true,
+   "seconds": 3.2,
+   "lastSuccess": "2026-12-18T15:46:55Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.4,
-   "lastSuccess": "2026-12-18T00:44:01Z"
+   "seconds": 0.5,
+   "lastSuccess": "2026-12-18T15:46:55Z"
   },
   "anp": {
    "name": "ANP · Brésil",
-   "ok": false,
-   "seconds": 420.4,
-   "error": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
-   "failingSince": "2026-12-18T00:44:01Z",
-   "lastSuccess": "2026-12-17T19:59:13Z"
+   "ok": true,
+   "seconds": 5.9,
+   "lastSuccess": "2026-12-18T15:46:55Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.5,
-   "lastSuccess": "2026-12-18T00:44:01Z"
+   "seconds": 20.3,
+   "lastSuccess": "2026-12-18T15:46:55Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-17",
-     1136
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -66,13 +57,8 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-17",
-     380
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -83,13 +69,8 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-17",
-     479
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -100,13 +81,8 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-17",
-     1226
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -117,13 +93,8 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-17",
-     193
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -134,13 +105,8 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-17",
-     562
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -153,51 +119,51 @@
    "status": "ok",
    "added": [
     [
-     "2026-12-17",
-     1.0711
+     "2026-12-18",
+     1.0704
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 504,
-   "last": "2026-12-17",
-   "lastValue": 1.0711
+   "count": 505,
+   "last": "2026-12-18",
+   "lastValue": 1.0704
   },
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
    "added": [
     [
-     "2026-12-17",
-     4.4799
+     "2026-12-18",
+     4.4807
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 504,
-   "last": "2026-12-17",
-   "lastValue": 4.4799
+   "count": 505,
+   "last": "2026-12-18",
+   "lastValue": 4.4807
   },
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
    "added": [
     [
-     "2026-12-17",
-     19759.17
+     "2026-12-18",
+     19717.36
     ]
    ],
    "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 504,
-   "last": "2026-12-17",
-   "lastValue": 19759.17
+   "count": 505,
+   "last": "2026-12-18",
+   "lastValue": 19717.36
   },
   "ulsdNy": {
    "source": "fred",
@@ -226,13 +192,8 @@
   "imfSoyOil": {
    "source": "fred",
    "status": "ok",
-   "added": [
-    [
-     "2026-11-01",
-     1423.4
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -243,13 +204,8 @@
   "imfPalmOil": {
    "source": "fred",
    "status": "ok",
-   "added": [
-    [
-     "2026-11-01",
-     1013.64
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -259,58 +215,63 @@
   },
   "mpobCpo": {
    "source": "mpob",
-   "status": "error",
-   "message": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2026 : <urlopen error timed out>",
-   "count": 473,
-   "last": "2026-12-16",
-   "lastValue": 4038.5
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-17",
+     4136.5
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 474,
+   "last": "2026-12-17",
+   "lastValue": 4136.5
   },
   "idPalmFob": {
    "source": "iposs",
    "status": "ok",
    "added": [
     [
-     "2026-12-16",
-     1080
-    ],
-    [
-     "2026-12-17",
-     1125
+     "2026-12-18",
+     1150
     ]
    ],
-   "addedCount": 2,
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 30,
-   "last": "2026-12-17",
-   "lastValue": 1125
+   "count": 31,
+   "last": "2026-12-18",
+   "lastValue": 1150
   },
   "myPalmFob": {
    "source": "iposs",
    "status": "ok",
    "added": [
     [
-     "2026-12-16",
-     993
-    ],
-    [
-     "2026-12-17",
-     1049
+     "2026-12-18",
+     1073
     ]
    ],
-   "addedCount": 2,
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 28,
-   "last": "2026-12-17",
-   "lastValue": 1049
+   "count": 29,
+   "last": "2026-12-18",
+   "lastValue": 1073
   },
   "b100": {
    "source": "anp",
-   "status": "error",
-   "message": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 101,
    "last": "2026-12-06",
    "lastValue": 5.87728
