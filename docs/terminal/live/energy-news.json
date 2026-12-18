@@ -1,8 +1,38 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-18T00:58:04Z",
-  "collectedAt": "2026-12-18T00:58:04Z",
+  "checkedAt": "2026-12-18T07:08:37Z",
+  "collectedAt": "2026-12-18T07:08:37Z",
   "articles": [
+    {
+      "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-bound-tankers-with-venezuelan-oil-southeast-asia-nicolas-maduro",
+      "publishedAt": "2026-12-18T05:58:45Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx",
+      "publishedAt": "2026-12-18T04:34:36Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "India’s Modi Meets With Zelenskyy, Discusses Black Sea Security",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
+      "publishedAt": "2026-12-18T04:21:25Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 18",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
@@ -12,6 +42,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Zelenskyy tells Modi that Russia is blocking the Black Sea grain corridor",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3VxWVE2OFFacWVjNGN4NWZRYUpYM01oWXMyU1psQ0RRSWIwM1h1Q2xibGJYU1VhQWVQUE13VXJKcHB3R3Z5MEtkTjhyanFQNm1ZU25oSVRHUTdzRG01REQ3MjM1eVM1WTFxdGtqSTZIZEFkYk0yalpFOFRMMm5ha2RMbHNiWmxhaFFiS2MyaFBpYWd5d3AxT3l0NnVEZ0dRaVA4UHVXcDF4S0trTEE",
+      "publishedAt": "2026-12-17T22:46:28Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
     },
     {
       "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism",
@@ -178,6 +218,17 @@
       "via": "rss"
     },
     {
+      "title": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWkxS3hiR2Z4ZWRmUWNyNE1PaVpQZDNyNDZsbHcyZ1NrTlc0a0s2ZEJwaGJCNHNHR0NobUhjNV9jTkNxV3lXSS1yLVMtSk14M2pNNFFzTmxCdy0tcFQ5WDVobTYzellVeUJJRkJsNVhodUdlUTJTXzg1RENLTGtrRDlZZExRREdxQ1hSV04tNElIaVZpUjZMS2ZUVFNtTFF2VXFDR2MxS2JmaENrd3pVUG1pajJSUkVDMlEtb2p6YU9hZw",
+      "publishedAt": "2026-12-17T14:12:07Z",
+      "source": "Reuters",
+      "topics": [
+        "energy",
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Global seaborne diesel exports recovered in October",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "publishedAt": "2026-12-17T14:00:00Z",
@@ -201,6 +252,16 @@
       "title": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ",
       "publishedAt": "2026-12-17T12:05:49Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw",
+      "publishedAt": "2026-12-17T11:53:16Z",
       "source": "Reuters",
       "topics": [
         "shipping"
@@ -319,6 +380,17 @@
       "via": "rss"
     },
     {
+      "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V",
+      "publishedAt": "2026-12-16T23:36:48Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Latest Oil Market News and Analysis for Dec. 17",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
       "publishedAt": "2026-12-16T23:01:30Z",
@@ -327,17 +399,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V",
-      "publishedAt": "2026-12-16T20:15:54Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping",
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
@@ -1167,32 +1228,12 @@
       "via": "rss"
     },
     {
-      "title": "World oil market to see smaller surplus in 2027, IEA says",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA",
-      "publishedAt": "2026-12-11T12:43:17Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "China could nearly double sunflower oil imports",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3ZHdDdxZmFsYnFYWjA5YXh2NnRrU2ZQLVMzVkxWbEZKdjVnMS12ZXIyOFFMLTNsUTFBSXVLREVSM3ZWZnJmU3p5dVhtaWxvQ29qRjRyNEhOOUpUbC1XTHN6amZUc2ZpR2dLVExJT0NwVllWZTNxZ29YNjhac3FNWWVaakp5WU1UdFdn",
       "publishedAt": "2026-12-11T12:34:42Z",
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Indian shares log weekly gains as lower crude offsets US rate woes",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3",
-      "publishedAt": "2026-12-11T11:31:47Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -1274,16 +1315,6 @@
       "source": "Trading Economics",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Higher rate expectations boost US dollar",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ",
-      "publishedAt": "2026-12-10T23:11:05Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
       ],
       "via": "google"
     },
@@ -1404,26 +1435,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "China’s Teapot Refiners Swap Iraqi Crude to Beat Quota Cutoff",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlNUVG1TZzNrN1BFN1gwYTZXa0VBSlktYUVueDZRTnZCZVh1b19faGY2bmw4X2ZnYTk5MDFDd1VHaUZaTDcxMWkxSzFwQkdlbGdiTDZCRVB0VEtmdzg2VWwtX2dsUlk1U1l6cDNHMFEwUjkzUzNESzA3eTFJRFV1LURfa1lpdzlVLVQ4X3EybHBlMHBjdDlpSFNUc3hwWnE5Rm5JZDdlTUpKVVo5MzZVMTRR",
-      "publishedAt": "2026-12-10T10:50:43Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkt0TDRsazVOeXNDQ0s4R0dHR2VQbklFZmJaWFl6VEk3RUNUM21GR0pHZGVZZGxMZlpNNWhEV05ER0ZhR193TUFJa0FHbG5RZVZscU13SjZtRll0MWxDU2h4cVFhVjNJaXd3amN1MVJ4a002NVZjLVdMYkkyWTRhcHFfTmJldVRIdjhLVl9Mak5zWUgzUzNwLUEyRWd0S3RBSXhyNjBRUU9oTnBoMEpOUTlMZlI",
-      "publishedAt": "2026-12-10T00:16:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
       ],
       "via": "google"
     },
@@ -1928,16 +1939,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Russia plans to export 600 thsd tons of grain via the Arctic amid Black Sea restrictions",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQThaendqUDlXWE1NVGZXQUs4aXVfZi1nZ09YSlk4U0x4SF83czNsWVM4MFNLMVAxdGlUTUo4cHE5cVJtYzhGdlhLckdqWU1neWsxUHI1WmdJVk5VOVZvN09tcm5wV3JvaWpZVnFlSncteUR6SThwcmV3ZkNrTlEzc2Y3QUI1QkRKWXFQOVhGTEt0VnZqbFJhaE9DdUg2bnhYRnVFV0REMnYyUEF1QXN1RHJUeHJVaEczUGpNMXZrQURJZw",
-      "publishedAt": "2026-12-01T09:24:38Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
