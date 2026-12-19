@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-18T23:02:42Z",
-  "collectedAt": "2026-12-18T23:02:42Z",
+  "checkedAt": "2026-12-19T02:35:34Z",
+  "collectedAt": "2026-12-19T02:35:34Z",
   "articles": [
     {
       "title": "Oil set for weekly gain on Middle East tanker attacks",
@@ -22,6 +22,17 @@
         "shipping"
       ],
       "via": "rss"
+    },
+    {
+      "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA",
+      "publishedAt": "2026-12-18T18:11:49Z",
+      "source": "Reuters",
+      "topics": [
+        "energy",
+        "policy"
+      ],
+      "via": "google"
     },
     {
       "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
@@ -617,6 +628,16 @@
       "source": "Reuters",
       "topics": [
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Palm Oil Strengthens to 2-Week High on Supply Risks",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBob0tTcndkaWc5cmdqQzlIbUVvaC1HemtEbmltcHVmSXNRRWZwbTFiSFl5OXA5V3plY3hjNEl3WHB3dU5CYktGaTN4ZnhEdWpPbklrOWp5SHI5X2tudGZvLWtDeG9UdTdZNm5r",
+      "publishedAt": "2026-12-16T04:40:00Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
@@ -1313,17 +1334,6 @@
       "source": "Reuters",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s",
-      "publishedAt": "2026-12-11T14:36:52Z",
-      "source": "Reuters",
-      "topics": [
-        "energy",
-        "policy"
       ],
       "via": "google"
     },
@@ -2178,16 +2188,6 @@
       "source": "The New York Times",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Palm Oil Hits 8-Month Low Amid Weak Demand and Ample Supply",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBacTFvTkVDejlXVlNtajhkSGx6QkgwTVlmWHFjY3hkTHJMdU9menEwYXNMN3puRC1wR3VzUUNDU015VU5ubkhJYW1aOUJJeU5uVm1YM3p5c3NVTkc2aEcyNmV3dG9ud2dmbFNn",
-      "publishedAt": "2026-11-23T04:38:32Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
       ],
       "via": "google"
     },
