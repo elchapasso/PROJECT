@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:04:03.404Z",
+  "updatedAt": "2026-12-19T07:02:31.683Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -60,6 +60,12 @@
         {
           "date": "2026-12-17",
           "value": 677,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 690,
           "source": "OilMonster",
           "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
         }
@@ -162,6 +168,12 @@
           "value": 780,
           "source": "OilMonster",
           "url": "https://www.oilmonster.com/bunker-fuel-prices/singapore-vlsfo-price/239/79"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 779,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/east-of-suez-market-update-18-dec-85c3"
         }
       ]
     },
