@@ -1,8 +1,29 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T18:48:30Z",
-  "collectedAt": "2026-12-19T18:48:30Z",
+  "checkedAt": "2026-12-19T22:30:04Z",
+  "collectedAt": "2026-12-19T22:30:04Z",
   "articles": [
+    {
+      "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+      "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+      "publishedAt": "2026-12-19T18:55:49Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping",
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+      "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+      "publishedAt": "2026-12-19T17:05:06Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
       "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
@@ -24,20 +45,19 @@
       "via": "google"
     },
     {
-      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw",
-      "publishedAt": "2026-12-19T13:12:12Z",
-      "source": "Reuters",
+      "title": "Ilsky Refinery in Southern Russia May Be on Fire, NASA Data Show",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenVPclJ1ZGlOaVU5MUhzUXl5M3JiclpsTTVDMXVjeTl0LXNmdHpUa25Jb0VOQWloQmxVcHN3Yk84ZzdDUE1GSnk1UndFQWR1RGJfNmI2U0dSeUhMelJNYVh5TW9CU0ROeWctZVMtMVdhUHdYd2M4RFlKMWRDdjVZTGxRSm9acU44SC02WV93MEtYSURqQ1cxVng2dWhhTkx4NUlyUmlLbTFNVlpGTkhjbU1DQjc",
+      "publishedAt": "2026-12-19T13:57:01Z",
+      "source": "Bloomberg",
       "topics": [
-        "shipping",
-        "policy"
+        "energy"
       ],
       "via": "google"
     },
     {
-      "title": "US Treasury lifts sanctions on six companies and nine tankers",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E",
-      "publishedAt": "2026-12-19T09:17:43Z",
+      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw",
+      "publishedAt": "2026-12-19T13:12:12Z",
       "source": "Reuters",
       "topics": [
         "shipping",
@@ -541,6 +561,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ",
+      "publishedAt": "2026-12-17T09:27:14Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
     },
     {
       "title": "Gold gains as dollar softens; Fed rate concerns linger",
@@ -1280,16 +1310,6 @@
       "via": "google"
     },
     {
-      "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
-      "publishedAt": "2026-12-13T05:46:45Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
       "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
       "publishedAt": "2026-12-13T01:58:03Z",
@@ -1511,32 +1531,12 @@
       "via": "rss"
     },
     {
-      "title": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
-      "url": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/",
-      "publishedAt": "2026-12-10T16:44:46Z",
-      "source": "gCaptain",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
       "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
       "publishedAt": "2026-12-10T16:43:10Z",
       "source": "The New York Times",
       "topics": [
         "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
-      "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
-      "publishedAt": "2026-12-10T16:37:56Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
       ],
       "via": "rss"
     },
