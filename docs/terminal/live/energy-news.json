@@ -1,12 +1,43 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T14:35:50Z",
-  "collectedAt": "2026-12-19T14:35:50Z",
+  "checkedAt": "2026-12-19T18:48:30Z",
+  "collectedAt": "2026-12-19T18:48:30Z",
   "articles": [
+    {
+      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+      "publishedAt": "2026-12-19T14:56:56Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB",
+      "publishedAt": "2026-12-19T14:12:24Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
     {
       "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw",
       "publishedAt": "2026-12-19T13:12:12Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "US Treasury lifts sanctions on six companies and nine tankers",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E",
+      "publishedAt": "2026-12-19T09:17:43Z",
       "source": "Reuters",
       "topics": [
         "shipping",
@@ -1159,22 +1190,12 @@
       "via": "google"
     },
     {
-      "title": "Russia hit 4 vessels in Black Sea used for Ukraine military needs, defence ministry says",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHFreUt4dkljZFFfN1ZNaElWOWhOZkg4ampURU9ueTZrMlMyS3JvNG1HUjRMZ3dTWHBYUW9OMXFQT1JVMU5yTmd1R001cEhVTF8zZVZGdjlFT2FJS1EtclNOZEdMdFpVNkwzcEl6N05yLXZxdTRsV3QzZ2Z6RmpsdGczY1ZnNnA3bTdCWjVTelMwZlJUbW5jRFFTbWktUGVjcVdNRE50Y0tKcUc3NW1jUnBxWFlJVG1PRW0yWmQ2aw",
-      "publishedAt": "2026-12-14T06:21:05Z",
-      "source": "Reuters",
+      "title": "Palm Oil Slips After Recent Gains",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBteEZDRkh5Wnl3eTc1Z2dYYXZqSWxtS2RjUjlwN1lHdjZ3NFpfRzNkaDNoTVFBb2QzZHBySTRfM2tsTFhCTTBOWTR4TDVSUS03N2hGeVY3VjhyUFVjTDhhd2sxZlh5clZ5Sm5Z",
+      "publishedAt": "2026-12-14T04:06:06Z",
+      "source": "Trading Economics",
       "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw",
-      "publishedAt": "2026-12-14T01:27:21Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
+        "oils"
       ],
       "via": "google"
     },
@@ -1327,16 +1348,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObEt4N3lBU2FSMnNsdF9Xc29nZnR5eGxMUzF2ckdnd3Q2S2E1M2d3Tkt5X3A4SkxGbHFSNkYxMjVvREMxbDRaWUJSa01fcUU2QWVJcVFtcERudkZRYzBuZm1GQUcxQml0dkxPMnM1WU94VjM0V0UxbnhNWHhQMnM2RDFLQ25Yc2xSZU1NNDdLTVlmcFZTWXN6M1cydmNzdy1IYmpXYmRHWjU1ZnI4R1FwNkw1LUw",
-      "publishedAt": "2026-12-11T19:38:35Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     },
     {
       "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
@@ -2182,16 +2193,6 @@
       "via": "rss"
     },
     {
-      "title": "Palm Oil Weakness Persists Amid Bearish Fundamentals",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDSTFVX2hqMXJ6N3RnWnhSX2VQZ29vYzREN21Mb1NOaUxSSTRJNEtkekNVcGJaRVVUcXNKeXdqY2lEbHFoeTVnTFBTZko5ZHdFN0RCTGd4WEZoa2poZ1JxSFR5V3R2VWFhblc0",
-      "publishedAt": "2026-11-24T03:44:57Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Yankees sign Brent Suter, deepening bullpen with Adrian Morejon still on market: Source - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTdBOVkwdnFNWlBkNHpLbHo0MkFJMWVQNldmNmk2VVBSRG0wczQ4LUxpeXo4NTktcWg1bWZmVkh6NktzUEh6ZWNTc19sdk45Q3JrODBtVFA2LTg2NS1DbEprV09VWGRKT3FjOWlPXzM2THVrVXRfNkhvRXdjRG5HMVZGLTZONHhwZ2VrSWNn",
       "publishedAt": "2026-11-23T21:36:04Z",
@@ -2230,26 +2231,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Major Powers Vow to Increase Oil Supply Amid Global Energy Transition",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZEoxaHJPaXd5UXlkcXc4S0ZUcGtZMm9aS3VYSWE5ZjRXaDlFUWk4RVdhdFZPdUR2cnZaazktcmlQYmtDUzRZdHlLRnhyclFHTU9JNVJOT1EyQXlLX1BwMVM4ZDg0V0c0dnZERURRRzBrb1FWTndScXdLM0pJTlZOaHJsRkdkRVljcjN4NTZXNExUMnVxOEZVS0FlQ05GQQ",
-      "publishedAt": "2026-11-19T16:40:45Z",
-      "source": "The New York Times",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Iran Keeps Up Unrelenting Attacks on Ships in the Strait of Hormuz",
-      "url": "https://www.nytimes.com/2026/11/19/business/iran-tanker-attack-strait-of-hormuz.html",
-      "publishedAt": "2026-11-19T15:32:51Z",
-      "source": "The New York Times",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2280,7 +2261,7 @@
         "google",
         "rss"
       ],
-      "articles": 29
+      "articles": 27
     },
     {
       "name": "UkrAgroConsult",
