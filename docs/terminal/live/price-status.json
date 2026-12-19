@@ -1,129 +1,158 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-18T15:46:55Z",
- "dataChangedAt": "2026-12-18T15:46:55Z",
- "today": "2026-12-18",
+ "checkedAt": "2026-12-19T00:37:43Z",
+ "dataChangedAt": "2026-12-19T00:37:43Z",
+ "today": "2026-12-19",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 14.2,
-   "lastSuccess": "2026-12-18T15:46:55Z"
+   "seconds": 38.8,
+   "lastSuccess": "2026-12-19T00:37:43Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
-   "ok": true,
-   "seconds": 39.5,
+   "ok": false,
+   "seconds": 9.1,
+   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
+   "failingSince": "2026-12-19T00:37:43Z",
    "lastSuccess": "2026-12-18T15:46:55Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 3.2,
-   "lastSuccess": "2026-12-18T15:46:55Z"
+   "seconds": 1.6,
+   "lastSuccess": "2026-12-19T00:37:43Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.5,
-   "lastSuccess": "2026-12-18T15:46:55Z"
+   "lastSuccess": "2026-12-19T00:37:43Z"
   },
   "anp": {
    "name": "ANP · Brésil",
-   "ok": true,
-   "seconds": 5.9,
+   "ok": false,
+   "seconds": 420.6,
+   "error": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
+   "failingSince": "2026-12-19T00:37:43Z",
    "lastSuccess": "2026-12-18T15:46:55Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 20.3,
-   "lastSuccess": "2026-12-18T15:46:55Z"
+   "seconds": 18.7,
+   "lastSuccess": "2026-12-19T00:37:43Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 288,
-   "last": "2026-12-17",
-   "lastValue": 1136
-  },
-  "arSoyMeal": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 288,
-   "last": "2026-12-17",
-   "lastValue": 380
-  },
-  "arSoySeed": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 288,
-   "last": "2026-12-17",
-   "lastValue": 479
-  },
-  "arSunOil": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-18",
+     1145
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
    "count": 289,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
+   "lastValue": 1145
+  },
+  "arSoyMeal": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-18",
+     383
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 289,
+   "last": "2026-12-18",
+   "lastValue": 383
+  },
+  "arSoySeed": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-18",
+     483
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 289,
+   "last": "2026-12-18",
+   "lastValue": 483
+  },
+  "arSunOil": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-18",
+     1226
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 290,
+   "last": "2026-12-18",
    "lastValue": 1226
   },
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-18",
+     191
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 302,
-   "last": "2026-12-17",
-   "lastValue": 193
+   "count": 303,
+   "last": "2026-12-18",
+   "lastValue": 191
   },
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-18",
+     542
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 302,
-   "last": "2026-12-17",
-   "lastValue": 562
+   "count": 303,
+   "last": "2026-12-18",
+   "lastValue": 542
   },
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     1.0704
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -134,13 +163,8 @@
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     4.4807
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -151,13 +175,8 @@
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     19717.36
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -167,48 +186,32 @@
   },
   "ulsdNy": {
    "source": "fred",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
    "count": 488,
    "last": "2026-12-15",
    "lastValue": 3.163
   },
   "ulsdNyMonth": {
    "source": "fred",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 4.184
   },
   "imfSoyOil": {
    "source": "fred",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 1423.4
   },
   "imfPalmOil": {
    "source": "fred",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 1013.64
@@ -216,13 +219,8 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-17",
-     4136.5
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -233,13 +231,8 @@
   "idPalmFob": {
    "source": "iposs",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     1150
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -250,13 +243,8 @@
   "myPalmFob": {
    "source": "iposs",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     1073
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -266,12 +254,8 @@
   },
   "b100": {
    "source": "anp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
    "count": 101,
    "last": "2026-12-06",
    "lastValue": 5.87728
