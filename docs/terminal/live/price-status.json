@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-19T00:37:43Z",
- "dataChangedAt": "2026-12-19T00:37:43Z",
+ "checkedAt": "2026-12-19T14:59:36Z",
+ "dataChangedAt": "2026-12-19T14:59:36Z",
  "today": "2026-12-19",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 38.8,
-   "lastSuccess": "2026-12-19T00:37:43Z"
+   "seconds": 10.9,
+   "lastSuccess": "2026-12-19T14:59:36Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
@@ -21,41 +21,34 @@
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.6,
-   "lastSuccess": "2026-12-19T00:37:43Z"
+   "seconds": 1.5,
+   "lastSuccess": "2026-12-19T14:59:36Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.5,
-   "lastSuccess": "2026-12-19T00:37:43Z"
+   "seconds": 0.6,
+   "lastSuccess": "2026-12-19T14:59:36Z"
   },
   "anp": {
    "name": "ANP · Brésil",
-   "ok": false,
-   "seconds": 420.6,
-   "error": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
-   "failingSince": "2026-12-19T00:37:43Z",
-   "lastSuccess": "2026-12-18T15:46:55Z"
+   "ok": true,
+   "seconds": 6.0,
+   "lastSuccess": "2026-12-19T14:59:36Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.7,
-   "lastSuccess": "2026-12-19T00:37:43Z"
+   "seconds": 20.0,
+   "lastSuccess": "2026-12-19T14:59:36Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     1145
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -66,13 +59,8 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     383
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -83,13 +71,8 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     483
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -100,13 +83,8 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     1226
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -117,13 +95,8 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     191
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -134,13 +107,8 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     542
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -254,11 +222,20 @@
   },
   "b100": {
    "source": "anp",
-   "status": "error",
-   "message": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
-   "count": 101,
-   "last": "2026-12-06",
-   "lastValue": 5.87728
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-13",
+     5.88185
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 102,
+   "last": "2026-12-13",
+   "lastValue": 5.88185
   }
  },
  "held": []
