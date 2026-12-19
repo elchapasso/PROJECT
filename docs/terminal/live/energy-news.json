@@ -1,8 +1,48 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T02:35:34Z",
-  "collectedAt": "2026-12-19T02:35:34Z",
+  "checkedAt": "2026-12-19T08:32:51Z",
+  "collectedAt": "2026-12-19T08:32:51Z",
   "articles": [
+    {
+      "title": "EU farmers benefit from Black Sea export constraints",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFVISjlBY0lCc004cVFIMUcySktIUWdnc1F4Qy1hS0FCOFdzLVF4NTFsS0NCRXZidkNSMnlZa3o5VzVNRE9KREtWV0EzbloyMVdMdnAyM0RMY0ZJcGttcVo4N05UVGJzc0w2QjVfY20yRzFYMC1tOGJvaWFwMjJ4MGFEcWRzYTBKMXc1R1FqYk4tdw",
+      "publishedAt": "2026-12-19T06:31:24Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Russia considers extending zero grain export duties until the end of March 2027",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ1MwSHpSVXRMRUFwOE1DUkN5emFLNlYyUVZic21fUW96VVUxYW1ZY0hMS1ctTkdXWmtoSjRrd3RZWlFIT3k0Z2pVYllId0R0Zko5cGU0OFBfYnpTN2xRY2lWY2hTUk5CYmxqcFlpd25jMHRCOVBoakZxVnIya2pVd0N2b002TzRmamg1OWJNeVdVUzh3dmN0QWI1eC11UDRIcHFaV3ZvTlJndEpXYTF1dXMzZ294dw",
+      "publishedAt": "2026-12-19T06:31:23Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Indonesia plans to introduce mandatory B70 biodiesel blending by 2028",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDNPZmM3Q2xoZTFyd0VSVjh3Wk5FUmZXdklwUExBTjl5RWNoV000Sm1qUmhwQVZ1eU1zQmctbjZ5ZVNpSHMtcmF6cTQ2VTEwYkp5NmFjMmlpYWhSREdUc1JGa3UyQjh5RFlsd1Qwb0RoNXNhZndmczlYQndSRWsxNXJVYzVVZ19fc2hWMFZVd19VMFJJNk8yazk1NGNFc05HbEx2cHVkUlE",
+      "publishedAt": "2026-12-19T06:31:19Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "biofuels"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Russia accuses Ukraine of Black Sea escalation",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn",
+      "publishedAt": "2026-12-19T00:33:43Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Oil set for weekly gain on Middle East tanker attacks",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx",
@@ -1328,16 +1368,6 @@
       "via": "rss"
     },
     {
-      "title": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmNpMlM4Nno4bGh4ZFlBYXlLWTdDeU05MHgwSDFuTlRSZTBRblZBdTZ3c0g2X1MtcjJuMm8zVlp0S1ItTXk3NlZTanEyY2ZyN1BUeDAwbEtVWDhwcU5WMURyUHk1cjI0dmV0UWtreXZnRkpFVDdvVm1pVG43VjQxVVR3NHVOSTVnY1RWTUduRmg5MW9VTjlncXYxUlRyTmtQOXY4VDl1aGFFV3YxeG4wR2dTYjNlRDZCeVRkM3VyeW9LR28",
-      "publishedAt": "2026-12-11T14:58:35Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "China could nearly double sunflower oil imports",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV3ZHdDdxZmFsYnFYWjA5YXh2NnRrU2ZQLVMzVkxWbEZKdjVnMS12ZXIyOFFMLTNsUTFBSXVLREVSM3ZWZnJmU3p5dVhtaWxvQ29qRjRyNEhOOUpUbC1XTHN6amZUc2ZpR2dLVExJT0NwVllWZTNxZ29YNjhac3FNWWVaakp5WU1UdFdn",
       "publishedAt": "2026-12-11T12:34:42Z",
@@ -1872,16 +1902,6 @@
       "via": "rss"
     },
     {
-      "title": "Record palm oil stocks in Malaysia force mills to halt processing",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQjNkNHVEMGJ3SEJ4dnRDbkIyRDZwTEFtTWQwczJZRFJYTVo5ZjdhUFJrbDVpQWo0QW5sdzJhMF9mc3VIVERWUzhZWGl5NUJfamJESXYzMlhfd1Q4ZVpxbGdqSFBZZTQ5Y0Q0LWZvQWdpaTNWQkJjNXpqRE1rem9iU21xTlpFaXlBMm9Kc256dWMwLUl5aUVyZTFGNG5LczNkUFBR",
-      "publishedAt": "2026-12-02T07:21:14Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Rallies as Bullish Drivers Offset Weak Demand",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MRzlNaGhYZWRSMlJzTjRYZW5lU2VsTEZFZVhDU1kzalZrd3dOLXl5ZGFPTnJqa0xoSWhYa19UNm9DZUxPSEYtNUZMTzFhNm8xOFItLVVMMTFUSmxZM3FqdU5tbWx1eVpKanMw",
       "publishedAt": "2026-12-02T03:43:27Z",
@@ -1932,16 +1952,6 @@
       "via": "google"
     },
     {
-      "title": "How Romania is strengthening its position in the European sunseed and sunoil markets",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmNZWE5wTkhldDBWQWl5LWdnYW1LX3ZKQW1UQU1mUUpXX3dzalNmREx6XzU1MUxsWHhXTFBsU1JpNktfRDNuUmNyVjdvbHl4T1V5em5BY0RzMUdHSUNkSUJWUnZkVDl1eUkxdjN2eG9zOW5Zd0phMUtGY1RtQXY3V3lvTmZxTHhKWjdXWWtGM1poWFE2QjAtWmx2eUk1VDJITW9iTmVaUlVkWEhBUFB6NVJ1UlNsYXV0SlhnYw",
-      "publishedAt": "2026-12-01T14:20:24Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
       "publishedAt": "2026-12-01T14:00:00Z",
@@ -1950,16 +1960,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Palm oil prices in Malaysia decline amid weaker demand",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3dvQVJ2bElUUHdtaWhnTE55SHRXUFRDZFRka3FlQjMwWU9XdHZhS1hvVVdvNU41SmtBd05VQTAyR1NhRUFnaEJDV2NrUHdyZ1BJZGUyWHl4YVJkRUJjUldURTl0WDU5TTZJUHhMQUhiVVJsQVRMclVVVmM4bkx3djhXSC1VU3hmZTRzQnVOYXpCcjNR",
-      "publishedAt": "2026-12-01T13:49:28Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
     },
     {
       "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
