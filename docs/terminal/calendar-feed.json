@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-20",
  "forexWeekEnd": "2026-12-26",
- "forexCheckedAt": "2026-12-20T12:36:17+00:00",
+ "forexCheckedAt": "2026-12-20T18:35:14+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -2456,7 +2456,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-20T12:36:17+00:00",
+ "reportsCheckedAt": "2026-12-20T18:35:14+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2826,7 +2826,7 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-20T12:36:17+00:00",
+ "latestCheckedAt": "2026-12-20T18:35:14+00:00",
  "failingSince": {
   "NOPA": "2026-12-17T22:14:45+00:00",
   "ANEC": "2026-12-19T18:35:06+00:00",
