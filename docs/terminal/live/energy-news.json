@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-20T07:02:03Z",
-  "collectedAt": "2026-12-20T07:02:03Z",
+  "checkedAt": "2026-12-20T13:43:54Z",
+  "collectedAt": "2026-12-20T13:43:54Z",
   "articles": [
+    {
+      "title": "Eight countries call for immediate Black Sea grain ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV01pclN5cWpDRnI0V3RaeXRXeFZqN19adzRuaGpKUFFGVHluMHlHTU9xQ0ZXaTQ0QkdXMUFqQ3l1Z3ozaGptWjJ4NVoxYTBnbWpGTlZ6aC1HdHNrZ2tkQUR0SmxtM1pXeGdwb3BQSVNXVXZuMFZYeVBFbnNGWUpZRWZNbHA2VkpJa2NQQ0QzWmlTaXZxRldaWkd3dFk",
+      "publishedAt": "2026-12-19T19:13:17Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
       "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
@@ -233,6 +243,16 @@
       "source": "UkrAgroConsult",
       "topics": [
         "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "India's ethanol makers urge duty-free corn imports and rice export curbs",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFNLNUY5dGVJNzU4Tm44Nkw2bmZ3bDRGdlByd0xrRl91MXQ5U3lKaF9oYWpEUGtVMC1IbjNMNDZWLUMzY3g3LWFldGlFdHZ1bE8tWjlEWEhpeUpCc0ZUcW45UVN1ZEF6S00xeEpkbXh1M1phNm5KSmxYcFBpYjJ5R2M1aHNRQlQ4UmJYNTdZaVIwOEUtNFhqaUxtZm96dl9UYjN1X2kxT1BGeDZheUY1SWFrYmVLZw",
+      "publishedAt": "2026-12-18T08:29:20Z",
+      "source": "Reuters",
+      "topics": [
+        "biofuels"
       ],
       "via": "google"
     },
@@ -1200,16 +1220,6 @@
       "via": "google"
     },
     {
-      "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc",
-      "publishedAt": "2026-12-14T06:50:14Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGxwVnhLRkdCeFU2Ui0xb1BCQThMSlVBMUY5X1V4elQ3YUFyVUdlQUg5LTBDVVQ5ZU84T2hGbl9pbkphVVRCa1BWMG9KLWNEdGlTa25qcHNrWFlWeGlHdkxVUGtqSFJORkZiRV9BSGU1NkJZczhYOTBidWJXUFFLZ0VIMG1rWFQ5VkFQOWxwRDNsTWtZOGZTUEVxZ0tMOVdad1BfMWlaLTY3U0Y0T01Z",
       "publishedAt": "2026-12-14T06:38:21Z",
@@ -1842,16 +1852,6 @@
       "via": "google"
     },
     {
-      "title": "Global vegetable oil stocks decline despite record production",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ2xCSUlUeHBFUTFUMS1scHFmRkc2XzJKeGpSQ18tQ2xuNEhsNlBkMTZMSnBYS1pfMWpaVTNXdDRacEhMZ2lwZk9TQXlQd1YySFBjclhJQ2pvR0FqNnBYYkRjTVM3dVZyeWNiaTQ1OVZBM2Z0TXo5bklzN2VVc1JfOHJuLXlQdXJEYkZLb2hxZXBiRDNKU2gybGtILUFyQQ",
-      "publishedAt": "2026-12-03T07:51:32Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Retreats from 3-Week High",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44WnhyeURMd0wtdWlTbUExOE5NTHhBeGdScnA4MHRNTTZvS2JyMHZMT2JuQVdab3RpajgtaWM1b2x3aXd3MEhxT3dKQTQxQWJ1aC1ydGEzdU1ydDQxbUs4ZERNWHNaYkEyLTY4",
       "publishedAt": "2026-12-03T04:04:03Z",
@@ -2221,16 +2221,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "The Strait of Hormuz crisis and the Middle East",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQktaRFNObzQtc3lyQU9NcVMtZlU1c2MydlpieGwyc185b216UEZ3WHNZRklSM1g2Y3N4dWV2VDdqWG11djNEM0RCcC14blRJcS04eUlHTVBzQzJlUUcyRXlZWmxNOHpVeXBqNnNlTkRVYjNTWm5TR0RoWU1wUXV4VmZ1bjB6QVNwV284eFMwajFwVTRJMzl3ZDB3",
-      "publishedAt": "2026-11-20T08:00:00Z",
-      "source": "AIE",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2298,7 +2288,7 @@
       "channels": [
         "google"
       ],
-      "articles": 4
+      "articles": 3
     },
     {
       "name": "gCaptain",
