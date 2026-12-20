@@ -1,8 +1,28 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-20T13:43:54Z",
-  "collectedAt": "2026-12-20T13:43:54Z",
+  "checkedAt": "2026-12-20T18:46:54Z",
+  "collectedAt": "2026-12-20T18:46:54Z",
   "articles": [
+    {
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "publishedAt": "2026-12-20T16:54:43Z",
+      "source": "The New York Times",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+      "publishedAt": "2026-12-20T15:13:55Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Eight countries call for immediate Black Sea grain ceasefire",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV01pclN5cWpDRnI0V3RaeXRXeFZqN19adzRuaGpKUFFGVHluMHlHTU9xQ0ZXaTQ0QkdXMUFqQ3l1Z3ozaGptWjJ4NVoxYTBnbWpGTlZ6aC1HdHNrZ2tkQUR0SmxtM1pXeGdwb3BQSVNXVXZuMFZYeVBFbnNGWUpZRWZNbHA2VkpJa2NQQ0QzWmlTaXZxRldaWkd3dFk",
@@ -966,6 +986,16 @@
       "via": "google"
     },
     {
+      "title": "How the Age of Electricity, the Hormuz crisis and AI are reshaping energy jobs",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzcwN25CdUltbk1lNGJnTjdoMFAwLTRsMEsxaUNRSHpkT3otMnBXVF9LUGxFcTJ5RFRuUmV5b0d1TlZHZFcySEpUdHphY0hyQ2wwNmZHWkU0UUZyYm9DRXJpZndReGQyVm9kRjg5SGdUZ2prOHFSZkh6Q3BXbngtUVV0T3pWSkQwMjlVdHV0VXZEQi1ZSXlkU3dnZThBeEJTbkE3MFdMcXZmOWdVZTdXOXc1QnJkaHZiX25kZkVLbFM2Zw",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "source": "AIE",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Ukraine’s Black Sea agricultural exports may not resume until the war ends",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDhHLWZVSFBXNEdsWjhHSy0zeXZraDVDVG5tRnl2MU4zMjVoelp1dHR2YUF5SzIyQnZWYTE3WXl1RFliWDdsdXZOdHpwUnctS2U4MjUwUU5MSS1VZlNHUWZLVlppdksxZ1F3djFBblIwRDBVSEJUd3lNOF9ZVkFuWjE4RG1sa0RXWU5WYlVmT1RQVENVMktqUjRxeDNObTV4LXA2eFZ3SHd0OXZXcUE",
       "publishedAt": "2026-12-15T06:23:56Z",
@@ -1517,16 +1547,6 @@
       "source": "gCaptain",
       "topics": [
         "energy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
-      "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
-      "publishedAt": "2026-12-10T17:11:50Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
       ],
       "via": "rss"
     },
@@ -2211,16 +2231,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "At APEC Summit, U.S., China and Russia Vow to Increase Oil Supply Amid Global Energy Transition",
-      "url": "https://www.nytimes.com/2026/11/19/world/asia/russia-china-united-states-oil-joint-statement.html",
-      "publishedAt": "2026-11-20T17:45:55Z",
-      "source": "The New York Times",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2288,7 +2298,7 @@
       "channels": [
         "google"
       ],
-      "articles": 3
+      "articles": 4
     },
     {
       "name": "gCaptain",
