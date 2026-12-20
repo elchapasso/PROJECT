@@ -1,46 +1,46 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-19T14:59:36Z",
+ "checkedAt": "2026-12-20T15:15:51Z",
  "dataChangedAt": "2026-12-19T14:59:36Z",
- "today": "2026-12-19",
+ "today": "2026-12-20",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 10.9,
-   "lastSuccess": "2026-12-19T14:59:36Z"
+   "seconds": 43.8,
+   "lastSuccess": "2026-12-20T15:15:51Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": false,
-   "seconds": 9.1,
-   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
+   "seconds": 10.2,
+   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T00:37:43Z",
    "lastSuccess": "2026-12-18T15:46:55Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.5,
-   "lastSuccess": "2026-12-19T14:59:36Z"
+   "seconds": 6.5,
+   "lastSuccess": "2026-12-20T15:15:51Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.6,
-   "lastSuccess": "2026-12-19T14:59:36Z"
+   "seconds": 0.4,
+   "lastSuccess": "2026-12-20T15:15:51Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 6.0,
-   "lastSuccess": "2026-12-19T14:59:36Z"
+   "seconds": 5.1,
+   "lastSuccess": "2026-12-20T15:15:51Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 20.0,
-   "lastSuccess": "2026-12-19T14:59:36Z"
+   "seconds": 115.5,
+   "lastSuccess": "2026-12-20T15:15:51Z"
   }
  },
  "series": {
@@ -155,7 +155,7 @@
   "ulsdNy": {
    "source": "fred",
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
    "count": 488,
    "last": "2026-12-15",
    "lastValue": 3.163
@@ -163,7 +163,7 @@
   "ulsdNyMonth": {
    "source": "fred",
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 4.184
@@ -171,7 +171,7 @@
   "imfSoyOil": {
    "source": "fred",
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 1423.4
@@ -179,7 +179,7 @@
   "imfPalmOil": {
    "source": "fred",
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-19 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 1013.64
@@ -223,13 +223,8 @@
   "b100": {
    "source": "anp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-13",
-     5.88185
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
