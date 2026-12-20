@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-20T18:46:54Z",
-  "collectedAt": "2026-12-20T18:46:54Z",
+  "checkedAt": "2026-12-20T22:45:06Z",
+  "collectedAt": "2026-12-20T22:45:06Z",
   "articles": [
+    {
+      "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+      "publishedAt": "2026-12-20T20:36:26Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
       "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
@@ -136,6 +146,16 @@
       "via": "google"
     },
     {
+      "title": "Commodity Crude Oil News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iUWw0a0cxSDNjcEFJbURSY1RwUkRtY0hWeWJCTWpEZFFBSUFiS2RXVHdUbFNWUXQ2dVJETGo2UFRxc1BrRGFQd2NXZXFGSThielZPaGVFQ3BNVHhtekY0X0l6RQ",
+      "publishedAt": "2026-12-19T01:54:44Z",
+      "source": "Trading Economics",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Russia accuses Ukraine of Black Sea escalation",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn",
       "publishedAt": "2026-12-19T00:33:43Z",
@@ -173,6 +193,16 @@
       "topics": [
         "energy",
         "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "European shares gain as investors digest ECB rate decision",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw",
+      "publishedAt": "2026-12-18T17:50:42Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
       ],
       "via": "google"
     },
@@ -1240,16 +1270,6 @@
       "via": "rss"
     },
     {
-      "title": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3",
-      "publishedAt": "2026-12-14T07:56:00Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGxwVnhLRkdCeFU2Ui0xb1BCQThMSlVBMUY5X1V4elQ3YUFyVUdlQUg5LTBDVVQ5ZU84T2hGbl9pbkphVVRCa1BWMG9KLWNEdGlTa25qcHNrWFlWeGlHdkxVUGtqSFJORkZiRV9BSGU1NkJZczhYOTBidWJXUFFLZ0VIMG1rWFQ5VkFQOWxwRDNsTWtZOGZTUEVxZ0tMOVdad1BfMWlaLTY3U0Y0T01Z",
       "publishedAt": "2026-12-14T06:38:21Z",
@@ -1288,16 +1308,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWZQaW1xWUc0MFN0RUZ3RklLMVltWUl1RHo4QnRLMTVZS0lJQlJoSVRDRkZfaEdCTzFXZDFOLVpfYjU0ejJZNmlXN0FLRFdoNlQ2T2tmREhVZTBFSDF0azh0QmdpeWVHdEVocEphY0lyeERrY25mVmwxVGI4dm0tMGJmeXBOVjc0UkhwZFJjSXpMZHE2ZHprcF93dV9NSUdndFBXQ1Y1SHJySU5WZVk0WHZBc3FqUQ",
-      "publishedAt": "2026-12-13T19:51:12Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
@@ -1966,16 +1976,6 @@
       "title": "Brent Holds Gains on Middle East Attacks",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QbURqdGhwbVk1bVZtMUhPbElyOHpRdDB4RmV5NUlaMHZTRnRPRnlmWTB3RUl6eUlqV0FoMTFrcmQybzFrMjQ5d3l4WDFCRTBSeDdwUlJISXJ5TXotelUwNlA2bTdFanVKdFdyVDB5WnFnZ1lQ",
       "publishedAt": "2026-12-01T23:59:38Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Commodity Crude Oil News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iUWw0a0cxSDNjcEFJbURSY1RwUkRtY0hWeWJCTWpEZFFBSUFiS2RXVHdUbFNWUXQ2dVJETGo2UFRxc1BrRGFQd2NXZXFGSThielZPaGVFQ3BNVHhtekY0X0l6RQ",
-      "publishedAt": "2026-12-01T19:34:45Z",
       "source": "Trading Economics",
       "topics": [
         "energy"
