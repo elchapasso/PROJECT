@@ -1,7 +1,7 @@
 {
- "forexWeekStart": "2026-12-13",
- "forexWeekEnd": "2026-12-19",
- "forexCheckedAt": "2026-12-19T23:10:33+00:00",
+ "forexWeekStart": "2026-12-20",
+ "forexWeekEnd": "2026-12-26",
+ "forexCheckedAt": "2026-12-20T12:36:17+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -695,6 +695,51 @@
    "forecast": "",
    "previous": "3.5%",
    "url": "https://www.forexfactory.com/calendar/238-us-revised-uom-inflation-expectations"
+  },
+  {
+   "title": "CB Consumer Confidence",
+   "country": "USD",
+   "date": "2026-12-22T10:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "101.6",
+   "previous": "103.3",
+   "url": "https://www.forexfactory.com/calendar/208-us-cb-consumer-confidence"
+  },
+  {
+   "title": "Core PCE Price Index m/m",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "url": "https://www.forexfactory.com/calendar/85-us-core-pce-price-index-mm"
+  },
+  {
+   "title": "Final GDP q/q",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "4.3%",
+   "previous": "4.3%",
+   "url": "https://www.forexfactory.com/calendar/28-us-final-gdp-qq"
+  },
+  {
+   "title": "Final GDP Price Index q/q",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "1.9%",
+   "previous": "1.9%",
+   "url": "https://www.forexfactory.com/calendar/46-us-final-gdp-price-index-qq"
+  },
+  {
+   "title": "Bank Holiday",
+   "country": "USD",
+   "date": "2026-12-25T08:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/370-us-bank-holiday"
   }
  ],
  "nass": [
@@ -2411,7 +2456,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-20T05:17:16+00:00",
+ "reportsCheckedAt": "2026-12-20T12:36:17+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2781,11 +2826,10 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-20T05:17:16+00:00",
+ "latestCheckedAt": "2026-12-20T12:36:17+00:00",
  "failingSince": {
   "NOPA": "2026-12-17T22:14:45+00:00",
   "ANEC": "2026-12-19T18:35:06+00:00",
-  "Forex Factory": "2026-12-20T05:17:16+00:00",
   "Rapports · sea": "2026-12-15T12:48:08+00:00",
   "Rapports · anec": "2026-12-19T18:35:06+00:00"
  }
