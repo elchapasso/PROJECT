@@ -1,119 +1,97 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-21T18:59:23Z",
+ "checkedAt": "2026-12-21T22:45:05Z",
  "dataChangedAt": "2026-12-21T18:59:23Z",
  "today": "2026-12-21",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": false,
-   "seconds": 40.3,
+   "seconds": 40.7,
    "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-11-06&endPeriod=2026-12-21&format=csvdata : The read operation timed out",
    "failingSince": "2026-12-21T00:27:19Z",
    "lastSuccess": "2026-12-20T15:15:51Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
-   "ok": false,
-   "seconds": 8.2,
-   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
-   "failingSince": "2026-12-19T00:37:43Z",
-   "lastSuccess": "2026-12-18T15:46:55Z"
+   "ok": true,
+   "seconds": 1.8,
+   "lastSuccess": "2026-12-21T22:45:05Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
-   "seconds": 1.7,
-   "lastSuccess": "2026-12-21T18:59:23Z"
+   "seconds": 6.8,
+   "lastSuccess": "2026-12-21T22:45:05Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.5,
-   "lastSuccess": "2026-12-21T18:59:23Z"
+   "lastSuccess": "2026-12-21T22:45:05Z"
   },
   "anp": {
    "name": "ANP · Brésil",
-   "ok": true,
-   "seconds": 5.2,
+   "ok": false,
+   "seconds": 420.4,
+   "error": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
+   "failingSince": "2026-12-21T22:45:05Z",
    "lastSuccess": "2026-12-21T18:59:23Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
-   "ok": true,
-   "seconds": 18.7,
+   "ok": false,
+   "seconds": 401.3,
+   "error": "MAGyP : aucun bulletin lisible (2026-12-21 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=21%2F12%2F2026 : <urlopen error timed out>)",
+   "failingSince": "2026-12-21T22:45:05Z",
    "lastSuccess": "2026-12-21T18:59:23Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-21 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=21%2F12%2F2026 : <urlopen error timed out>)",
    "count": 289,
    "last": "2026-12-18",
    "lastValue": 1145
   },
   "arSoyMeal": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-21 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=21%2F12%2F2026 : <urlopen error timed out>)",
    "count": 289,
    "last": "2026-12-18",
    "lastValue": 383
   },
   "arSoySeed": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-21 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=21%2F12%2F2026 : <urlopen error timed out>)",
    "count": 289,
    "last": "2026-12-18",
    "lastValue": 483
   },
   "arSunOil": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-21 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=21%2F12%2F2026 : <urlopen error timed out>)",
    "count": 290,
    "last": "2026-12-18",
    "lastValue": 1226
   },
   "arSunMeal": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-21 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=21%2F12%2F2026 : <urlopen error timed out>)",
    "count": 303,
    "last": "2026-12-18",
    "lastValue": 191
   },
   "arSunSeed": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-21 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=21%2F12%2F2026 : <urlopen error timed out>)",
    "count": 303,
    "last": "2026-12-18",
    "lastValue": 542
@@ -144,32 +122,48 @@
   },
   "ulsdNy": {
    "source": "fred",
-   "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 488,
    "last": "2026-12-15",
    "lastValue": 3.163
   },
   "ulsdNyMonth": {
    "source": "fred",
-   "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 4.184
   },
   "imfSoyOil": {
    "source": "fred",
-   "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 1423.4
   },
   "imfPalmOil": {
    "source": "fred",
-   "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DDFUELNYH&cosd=2025-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 1013.64
@@ -177,13 +171,8 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-18",
-     4223.5
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -194,13 +183,8 @@
   "idPalmFob": {
    "source": "iposs",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-21",
-     1135
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -222,12 +206,8 @@
   },
   "b100": {
    "source": "anp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
    "count": 102,
    "last": "2026-12-13",
    "lastValue": 5.88185
