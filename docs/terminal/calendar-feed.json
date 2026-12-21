@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-20",
  "forexWeekEnd": "2026-12-26",
- "forexCheckedAt": "2026-12-21T15:46:18+00:00",
+ "forexCheckedAt": "2026-12-21T23:06:08+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -2447,7 +2447,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-21T15:46:18+00:00",
+ "reportsCheckedAt": "2026-12-21T23:06:08+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2714,8 +2714,8 @@
    ]
   },
   "usda-inspections": {
-   "date": "2026-12-14",
-   "title": "Semaine close le 10/12",
+   "date": "2026-12-21",
+   "title": "Semaine close le 17/12",
    "url": "https://www.ams.usda.gov/mnreports/wa_gr101.txt",
    "documents": [
     {
@@ -2725,12 +2725,12 @@
    ],
    "figures": [
     {
-     "label": "Soja inspecté · semaine au 10/12",
-     "value": 1265.376,
+     "label": "Soja inspecté · semaine au 17/12",
+     "value": 1161.695,
      "unit": "kt",
-     "previous": 1502.157,
+     "previous": 1287.538,
      "previousLabel": "semaine précédente",
-     "note": "campagne : 21,63 Mt"
+     "note": "campagne : 22,81 Mt"
     }
    ]
   },
@@ -2817,7 +2817,7 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-21T15:46:18+00:00",
+ "latestCheckedAt": "2026-12-21T23:06:08+00:00",
  "failingSince": {
   "NOPA": "2026-12-17T22:14:45+00:00",
   "ANEC": "2026-12-19T18:35:06+00:00",
