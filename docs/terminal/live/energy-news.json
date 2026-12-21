@@ -1,8 +1,58 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-20T22:45:06Z",
-  "collectedAt": "2026-12-20T22:45:06Z",
+  "checkedAt": "2026-12-21T02:35:49Z",
+  "collectedAt": "2026-12-21T02:35:49Z",
   "articles": [
+    {
+      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13",
+      "publishedAt": "2026-12-21T01:31:14Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR",
+      "publishedAt": "2026-12-21T01:06:03Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+      "publishedAt": "2026-12-20T23:44:11Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw",
+      "publishedAt": "2026-12-20T23:37:59Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 21",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+      "publishedAt": "2026-12-20T23:05:12Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
@@ -32,6 +82,26 @@
         "shipping"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw",
+      "publishedAt": "2026-12-20T15:02:52Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc",
+      "publishedAt": "2026-12-20T11:39:44Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
     },
     {
       "title": "Eight countries call for immediate Black Sea grain ceasefire",
@@ -1178,42 +1248,12 @@
       "via": "google"
     },
     {
-      "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg",
-      "publishedAt": "2026-12-14T16:30:59Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "BP sells UK oil and gas fields to Serica for up to $3.6 billion",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTF2MUI4cmFDR01hWDJNVHJUcU9VejA0ZVpIMmM5cDZfSjVCX1JobzV0ZDVwcXBoTzU2X2FVUjRLRGg4Mkw4OGJsWjV0YW56bERXQkVhT1I0ZGRTM3JZYnhLVnN6ekNydG1mckpKdDBpUzlFU2xOYmtXS045TlVSeE9uTDR3bUV2U2tDTDgtT0lBM2lwWWJ4S2l6RVd2Sk5LWkd6WURRVVB0MkdVeXJRcDU1TWMzUEp1M0x3ZFJzLVRjM3BoN09CclNlMm0",
-      "publishedAt": "2026-12-14T16:16:37Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Oil Tanker Hit for Second Time in Weeks in Latest Iranian Salvo",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUQzamZyUmhrZ0wwc1EyTC1VcU5lYkZsTkdHdEFuQ3pQUURWVVRoeHdKTElBYnZTNUFnSm9PaUJqZlI5S2Q5RW1oMWV6NEdwLXlieFZubjZheFdfXzRwcEFwcmxZYzBqcElycmQ0MDhyMGZTOUhMc3piWXVUU2h2Q2VQY2NEMjNwelhtMGo4V2ZHOW1pSHNJeEF4Vl81QlBXSEl5UUtuMldvRlZ5aEJ4SWJlRFo",
       "publishedAt": "2026-12-14T15:20:46Z",
       "source": "Bloomberg",
       "topics": [
         "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Saudi Arabia cuts oil production sharply in November",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3",
-      "publishedAt": "2026-12-14T15:06:52Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -1248,38 +1288,6 @@
       "via": "google"
     },
     {
-      "title": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw",
-      "publishedAt": "2026-12-14T11:01:41Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping",
-        "energy",
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Energy Aspects Says Oil Market 'Precariously Balanced'",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-14/energy-aspects-says-oil-market-precariously-balanbced-video",
-      "publishedAt": "2026-12-14T08:13:49Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGxwVnhLRkdCeFU2Ui0xb1BCQThMSlVBMUY5X1V4elQ3YUFyVUdlQUg5LTBDVVQ5ZU84T2hGbl9pbkphVVRCa1BWMG9KLWNEdGlTa25qcHNrWFlWeGlHdkxVUGtqSFJORkZiRV9BSGU1NkJZczhYOTBidWJXUFFLZ0VIMG1rWFQ5VkFQOWxwRDNsTWtZOGZTUEVxZ0tMOVdad1BfMWlaLTY3U0Y0T01Z",
-      "publishedAt": "2026-12-14T06:38:21Z",
-      "source": "Bloomberg",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Slips After Recent Gains",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBteEZDRkh5Wnl3eTc1Z2dYYXZqSWxtS2RjUjlwN1lHdjZ3NFpfRzNkaDNoTVFBb2QzZHBySTRfM2tsTFhCTTBOWTR4TDVSUS03N2hGeVY3VjhyUFVjTDhhd2sxZlh5clZ5Sm5Z",
       "publishedAt": "2026-12-14T04:06:06Z",
@@ -1298,16 +1306,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 14",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
-      "publishedAt": "2026-12-13T23:02:04Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
