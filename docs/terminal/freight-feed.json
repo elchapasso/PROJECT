@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:02:31.683Z",
+  "updatedAt": "2026-12-21T07:05:33.854Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -256,6 +256,12 @@
           "value": 117700,
           "source": "Baltic Exchange (via The Edge Malaysia)",
           "url": "https://theedgemalaysia.com/node/829425"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 99500,
+          "source": "Baltic Exchange (via The Edge Malaysia)",
+          "url": "https://theedgemalaysia.com/node/830384"
         }
       ]
     },
@@ -344,6 +350,12 @@
           "value": 106900,
           "source": "Baltic Exchange (via The Edge Malaysia)",
           "url": "https://theedgemalaysia.com/node/829425"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 105600,
+          "source": "Baltic Exchange (via The Edge Malaysia)",
+          "url": "https://theedgemalaysia.com/node/830384"
         }
       ]
     }
