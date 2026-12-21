@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-20T13:29:10Z",
- "today": "2026-12-20",
+ "checkedAt": "2026-12-21T01:31:08Z",
+ "today": "2026-12-21",
  "sources": {
   "fred": {
    "name": "FRED · Réserve fédérale de Saint-Louis",
@@ -10,14 +10,14 @@
    "failed": 34,
    "failingSince": "2026-12-19T13:20:54Z",
    "lastSuccess": "2026-12-19T01:37:31Z",
-   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2015-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden"
+   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2015-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden"
   },
   "ecb": {
    "name": "Portail de données de la BCE",
    "ok": true,
    "series": 19,
    "failed": 0,
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "bam": {
    "name": "Bank Al-Maghrib",
@@ -37,7 +37,7 @@
    "last": "2026-12-18",
    "lastValue": 4.25,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2015-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2015-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -48,7 +48,7 @@
    "last": "2026-12-18",
    "lastValue": 4,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL&cosd=2015-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL&cosd=2015-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -59,7 +59,7 @@
    "last": "2026-12-17",
    "lastValue": 4.14,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EFFR&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -70,7 +70,7 @@
    "last": "2026-12-17",
    "lastValue": 4.17,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -81,7 +81,7 @@
    "last": "2026-12-18",
    "lastValue": 4.15,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -92,7 +92,7 @@
    "last": "2026-10-01",
    "lastValue": 132.703,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -103,7 +103,7 @@
    "last": "2026-10-01",
    "lastValue": 131.312,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -114,7 +114,7 @@
    "last": "2026-11-01",
    "lastValue": 337.196,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -125,7 +125,7 @@
    "last": "2026-11-01",
    "lastValue": 340.732,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -136,7 +136,7 @@
    "last": "2026-11-01",
    "lastValue": 4,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -147,7 +147,7 @@
    "last": "2026-11-01",
    "lastValue": 159209,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -158,7 +158,7 @@
    "last": "2026-11-01",
    "lastValue": 38.1,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES0500000003&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES0500000003&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -169,7 +169,7 @@
    "last": "2026-10-01",
    "lastValue": 7739,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -180,7 +180,7 @@
    "last": "2026-12-12",
    "lastValue": 181000,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2018-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2018-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -191,7 +191,7 @@
    "last": "2026-11-01",
    "lastValue": -0.03,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -202,7 +202,7 @@
    "last": "2026-10-01",
    "lastValue": 4.39,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NROU&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NROU&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -213,7 +213,7 @@
    "last": "2026-07-01",
    "lastValue": 4.3,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -224,7 +224,7 @@
    "last": "2026-11-01",
    "lastValue": 102.29,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -235,7 +235,7 @@
    "last": "2026-11-01",
    "lastValue": 748738,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -246,7 +246,7 @@
    "last": "2026-12-17",
    "lastValue": 2.11,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -257,7 +257,7 @@
    "last": "2026-12-18",
    "lastValue": 2.15,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIFR&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIFR&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T13:20:54Z",
    "lastSuccess": "2026-12-19T01:37:31Z"
   },
@@ -268,7 +268,7 @@
    "last": "2026-11-01",
    "lastValue": 3.7,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MICH&cosd=2010-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MICH&cosd=2010-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -279,7 +279,7 @@
    "last": "2026-12-16",
    "lastValue": 4.71,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -290,7 +290,7 @@
    "last": "2026-12-16",
    "lastValue": 4.9,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -301,7 +301,7 @@
    "last": "2026-12-17",
    "lastValue": 0.59,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -312,7 +312,7 @@
    "last": "2026-12-16",
    "lastValue": 2.81,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -323,7 +323,7 @@
    "last": "2026-12-17",
    "lastValue": 3.71,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -334,7 +334,7 @@
    "last": "2026-12-11",
    "lastValue": -0.433,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2018-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2018-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -345,7 +345,7 @@
    "last": "2026-12-11",
    "lastValue": 125.16,
    "status": "error",
-   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2022-01-01&coed=2026-12-20 : HTTP Error 403: Forbidden",
+   "message": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2022-01-01&coed=2026-12-21 : HTTP Error 403: Forbidden",
    "failingSince": "2026-12-19T01:37:31Z",
    "lastSuccess": "2026-12-18T21:09:57Z"
   },
@@ -408,28 +408,28 @@
    "source": "ecb",
    "id": "FM/D.U2.EUR.4F.KR.DFR.LEV",
    "count": 25,
-   "last": "2026-12-20",
+   "last": "2026-12-21",
    "lastValue": 2.5,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaMro": {
    "source": "ecb",
    "id": "FM/D.U2.EUR.4F.KR.MRR_FR.LEV",
    "count": 23,
-   "last": "2026-12-20",
+   "last": "2026-12-21",
    "lastValue": 2.65,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaMlf": {
    "source": "ecb",
    "id": "FM/D.U2.EUR.4F.KR.MLFR.LEV",
    "count": 23,
-   "last": "2026-12-20",
+   "last": "2026-12-21",
    "lastValue": 2.9,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaEstr": {
    "source": "ecb",
@@ -438,7 +438,7 @@
    "last": "2026-12-17",
    "lastValue": 2.443,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaEuribor3m": {
    "source": "ecb",
@@ -447,7 +447,7 @@
    "last": "2026-11-01",
    "lastValue": 2.787,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaHicp": {
    "source": "ecb",
@@ -456,7 +456,7 @@
    "last": "2026-11-01",
    "lastValue": 3.7,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaCoreHicp": {
    "source": "ecb",
@@ -465,7 +465,7 @@
    "last": "2026-11-01",
    "lastValue": 2.4,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaServices": {
    "source": "ecb",
@@ -474,7 +474,7 @@
    "last": "2026-11-01",
    "lastValue": 3.1,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaEnergy": {
    "source": "ecb",
@@ -483,7 +483,7 @@
    "last": "2026-11-01",
    "lastValue": 17.9,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaUnemployment": {
    "source": "ecb",
@@ -491,8 +491,8 @@
    "count": 202,
    "last": "2026-10-01",
    "lastValue": 6.6,
-   "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "status": "stale",
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaGdp": {
    "source": "ecb",
@@ -501,16 +501,16 @@
    "last": "2026-07-01",
    "lastValue": 1.3,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaWages": {
    "source": "ecb",
-   "id": "STS/Q.U2.N.INWR.000000.3.ANR",
+   "id": "STS/Q.I9.N.INWR.000000.3.ANR",
    "count": 63,
    "last": "2025-07-01",
    "lastValue": 1.9,
    "status": "stale",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaM3": {
    "source": "ecb",
@@ -518,8 +518,8 @@
    "count": 202,
    "last": "2026-10-01",
    "lastValue": 3.6,
-   "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "status": "stale",
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaLoansNfc": {
    "source": "ecb",
@@ -527,8 +527,8 @@
    "count": 202,
    "last": "2026-10-01",
    "lastValue": 4.5,
-   "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "status": "stale",
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "ea2y": {
    "source": "ecb",
@@ -537,7 +537,7 @@
    "last": "2026-12-17",
    "lastValue": 2.97,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "ea10y": {
    "source": "ecb",
@@ -546,7 +546,7 @@
    "last": "2026-12-17",
    "lastValue": 3.21,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaCiss": {
    "source": "ecb",
@@ -555,7 +555,7 @@
    "last": "2026-12-17",
    "lastValue": 0.015,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eaSpfLongTerm": {
    "source": "ecb",
@@ -564,7 +564,7 @@
    "last": "2026-10-01",
    "lastValue": 2.02,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "eurUsd": {
    "source": "ecb",
@@ -573,7 +573,7 @@
    "last": "2026-12-18",
    "lastValue": 1.0704,
    "status": "ok",
-   "lastSuccess": "2026-12-20T13:29:10Z"
+   "lastSuccess": "2026-12-21T01:31:08Z"
   },
   "madEur": {
    "source": "bam",
