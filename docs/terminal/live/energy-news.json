@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-22T02:22:21Z",
-  "collectedAt": "2026-12-22T02:22:21Z",
+  "checkedAt": "2026-12-22T09:29:21Z",
+  "collectedAt": "2026-12-22T09:29:21Z",
   "articles": [
     {
       "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -2234,19 +2234,16 @@
   "providers": [
     {
       "name": "Reuters",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 35
     },
     {
       "name": "Bloomberg",
       "available": true,
-      "partial": false,
+      "partial": true,
       "channels": [
-        "google",
         "rss"
       ],
       "articles": 35
@@ -2254,9 +2251,8 @@
     {
       "name": "The New York Times",
       "available": true,
-      "partial": false,
+      "partial": true,
       "channels": [
-        "google",
         "rss"
       ],
       "articles": 27
@@ -2264,20 +2260,17 @@
     {
       "name": "UkrAgroConsult",
       "available": true,
-      "partial": false,
+      "partial": true,
       "channels": [
-        "google",
         "rss"
       ],
       "articles": 35
     },
     {
       "name": "Trading Economics",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 35
     },
     {
@@ -2291,30 +2284,25 @@
     },
     {
       "name": "AIE",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 4
     },
     {
       "name": "gCaptain",
       "available": true,
-      "partial": false,
+      "partial": true,
       "channels": [
-        "google",
         "rss"
       ],
       "articles": 35
     },
     {
       "name": "UKMTO",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 7
     },
     {
