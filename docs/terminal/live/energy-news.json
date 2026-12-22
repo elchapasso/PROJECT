@@ -1,8 +1,38 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-21T19:55:37Z",
-  "collectedAt": "2026-12-21T19:55:37Z",
+  "checkedAt": "2026-12-22T02:22:21Z",
+  "collectedAt": "2026-12-22T02:22:21Z",
   "articles": [
+    {
+      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+      "publishedAt": "2026-12-21T23:45:50Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 22",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+      "publishedAt": "2026-12-21T23:02:32Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw",
+      "publishedAt": "2026-12-21T19:56:05Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Oil prices choppy as market assesses Middle East attacks and supply expectations",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13",
@@ -22,16 +52,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw",
-      "publishedAt": "2026-12-21T16:04:14Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     },
     {
       "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
@@ -60,6 +80,16 @@
       "source": "Bloomberg",
       "topics": [
         "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Australia and Argentina could capture a share of Black Sea wheat markets",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEJlN2FHWVhMQTBFZUJLeHZYYk50a2Y3VS14aW8xdXRsVGhiM29zOTBqdlY0aFdYRUJnNlMzN01BYVR0dTByYUpCcS1ONUllNHdVMHhHdGU1UHhoNUxvRElsa2FXMTBPa2lHZ1lUZ0hleV9WTjFKZUsxYlN2a2FDTU1rVWxZbXVqalRtWTUyTmJ6ckhENjdObTBnanBiY19WTEJyb2piU3Z2V3dL",
+      "publishedAt": "2026-12-21T11:08:11Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -1239,16 +1269,6 @@
       "via": "rss"
     },
     {
-      "title": "Tankers Head Back to Oil-Transfer Hubs Near Hormuz Despite Risks",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcmwwRWFFbXJIWUNZT3pRbTZPamR5NUU0S3BPbHROaWVFUjA5R3R5ak5hV2ctWGhwY01NbXh3OWNoVXloWjl6RjJFTTkyQmREdjljM1dGMVJQYS1lMktVdE13aWJxZnNiSUJVRHQtTXNJSTlQLXZmVVRmbXNjbGlWR1JBRFBNRVFEeEJJclEwcTRiUDFmMkdFd2pfUmNLVkRIeks0TUljTGZxeGw0ejJ2Y1FpV0paQQ",
-      "publishedAt": "2026-12-15T04:57:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Holds Gains",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yeDR2OVJWVmxYUmpNc2RHX0tzbXFXUW94LWE1NjlVN1JSNEdOZ1VtNmRkTldrRndBQTY0VTBIY2JvYkp6c3lUZWpWNUNOZi02VHRwOFZwSHRubG9sSmNlQ2dlZ2o3ZVIxUlBN",
       "publishedAt": "2026-12-15T04:41:16Z",
@@ -1257,16 +1277,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 15",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/latest-oil-market-news-and-analysis-for-dec-15",
-      "publishedAt": "2026-12-14T23:02:31Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
@@ -1884,16 +1894,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BR1FKUndiUnNUcmxjOWtlblNxbG11OWhzU3RoOC1mWFZrbUIwdWJXWVNpb1BRXzA4bU93b1F5VnJ6VTI3MmtsYVJ6Z1RlM29vOHVDTEtTR213UlN5bGxiSXJHZTk2WTVfb3Q1OUtpbFViWHZX",
       "publishedAt": "2026-12-03T11:01:17Z",
       "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Global olive oil market faces falling prices and unprofitable production",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0tOTnZyWnZfSTRXQ1FBNUM3dmc2WVQ5R3dnVkdrY2V0WktMY3R2bllELWxNNk5YcWJJT2ptMWZlODNLWnhYQkZOVEhCbzlDSXRldHJuUzllOFBscHJjVm55WTRkcDdiT2xWZHg3WHQwZWFnajFtV19KVkVSdUZXdzZYeHlUQTVYNmp2OVhrMEJkbEF5TU00U1dpQVJCSnJwWUwzMzBjcWE5UURu",
-      "publishedAt": "2026-12-03T10:46:18Z",
-      "source": "UkrAgroConsult",
       "topics": [
         "energy"
       ],
