@@ -1,8 +1,38 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T18:10:30Z",
-  "collectedAt": "2026-12-23T18:10:30Z",
+  "checkedAt": "2026-12-23T23:28:13Z",
+  "collectedAt": "2026-12-23T23:28:13Z",
   "articles": [
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+      "publishedAt": "2026-12-23T23:10:41Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
+      "publishedAt": "2026-12-23T20:19:34Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Dollar gains as inflation, growth data back Fed hike bets",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE",
+      "publishedAt": "2026-12-23T19:43:36Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
     {
       "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
       "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
@@ -25,6 +55,16 @@
       "via": "rss"
     },
     {
+      "title": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlhaWFRrZGczcXFYY1F2T0JOaWt4OUhUZHcxNzlYREg4QmJ0MHZXZzN4MncyazJKcmhpRkxIWGVvREx5b3RxQmFhb0xlSVlnbXM1dEtKLTY0YWV0YlkzTmNaMnNGZFhyWkVHa0pNdnpkNk1TOHJjMEZULUNEclI4aHBlQU0tWHo1N0FVSVVhb1BmcFZ2cThYa2lMNGNUS3RUSnI0LWZ4MVFhTEdSVjNBNGZXaw",
+      "publishedAt": "2026-12-23T16:54:07Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
       "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
       "publishedAt": "2026-12-23T16:45:43Z",
@@ -35,16 +75,6 @@
       "via": "rss"
     },
     {
-      "title": "Dollar gains as inflation, growth data back Fed hike bets",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE",
-      "publishedAt": "2026-12-23T15:18:46Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Russia's oil and gas revenue seen at six-year low despite price surge",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ",
       "publishedAt": "2026-12-23T14:43:12Z",
@@ -53,6 +83,16 @@
         "energy"
       ],
       "via": "google"
+    },
+    {
+      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+      "publishedAt": "2026-12-23T11:33:12Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
     },
     {
       "title": "Gold edges higher as oil prices ease; US inflation data eyed",
@@ -114,6 +154,16 @@
         "oils"
       ],
       "via": "google"
+    },
+    {
+      "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+      "publishedAt": "2026-12-22T23:55:51Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 23",
@@ -1145,17 +1195,6 @@
       "via": "google"
     },
     {
-      "title": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3",
-      "publishedAt": "2026-12-17T11:23:25Z",
-      "source": "Reuters",
-      "topics": [
-        "energy",
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3",
       "publishedAt": "2026-12-17T10:39:15Z",
@@ -1174,16 +1213,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Malik: Flexible Fuel Prices Add to UAE Inflation Pressure",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/malik-flexible-fuel-prices-stoke-uae-inflation-pressure-video",
-      "publishedAt": "2026-12-17T09:44:40Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Global grain and oilseed markets under pressure from intensifying export competition",
@@ -1216,26 +1245,6 @@
       "via": "google"
     },
     {
-      "title": "Gold Rises as Dollar’s Rally Stalls With Focus on Fed Rate Path",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
-      "publishedAt": "2026-12-16T23:54:50Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 17",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
-      "publishedAt": "2026-12-16T23:01:30Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
       "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
       "publishedAt": "2026-12-16T17:29:11Z",
@@ -1254,16 +1263,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw",
-      "publishedAt": "2026-12-16T16:44:53Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "Malaysian palm oil prices hit one-month high on expectations of stronger demand",
@@ -1789,6 +1788,16 @@
       "via": "rss"
     },
     {
+      "title": "Palm Oil Trades Higher After Recent Weakness",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2cTd1bkM4SG9VN1NIV3MzNGhKQm44bWplTEtfaGRWWWZZZzA0M194clZfeXZMNW9MRVdOVDA1VWFLdk95X2puU0tyM1YzWm1FRWJhcjFqSmZXd0RjcFR2SjdsdkI1THBPMHpB",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Brent Slips on Middle East Exports Rebound Hopes",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PUTR2MDlTd2JYQWppZEdzREpkNm1sOFRHZF9veTJudG1kSjVfcm9RX1BFSXo5d3JDX1N5elZrQzdaeVlxUnRXc0ZFeHRMRnQ0QmhuVWRxdVJDMVRrWlVsWG5zTDJTOXNiQWpfc2hrWC1Gdndj",
       "publishedAt": "2026-12-07T19:52:13Z",
@@ -2180,16 +2189,6 @@
       "via": "google"
     },
     {
-      "title": "Palm Oil Firms as Supply Risks Offset Weak Demand",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pakgwQVZfaVd1OWgwbklFMHBFOGdxdE1qQThiTFpuVjRTQXFOeDJUT2lON3g0M2dXWFZlcGJvSFE0elBHMnhFcVk4UXhSWEpIWDU4bGZGYjVvbzNLSUsyLVBhOEwzaV8xb2Vj",
-      "publishedAt": "2026-11-26T04:22:21Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Road Fire Near Cairo Kills Dozens After Petroleum-Laden Truck Crashes",
       "url": "https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html",
       "publishedAt": "2026-11-25T21:37:07Z",
@@ -2228,16 +2227,6 @@
         "policy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Yankees sign Brent Suter, deepening bullpen with Adrian Morejon still on market: Source - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTdBOVkwdnFNWlBkNHpLbHo0MkFJMWVQNldmNmk2VVBSRG0wczQ4LUxpeXo4NTktcWg1bWZmVkh6NktzUEh6ZWNTc19sdk45Q3JrODBtVFA2LTg2NS1DbEprV09VWGRKT3FjOWlPXzM2THVrVXRfNkhvRXdjRG5HMVZGLTZONHhwZ2VrSWNn",
-      "publishedAt": "2026-11-23T21:36:04Z",
-      "source": "The New York Times",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2268,7 +2257,7 @@
         "google",
         "rss"
       ],
-      "articles": 28
+      "articles": 27
     },
     {
       "name": "UkrAgroConsult",
@@ -2345,26 +2334,6 @@
   ],
   "spot": {
     "brent": [
-      [
-        "2025-10-31",
-        65.44
-      ],
-      [
-        "2025-11-03",
-        65.79
-      ],
-      [
-        "2025-11-04",
-        65.04
-      ],
-      [
-        "2025-11-05",
-        63.54
-      ],
-      [
-        "2025-11-06",
-        63.41
-      ],
       [
         "2025-11-07",
         63.72
@@ -3484,29 +3453,29 @@
       [
         "2026-12-15",
         83.33
+      ],
+      [
+        "2026-12-16",
+        85.39
+      ],
+      [
+        "2026-12-17",
+        92.59
+      ],
+      [
+        "2026-12-18",
+        90.39
+      ],
+      [
+        "2026-12-21",
+        92.01
+      ],
+      [
+        "2026-12-22",
+        93.05
       ]
     ],
     "wti": [
-      [
-        "2025-10-27",
-        62.13
-      ],
-      [
-        "2025-10-28",
-        60.97
-      ],
-      [
-        "2025-10-29",
-        61.26
-      ],
-      [
-        "2025-10-30",
-        61.36
-      ],
-      [
-        "2025-10-31",
-        61.75
-      ],
       [
         "2025-11-03",
         61.79
@@ -4626,6 +4595,26 @@
       [
         "2026-12-15",
         77.73
+      ],
+      [
+        "2026-12-16",
+        80.1
+      ],
+      [
+        "2026-12-17",
+        83.67
+      ],
+      [
+        "2026-12-18",
+        83.67
+      ],
+      [
+        "2026-12-21",
+        84.47
+      ],
+      [
+        "2026-12-22",
+        86.64
       ]
     ]
   }
