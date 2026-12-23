@@ -1,8 +1,69 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T02:52:09Z",
-  "collectedAt": "2026-12-23T02:52:09Z",
+  "checkedAt": "2026-12-23T10:48:52Z",
+  "collectedAt": "2026-12-23T10:48:52Z",
   "articles": [
+    {
+      "title": "Gold edges higher as oil prices ease; US inflation data eyed",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw",
+      "publishedAt": "2026-12-23T09:44:12Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+      "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
+      "publishedAt": "2026-12-23T08:55:01Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+      "publishedAt": "2026-12-23T07:47:48Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping",
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Ukraine increases exports of all major oilseeds",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbE9ESEY4Q2Y4Nk9KdEx1bUEzYm1OZFBSdW96TFRoSWtqTzNsRW5WMnZLMU11U1VJZTVGNm1Qc09CMFpQVkpVV2dpQ0REMTRqcjhtekVjWnFfZ19mc2lOd0F3cGdETVNVNGkxR2l0MTdDNFZnUVN0ZGV0anBHQm1CX1hGdS14eGNJMS1Z",
+      "publishedAt": "2026-12-23T05:27:14Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Argentina and Australia could benefit most from Black Sea grain export disruptions",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWi15bE1BVUtGSUNhZ283RVN5OUxJTTVkOC16ak0yNHlkQ05QLS1Kc3NpT2xaOEtCeTJDbGdDV3Y5UHpFaTBXOXk1RWZac1M4dkFNQmowX2JSSFBMd0NyMXFBVlhERDduV0dXMkE5S2lYd1BKUWlPaWdkQ1l0WW4wSS1UZktCZG45N0l4bmNGcGJ1Uld4dm1TdjZfWWpSUjJnZzhXZ3ZHckwwWmNxMmppU1V3NW5xdlBEZ3c",
+      "publishedAt": "2026-12-23T05:27:13Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Palm Oil Hits 8-Week High",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tWllHelFNLTlwVjRWeHBzT0o4VFIzQ2RsMTZuNmFkWGg1aFpmRTBuZkJkRUhEU29sQzU4aUE4cXEyTi0wZjc0X3B0NEM1d0ZlXzlSeUxTcjB0N1hwa0hYLU1QeVpieWFIb1h3",
+      "publishedAt": "2026-12-23T04:50:21Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 23",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
@@ -27,6 +88,16 @@
       "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ",
       "publishedAt": "2026-12-22T21:55:07Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Oil prices up more than 3% on escalating Middle East attacks",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM",
+      "publishedAt": "2026-12-22T20:54:20Z",
       "source": "Reuters",
       "topics": [
         "energy"
@@ -74,16 +145,6 @@
       "via": "google"
     },
     {
-      "title": "Oil prices up more than 3% on escalating Middle East attacks",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM",
-      "publishedAt": "2026-12-22T19:04:58Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
       "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/",
       "publishedAt": "2026-12-22T16:34:23Z",
@@ -98,6 +159,16 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEJXQ2RKY2toYkNTakdNdUxxWEp3MkZXenR2UjhKODhRQzBablQ1aUhCTWJjR19PU2Vfbm1uMmRsSURaTEpSVnlyUHRGUk1kUVJrUWNFTWhTckRyRGplR2lRTnYyNE9ETnlsbHVhYjJSOUtidTlfZmJHSG9RV0x5amdGT1ZuSFY4X3dsOTZsMG9fOTRPT3I4VkxMV3dBSUM2UENJS3g0cmhTdkhRM3dJ",
       "publishedAt": "2026-12-22T15:05:06Z",
       "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ",
+      "publishedAt": "2026-12-22T14:38:04Z",
+      "source": "Reuters",
       "topics": [
         "shipping"
       ],
@@ -232,6 +303,16 @@
         "shipping"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR29ra2pkdFNvQnpFQll1eWlpOXJNYVY3Z0ZQWDBTNkhkYlY3Qi0yc2g2dzBmR1RWMDBqZVBqZG8wX2FMSzduczlrU3lnVjJhX3VMV3lRQk9lV21acUgtcDV3VThGXzZTR001SzdNTWlYZlVIVU0talhmSzJUeExSSTNtVEszQnVPY3Y4eno3cXJvTmxGaURmRlFxTkp0X3RHTEVJeWMzc1FRaWRUOXJCMVF0QnNOOXR1VE9nLWVR",
+      "publishedAt": "2026-12-21T16:02:00Z",
+      "source": "Reuters",
+      "topics": [
+        "biofuels"
+      ],
+      "via": "google"
     },
     {
       "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
@@ -1094,16 +1175,6 @@
       "via": "google"
     },
     {
-      "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ",
-      "publishedAt": "2026-12-17T04:07:17Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Hits 1-Month High on Export Strength and Supply Risks",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zYkRBdnZSRTMxbUQtMGJhUzZ5S1diUDNDN1huMTZ5cHhaY1dVQnE1NThkOEp2VWVkRUtwOTZSZXM3X25odEtPU0Jlc3c5Ry1tOTBWaVZ2NHJJNkRWaU9UeF9Yd1RQQy05UFM4",
       "publishedAt": "2026-12-17T04:05:30Z",
@@ -1124,17 +1195,6 @@
       "via": "rss"
     },
     {
-      "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V",
-      "publishedAt": "2026-12-16T23:36:48Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping",
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Latest Oil Market News and Analysis for Dec. 17",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
       "publishedAt": "2026-12-16T23:01:30Z",
@@ -1143,16 +1203,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc",
-      "publishedAt": "2026-12-16T18:26:27Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     },
     {
       "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
@@ -1233,16 +1283,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 16",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
-      "publishedAt": "2026-12-15T23:01:19Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
@@ -1476,16 +1516,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
-      "url": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/",
-      "publishedAt": "2026-12-13T15:51:25Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
     },
     {
       "title": "Indonesia’s palm oil exports could decline by 20% in 2026/27",
@@ -1828,16 +1858,6 @@
       "via": "google"
     },
     {
-      "title": "Palm oil prices in Malaysia end the week lower",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeG9xT3BYTUxnY01SRGZIVlV0Z1R0eGcxNC02R2gtWkhrTmNXQ3lSX0hsTzFTZ3pXay1selYwdDV2YnFPejJKS3FzLWxYM1VWT3hoU2RwQ2Ewc2ktRTdzSHZ0Nl8wVDVTUmh3TVNTYmkxRWM2d0d3SGM3OUp2bGRuUTFKcUtIRWlqbVE",
-      "publishedAt": "2026-12-04T12:51:59Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
       "publishedAt": "2026-12-04T11:19:33Z",
@@ -1854,17 +1874,6 @@
       "source": "The New York Times",
       "topics": [
         "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Malaysia’s crude palm oil prices decline amid weak export demand",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemVBTVpqZTloZUNXa0VFMGp3UEhlQ3d4UEplNmN5b3Nja3lyNDBzRFJRTGhqV08xUjhpcGgwRGVrRHRtZE9oSFFFMVJDUWVXTjRocDhpVzg3NV83MlhvZG9USEJkMU04N256YkZ3dWFJM3VVamNJXzJlaGhxZGt3RHJJS2QxWi1pR18xYkRCQjR3Q3pTVzBDT2hwOUh6UzVj",
-      "publishedAt": "2026-12-04T09:25:57Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils",
-        "energy"
       ],
       "via": "google"
     },
@@ -2170,16 +2179,6 @@
       "via": "google"
     },
     {
-      "title": "Brent Rises for 3rd Session on Rising Mideast Tensions",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZZ3FkSHJvLUhHMU1VdmJ4cVg3alpHNEZfZUtqbkVyQjlDUm50U3haS3o0VlR4aTIzY1QxX1BNVDRzSEN1TFhteVhkUk8yYnRxZk5sVGVpaC1GbnNiNTFxbWlWVDNIcjdLYWRfLU5HdnRTOEJx",
-      "publishedAt": "2026-11-26T00:11:14Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Road Fire Near Cairo Kills Dozens After Petroleum-Laden Truck Crashes",
       "url": "https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html",
       "publishedAt": "2026-11-25T21:37:07Z",
@@ -2272,9 +2271,11 @@
     },
     {
       "name": "Trading Economics",
-      "available": false,
+      "available": true,
       "partial": false,
-      "channels": [],
+      "channels": [
+        "google"
+      ],
       "articles": 35
     },
     {
@@ -2288,9 +2289,11 @@
     },
     {
       "name": "AIE",
-      "available": false,
+      "available": true,
       "partial": false,
-      "channels": [],
+      "channels": [
+        "google"
+      ],
       "articles": 4
     },
     {
