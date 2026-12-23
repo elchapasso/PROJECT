@@ -1,44 +1,44 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-23T16:39:33Z",
- "dataChangedAt": "2026-12-23T16:39:33Z",
+ "checkedAt": "2026-12-23T20:54:01Z",
+ "dataChangedAt": "2026-12-23T20:54:01Z",
  "today": "2026-12-23",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 23.2,
-   "lastSuccess": "2026-12-23T16:39:33Z"
+   "seconds": 7.3,
+   "lastSuccess": "2026-12-23T20:54:01Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.7,
-   "lastSuccess": "2026-12-23T16:39:33Z"
+   "seconds": 1.6,
+   "lastSuccess": "2026-12-23T20:54:01Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
    "seconds": 1.5,
-   "lastSuccess": "2026-12-23T16:39:33Z"
+   "lastSuccess": "2026-12-23T20:54:01Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.5,
-   "lastSuccess": "2026-12-23T16:39:33Z"
+   "seconds": 0.6,
+   "lastSuccess": "2026-12-23T20:54:01Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 8.3,
-   "lastSuccess": "2026-12-23T16:39:33Z"
+   "seconds": 6.1,
+   "lastSuccess": "2026-12-23T20:54:01Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 20.5,
-   "lastSuccess": "2026-12-23T16:39:33Z"
+   "seconds": 19.3,
+   "lastSuccess": "2026-12-23T20:54:01Z"
   }
  },
  "series": {
@@ -117,17 +117,8 @@
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-22",
-     1.069
-    ],
-    [
-     "2026-12-23",
-     1.0678
-    ]
-   ],
-   "addedCount": 2,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -138,17 +129,8 @@
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-22",
-     4.4636
-    ],
-    [
-     "2026-12-23",
-     4.4527
-    ]
-   ],
-   "addedCount": 2,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -159,17 +141,8 @@
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-22",
-     19702.15
-    ],
-    [
-     "2026-12-23",
-     19674.91
-    ]
-   ],
-   "addedCount": 2,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -180,14 +153,35 @@
   "ulsdNy": {
    "source": "fred",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-16",
+     3.288
+    ],
+    [
+     "2026-12-17",
+     3.319
+    ],
+    [
+     "2026-12-18",
+     3.319
+    ],
+    [
+     "2026-12-21",
+     3.334
+    ],
+    [
+     "2026-12-22",
+     3.388
+    ]
+   ],
+   "addedCount": 5,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 488,
-   "last": "2026-12-15",
-   "lastValue": 3.163
+   "count": 493,
+   "last": "2026-12-22",
+   "lastValue": 3.388
   },
   "ulsdNyMonth": {
    "source": "fred",
@@ -228,13 +222,8 @@
   "mpobCpo": {
    "source": "mpob",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-22",
-     4409.5
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
