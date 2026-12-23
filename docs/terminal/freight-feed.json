@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:55:10.698Z",
+  "updatedAt": "2026-12-23T06:55:20.792Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -68,6 +68,12 @@
           "value": 690,
           "source": "OilMonster",
           "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
+        },
+        {
+          "date": "2026-12-21",
+          "value": 777,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/mediterranean/gibraltar/90"
         }
       ]
     },
@@ -178,6 +184,12 @@
         {
           "date": "2026-12-21",
           "value": 777,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/singapore-vlsfo-price/239/79"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 826,
           "source": "OilMonster",
           "url": "https://www.oilmonster.com/bunker-fuel-prices/singapore-vlsfo-price/239/79"
         }
@@ -390,6 +402,28 @@
       "previous": "Grille indicative ETI (semaine 49), niveau antérieur non précisé",
       "source": "ETI (Energy Transit Intelligence)",
       "url": "https://etint.substack.com/p/eti-tmwo-week-49-2026-delayed-report-a9a"
+    },
+    {
+      "id": "2026-12-11-amsud-inde-ouest",
+      "date": "2026-12-11",
+      "from": "Amérique du Sud (côte est), huile de soja",
+      "to": "Inde (côte ouest)",
+      "size": "n. d.",
+      "low": 108,
+      "previous": "106,60 USD/t la semaine précédente (+1,31 %)",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-50-2026-delayed-report"
+    },
+    {
+      "id": "2026-12-11-detroits-europe-nord",
+      "date": "2026-12-11",
+      "from": "Détroits (Malaisie / Indonésie), huile de palme",
+      "to": "Europe du Nord-Ouest",
+      "size": "40 kt",
+      "low": 119.5,
+      "previous": "124,25 USD/t la semaine précédente (−3,82 %)",
+      "source": "ETI (Energy Transit Intelligence)",
+      "url": "https://etint.substack.com/p/eti-tmwo-week-50-2026-delayed-report"
     },
     {
       "id": "2026-12-11-detroits-inde-est",
