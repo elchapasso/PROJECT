@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-20",
  "forexWeekEnd": "2026-12-26",
- "forexCheckedAt": "2026-12-23T11:37:53+00:00",
+ "forexCheckedAt": "2026-12-23T19:07:29+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -2447,7 +2447,7 @@
    "period": "2027-12"
   }
  ],
- "reportsCheckedAt": "2026-12-23T11:37:53+00:00",
+ "reportsCheckedAt": "2026-12-23T19:07:29+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2672,35 +2672,35 @@
    "title": ""
   },
   "fas-export-sales": {
-   "date": "2026-12-17",
-   "title": "Semaine close le 10/12",
+   "date": "2026-12-23",
+   "title": "Semaine close le 17/12",
    "figures": [
     {
      "label": "Graines de soja · ventes nettes",
-     "value": 1026.532,
+     "value": 421.625,
      "unit": "kt",
-     "previous": 2268.869,
+     "previous": 1026.532,
      "previousLabel": "semaine précédente",
-     "note": "expéditions 1 260 kt"
+     "note": "expéditions 1 294 kt"
     },
     {
      "label": "Tourteau de soja · ventes nettes",
-     "value": 298.132,
+     "value": 455.818,
      "unit": "kt",
-     "previous": 74.286,
+     "previous": 298.132,
      "previousLabel": "semaine précédente",
-     "note": "expéditions 383 kt"
+     "note": "expéditions 264 kt"
     },
     {
      "label": "Huile de soja · ventes nettes",
-     "value": -0.887,
+     "value": 2.231,
      "unit": "kt",
-     "previous": 1.879,
+     "previous": -0.887,
      "previousLabel": "semaine précédente",
      "note": "expéditions 1 kt"
     }
    ],
-   "stamp": "2026-12-17T14:28:07.46",
+   "stamp": "2026-12-23T13:30:19.393",
    "url": "https://www.fas.usda.gov/programs/export-sales-reporting-program",
    "documents": [
     {
@@ -2817,7 +2817,7 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-23T11:37:53+00:00",
+ "latestCheckedAt": "2026-12-23T19:07:29+00:00",
  "failingSince": {
   "NOPA": "2026-12-17T22:14:45+00:00",
   "ANEC": "2026-12-19T18:35:06+00:00",
