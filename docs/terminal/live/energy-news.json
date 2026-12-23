@@ -1,8 +1,38 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-22T22:24:46Z",
-  "collectedAt": "2026-12-22T22:24:46Z",
+  "checkedAt": "2026-12-23T02:52:09Z",
+  "collectedAt": "2026-12-23T02:52:09Z",
   "articles": [
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 23",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+      "publishedAt": "2026-12-22T23:02:40Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+      "url": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
+      "publishedAt": "2026-12-22T22:19:27Z",
+      "source": "gCaptain",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ",
+      "publishedAt": "2026-12-22T21:55:07Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
     {
       "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
       "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
@@ -34,19 +64,19 @@
       "via": "google"
     },
     {
-      "title": "Oil prices up more than 3% on escalating Middle East attacks",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM",
-      "publishedAt": "2026-12-22T19:04:58Z",
+      "title": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E",
+      "publishedAt": "2026-12-22T19:31:53Z",
       "source": "Reuters",
       "topics": [
-        "energy"
+        "policy"
       ],
       "via": "google"
     },
     {
-      "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ",
-      "publishedAt": "2026-12-22T18:40:48Z",
+      "title": "Oil prices up more than 3% on escalating Middle East attacks",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM",
+      "publishedAt": "2026-12-22T19:04:58Z",
       "source": "Reuters",
       "topics": [
         "energy"
@@ -100,6 +130,16 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Key Saudi Port Hit As Houthis Step Up Infrastructure Strikes",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZG05cE1zVHpMS3FmTlRxbTlKT21ZQ2liVV8zZDhUSDRIY180SDhYbWFDMElzaHhkZktYZ2oyNVZHYnhxZ29lOV9JWVlkajNnTW05M0VCQjhzYmp3c3M3VHF3aTJ3TlhzNGFEd09rSjYwdW85WGV0QVhoZWJ4YjZmUFJEcFprOE9wUWVuVG50T3NSc3BwUUxXdDFIWGpmMnZkWllMZEVvb3Z1bzVyd1k4dlZvOEQ",
+      "publishedAt": "2026-12-22T05:30:03Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
       ],
       "via": "google"
     },
@@ -1135,16 +1175,6 @@
       "via": "rss"
     },
     {
-      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc",
-      "publishedAt": "2026-12-16T17:00:17Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw",
       "publishedAt": "2026-12-16T16:44:53Z",
@@ -1225,16 +1255,6 @@
       "via": "rss"
     },
     {
-      "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw",
-      "publishedAt": "2026-12-15T20:18:42Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
       "url": "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark/",
       "publishedAt": "2026-12-15T18:04:17Z",
@@ -1281,16 +1301,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Russia Resumes Crude Shipments to Syria Even as Total Flows Fall",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUjFfbWZCSmxDWmlLMkxQR3puTkp2b2ttRElBaDNpblNfV3NzdnJGdmtIUE1wYmx0bFdKREFua2dTUkhpWjVmT25iOVFJYUVsS0RLc0ZyR2VEYTg3R254ZkljMmRZLVUxbFg1aUUxMzBzQkVQdW0tVGRDNURzeFF6ck5PdjRMRG5fVTFXcHA5aS1FX0ppRUgteFA2Y3VreGhPQUE0YmpzcnAyZjlCeVdINFRUUFVPMTg",
-      "publishedAt": "2026-12-15T13:51:42Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -1471,16 +1481,6 @@
       "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
       "url": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/",
       "publishedAt": "2026-12-13T15:51:25Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
-      "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
-      "publishedAt": "2026-12-13T01:58:03Z",
       "source": "gCaptain",
       "topics": [
         "shipping"
@@ -2272,11 +2272,9 @@
     },
     {
       "name": "Trading Economics",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 35
     },
     {
@@ -2290,11 +2288,9 @@
     },
     {
       "name": "AIE",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 4
     },
     {
