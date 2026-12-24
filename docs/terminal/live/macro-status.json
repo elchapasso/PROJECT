@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-23T21:56:34Z",
- "today": "2026-12-23",
+ "checkedAt": "2026-12-24T02:54:01Z",
+ "today": "2026-12-24",
  "sources": {
   "fred": {
    "name": "FRED · Réserve fédérale de Saint-Louis",
    "ok": true,
    "series": 34,
    "failed": 0,
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "ecb": {
    "name": "Portail de données de la BCE",
    "ok": true,
    "series": 19,
    "failed": 0,
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "bam": {
    "name": "Bank Al-Maghrib",
@@ -35,7 +35,7 @@
    "last": "2026-12-23",
    "lastValue": 4.25,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usTargetLow": {
    "source": "fred",
@@ -44,7 +44,7 @@
    "last": "2026-12-23",
    "lastValue": 4,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usEffr": {
    "source": "fred",
@@ -53,7 +53,7 @@
    "last": "2026-12-22",
    "lastValue": 4.14,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usSofr": {
    "source": "fred",
@@ -62,16 +62,16 @@
    "last": "2026-12-22",
    "lastValue": 4.17,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usIorb": {
    "source": "fred",
    "id": "IORB",
    "count": 21,
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "lastValue": 4.15,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usPce": {
    "source": "fred",
@@ -80,7 +80,7 @@
    "last": "2026-11-01",
    "lastValue": 132.847,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usCorePce": {
    "source": "fred",
@@ -89,7 +89,7 @@
    "last": "2026-11-01",
    "lastValue": 131.71,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usCpi": {
    "source": "fred",
@@ -98,7 +98,7 @@
    "last": "2026-11-01",
    "lastValue": 337.196,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usCoreCpi": {
    "source": "fred",
@@ -107,7 +107,7 @@
    "last": "2026-11-01",
    "lastValue": 340.732,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usUnrate": {
    "source": "fred",
@@ -116,7 +116,7 @@
    "last": "2026-11-01",
    "lastValue": 4,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usPayrolls": {
    "source": "fred",
@@ -125,7 +125,7 @@
    "last": "2026-11-01",
    "lastValue": 159209,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usWages": {
    "source": "fred",
@@ -134,7 +134,7 @@
    "last": "2026-11-01",
    "lastValue": 38.1,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usJolts": {
    "source": "fred",
@@ -143,7 +143,7 @@
    "last": "2026-10-01",
    "lastValue": 7739,
    "status": "stale",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usClaims": {
    "source": "fred",
@@ -152,7 +152,7 @@
    "last": "2026-12-12",
    "lastValue": 181000,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usSahm": {
    "source": "fred",
@@ -161,7 +161,7 @@
    "last": "2026-11-01",
    "lastValue": -0.03,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usNairu": {
    "source": "fred",
@@ -170,7 +170,7 @@
    "last": "2026-10-01",
    "lastValue": 4.39,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usGdp": {
    "source": "fred",
@@ -179,7 +179,7 @@
    "last": "2026-07-01",
    "lastValue": 4.3,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usIndpro": {
    "source": "fred",
@@ -188,7 +188,7 @@
    "last": "2026-11-01",
    "lastValue": 102.29,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usRetail": {
    "source": "fred",
@@ -197,25 +197,25 @@
    "last": "2026-11-01",
    "lastValue": 748738,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usBreakeven5": {
    "source": "fred",
    "id": "T5YIE",
-   "count": 1242,
-   "last": "2026-12-22",
-   "lastValue": 2.16,
+   "count": 1243,
+   "last": "2026-12-23",
+   "lastValue": 2.18,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "us5y5y": {
    "source": "fred",
    "id": "T5YIFR",
-   "count": 1242,
-   "last": "2026-12-22",
+   "count": 1243,
+   "last": "2026-12-23",
    "lastValue": 2.16,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usMichigan": {
    "source": "fred",
@@ -224,7 +224,7 @@
    "last": "2026-11-01",
    "lastValue": 3.7,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "us2y": {
    "source": "fred",
@@ -233,7 +233,7 @@
    "last": "2026-12-22",
    "lastValue": 4.85,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "us10y": {
    "source": "fred",
@@ -242,16 +242,16 @@
    "last": "2026-12-22",
    "lastValue": 5.02,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "us10y3m": {
    "source": "fred",
    "id": "T10Y3M",
-   "count": 1242,
-   "last": "2026-12-22",
+   "count": 1243,
+   "last": "2026-12-23",
    "lastValue": 0.57,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usReal10": {
    "source": "fred",
@@ -260,7 +260,7 @@
    "last": "2026-12-22",
    "lastValue": 2.86,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usHighYield": {
    "source": "fred",
@@ -269,7 +269,7 @@
    "last": "2026-12-22",
    "lastValue": 3.58,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usNfci": {
    "source": "fred",
@@ -278,7 +278,7 @@
    "last": "2026-12-18",
    "lastValue": -0.438,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "usDollar": {
    "source": "fred",
@@ -287,7 +287,7 @@
    "last": "2026-12-18",
    "lastValue": 125.88,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "sepRate": {
    "source": "fred",
@@ -296,7 +296,7 @@
    "last": "2029-01-01",
    "lastValue": 3.6,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "sepRateLongRun": {
    "source": "fred",
@@ -305,7 +305,7 @@
    "last": "2026-12-09",
    "lastValue": 3.4,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "sepCorePce": {
    "source": "fred",
@@ -314,7 +314,7 @@
    "last": "2029-01-01",
    "lastValue": 2,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "sepUnrate": {
    "source": "fred",
@@ -323,7 +323,7 @@
    "last": "2029-01-01",
    "lastValue": 4.2,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "sepGdp": {
    "source": "fred",
@@ -332,34 +332,34 @@
    "last": "2029-01-01",
    "lastValue": 2.3,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaDfr": {
    "source": "ecb",
    "id": "FM/D.U2.EUR.4F.KR.DFR.LEV",
-   "count": 25,
-   "last": "2026-12-23",
+   "count": 26,
+   "last": "2026-12-24",
    "lastValue": 2.75,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaMro": {
    "source": "ecb",
    "id": "FM/D.U2.EUR.4F.KR.MRR_FR.LEV",
-   "count": 23,
-   "last": "2026-12-23",
+   "count": 24,
+   "last": "2026-12-24",
    "lastValue": 2.9,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaMlf": {
    "source": "ecb",
    "id": "FM/D.U2.EUR.4F.KR.MLFR.LEV",
-   "count": 23,
-   "last": "2026-12-23",
+   "count": 24,
+   "last": "2026-12-24",
    "lastValue": 3.15,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaEstr": {
    "source": "ecb",
@@ -368,7 +368,7 @@
    "last": "2026-12-22",
    "lastValue": 2.446,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaEuribor3m": {
    "source": "ecb",
@@ -377,7 +377,7 @@
    "last": "2026-11-01",
    "lastValue": 2.787,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaHicp": {
    "source": "ecb",
@@ -386,7 +386,7 @@
    "last": "2026-11-01",
    "lastValue": 3.7,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaCoreHicp": {
    "source": "ecb",
@@ -395,7 +395,7 @@
    "last": "2026-11-01",
    "lastValue": 2.4,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaServices": {
    "source": "ecb",
@@ -404,7 +404,7 @@
    "last": "2026-11-01",
    "lastValue": 3.1,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaEnergy": {
    "source": "ecb",
@@ -413,7 +413,7 @@
    "last": "2026-11-01",
    "lastValue": 17.9,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaUnemployment": {
    "source": "ecb",
@@ -422,7 +422,7 @@
    "last": "2026-10-01",
    "lastValue": 6.6,
    "status": "stale",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaGdp": {
    "source": "ecb",
@@ -431,7 +431,7 @@
    "last": "2026-07-01",
    "lastValue": 1.3,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaWages": {
    "source": "ecb",
@@ -440,7 +440,7 @@
    "last": "2025-07-01",
    "lastValue": 1.9,
    "status": "stale",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaM3": {
    "source": "ecb",
@@ -449,7 +449,7 @@
    "last": "2026-10-01",
    "lastValue": 3.6,
    "status": "stale",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaLoansNfc": {
    "source": "ecb",
@@ -458,7 +458,7 @@
    "last": "2026-10-01",
    "lastValue": 4.5,
    "status": "stale",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "ea2y": {
    "source": "ecb",
@@ -467,7 +467,7 @@
    "last": "2026-12-22",
    "lastValue": 3,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "ea10y": {
    "source": "ecb",
@@ -476,7 +476,7 @@
    "last": "2026-12-22",
    "lastValue": 3.28,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaCiss": {
    "source": "ecb",
@@ -485,7 +485,7 @@
    "last": "2026-12-18",
    "lastValue": 0.015,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eaSpfLongTerm": {
    "source": "ecb",
@@ -494,7 +494,7 @@
    "last": "2026-10-01",
    "lastValue": 2.02,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "eurUsd": {
    "source": "ecb",
@@ -503,7 +503,7 @@
    "last": "2026-12-23",
    "lastValue": 1.0678,
    "status": "ok",
-   "lastSuccess": "2026-12-23T21:56:34Z"
+   "lastSuccess": "2026-12-24T02:54:01Z"
   },
   "madEur": {
    "source": "bam",
