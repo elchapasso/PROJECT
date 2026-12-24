@@ -1,12 +1,32 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-24T03:40:08Z",
-  "collectedAt": "2026-12-24T03:40:08Z",
+  "checkedAt": "2026-12-24T11:54:13Z",
+  "collectedAt": "2026-12-24T11:54:13Z",
   "articles": [
+    {
+      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw",
+      "publishedAt": "2026-12-24T11:08:20Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z",
+      "publishedAt": "2026-12-24T10:29:30Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
     {
       "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8",
-      "publishedAt": "2026-12-24T01:57:00Z",
+      "publishedAt": "2026-12-24T06:36:00Z",
       "source": "Bloomberg",
       "topics": [
         "fx"
@@ -14,17 +34,27 @@
       "via": "google"
     },
     {
-      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw",
-      "publishedAt": "2026-12-24T01:52:47Z",
-      "source": "Reuters",
+      "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+      "publishedAt": "2026-12-24T05:28:41Z",
+      "source": "Bloomberg",
       "topics": [
-        "energy"
+        "biofuels"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Palm Oil Firms Ahead of Holiday Break as Supply Tightens",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoQnpwbGltV0VVd3FJUFNmbk9tdHM5eXEtS1Rod25UaWRJejhZcS1HMGNqV3BJSW9LMEd2UGZDYzRBTXg4eHZNVVNDd2VZSm9RbVpzUnBTOERKcFExZXZHdlpmajhpU2YzSU1F",
+      "publishedAt": "2026-12-24T04:19:23Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
     {
-      "title": "Gold Edges Lower as Traders Assess Fed Rate Path After US Data",
+      "title": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path",
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
       "publishedAt": "2026-12-24T00:06:52Z",
       "source": "Bloomberg",
@@ -54,6 +84,16 @@
       "via": "rss"
     },
     {
+      "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw",
+      "publishedAt": "2026-12-23T20:20:57Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
       "publishedAt": "2026-12-23T20:19:34Z",
@@ -74,9 +114,19 @@
       "via": "google"
     },
     {
+      "title": "Three oil tankers attacked off Iraq's Basra port",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ",
+      "publishedAt": "2026-12-23T18:49:10Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
       "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-      "publishedAt": "2026-12-23T17:22:47Z",
+      "publishedAt": "2026-12-23T17:22:48Z",
       "source": "The New York Times",
       "topics": [
         "energy",
@@ -216,6 +266,16 @@
       "via": "rss"
     },
     {
+      "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ",
+      "publishedAt": "2026-12-22T22:26:20Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Petrobras extends evaluation period for its 2026 diesel and gasoline strategy",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2xYSUJiWEVKNGl0SWdPeHp5MDE5bzR6YkJUbXdhUlFNTHYyMlI4TEdadjZzcFctX041aUJVNDNVTE1ZcW5EOGFGelFjMmJrc1Vra0UyMTNPVEdEb0JOdURMNHMzLUpCNzc1d2I0OUR5bEVFMExYYm5BZzV5V0ZKNEg4YzAwNGoteXhKendrdEZUakR5cHNobS1KTXU5bzJsS3YyNVZOanlwRWZzcU4wVEg0QmhlUWE3bnQ4RjFB",
       "publishedAt": "2026-12-22T22:22:15Z",
@@ -234,16 +294,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ",
-      "publishedAt": "2026-12-22T21:55:07Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "Oil prices up more than 3% on escalating Middle East attacks",
@@ -472,6 +522,16 @@
       "source": "Reuters",
       "topics": [
         "biofuels"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Saudi crude oil exports hit eight-month high in October, data shows",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw",
+      "publishedAt": "2026-12-21T15:09:00Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
       ],
       "via": "google"
     },
@@ -829,6 +889,16 @@
       "via": "google"
     },
     {
+      "title": "Three Black Sea ships struck by drones, Romania says",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ",
+      "publishedAt": "2026-12-18T20:28:26Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Oil set for weekly gain on Middle East tanker attacks",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx",
       "publishedAt": "2026-12-18T20:23:40Z",
@@ -1030,28 +1100,6 @@
       "via": "google"
     },
     {
-      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk",
-      "publishedAt": "2026-12-17T20:01:35Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping",
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c",
-      "publishedAt": "2026-12-17T19:31:34Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping",
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
       "url": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/",
       "publishedAt": "2026-12-17T19:03:05Z",
@@ -1082,26 +1130,6 @@
       "via": "rss"
     },
     {
-      "title": "Iran hits at least eight oil tankers in a day, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn",
-      "publishedAt": "2026-12-17T18:40:11Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc",
-      "publishedAt": "2026-12-17T18:15:56Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
       "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
       "publishedAt": "2026-12-17T17:17:26Z",
@@ -1110,16 +1138,6 @@
         "policy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3ZPazNXTjQ3OTlHT1VHczQ2M19NR2RiRi1JYUpXQ05TUUpTTkVMS1otWXpzNFFJN2ZkSmJaMkx6OWRGQnA4N2NFZkFfcDg0WWY0VzVZYXhsM1habW5PSGR1VGhkaU5qaUpFVWVEamxnUGVtVnFNaEo4cGFhVTFLZ19NMkxHSmExZ2V2bW9XY3ZIdHFIVEg4WUh2Y0NPN2lpZ2YxQU5PU1FiUzctSHlYVEg5bko",
-      "publishedAt": "2026-12-17T16:58:09Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     },
     {
       "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
@@ -1182,17 +1200,6 @@
         "policy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWkxS3hiR2Z4ZWRmUWNyNE1PaVpQZDNyNDZsbHcyZ1NrTlc0a0s2ZEJwaGJCNHNHR0NobUhjNV9jTkNxV3lXSS1yLVMtSk14M2pNNFFzTmxCdy0tcFQ5WDVobTYzellVeUJJRkJsNVhodUdlUTJTXzg1RENLTGtrRDlZZExRREdxQ1hSV04tNElIaVZpUjZMS2ZUVFNtTFF2VXFDR2MxS2JmaENrd3pVUG1pajJSUkVDMlEtb2p6YU9hZw",
-      "publishedAt": "2026-12-17T14:12:07Z",
-      "source": "Reuters",
-      "topics": [
-        "energy",
-        "policy"
-      ],
-      "via": "google"
     },
     {
       "title": "Global seaborne diesel exports recovered in October",
@@ -2185,16 +2192,6 @@
       "source": "Trading Economics",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Malaysian Palm Oil Heads for Strong Weekly Advance",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VZWVXVFBGTEM0TlAwT0EyVEo5Mk5VbHBUOVlIVmJxYmtBVnpEME5RLXRlT0FLemZHb1FpUXRSazhydGdpNlFVc0p4NE1IMlhLVHQzRU1CSWc2Q2dhZGNPR1dmQ1pvdEhiUktj",
-      "publishedAt": "2026-11-27T04:26:03Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
       ],
       "via": "google"
     },
