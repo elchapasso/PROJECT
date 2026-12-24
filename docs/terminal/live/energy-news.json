@@ -1,8 +1,48 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T23:28:13Z",
-  "collectedAt": "2026-12-23T23:28:13Z",
+  "checkedAt": "2026-12-24T03:40:08Z",
+  "collectedAt": "2026-12-24T03:40:08Z",
   "articles": [
+    {
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8",
+      "publishedAt": "2026-12-24T01:57:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw",
+      "publishedAt": "2026-12-24T01:52:47Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Gold Edges Lower as Traders Assess Fed Rate Path After US Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+      "publishedAt": "2026-12-24T00:06:52Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw",
+      "publishedAt": "2026-12-23T23:43:20Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 24",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
@@ -174,6 +214,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Petrobras extends evaluation period for its 2026 diesel and gasoline strategy",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2xYSUJiWEVKNGl0SWdPeHp5MDE5bzR6YkJUbXdhUlFNTHYyMlI4TEdadjZzcFctX041aUJVNDNVTE1ZcW5EOGFGelFjMmJrc1Vra0UyMTNPVEdEb0JOdURMNHMzLUpCNzc1d2I0OUR5bEVFMExYYm5BZzV5V0ZKNEg4YzAwNGoteXhKendrdEZUakR5cHNobS1KTXU5bzJsS3YyNVZOanlwRWZzcU4wVEg0QmhlUWE3bnQ4RjFB",
+      "publishedAt": "2026-12-22T22:22:15Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
     },
     {
       "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
@@ -1165,56 +1215,6 @@
       "via": "rss"
     },
     {
-      "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y",
-      "publishedAt": "2026-12-17T13:16:08Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ",
-      "publishedAt": "2026-12-17T12:05:49Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw",
-      "publishedAt": "2026-12-17T11:53:16Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3",
-      "publishedAt": "2026-12-17T10:39:15Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjVFZG5BamtPLWNyOXBHbXprbTE2bV80NlNJUWxjd3lFOE5UMkNMRDNJNVEwUDlBZWlMaHd5aVFwTTNoM01lSjgzNWtYM3Z6S0lOYThtR2dBTjZ6Y1g1Zi1Qd2VDRUNURk5abG94ck5nM2d0VnJUUUpQRXFSa0FBdkdsS21SMkpmYWFaYmptSFdoNjk4TlZxX2E1UVpNVjhGLXd3eGxPeGh1NkpGTjRTZTNiZGhYZw",
-      "publishedAt": "2026-12-17T10:03:18Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Global grain and oilseed markets under pressure from intensifying export competition",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXo2eHNTeWo5U0hHd1NLTDA2LVpsZUpkZlQzMjZlWmVaSTZUQ2xRWjRsWTM3eXQ5Ui1ENUxOSEZhb2dPMW1Sd0xfZWNSZlU2VXN6RFZDeWNnYjREdmJCTFdKd2VvSlVscnllODE3aVZxbWJPdDZ6RDRabmh0NEp6WkluNVF2QVRrVUdNS3lEU3loN3l2V1B5TUxPZ0hpazZCRU5VQjhVRUY1TWNlblMyXzU0N09yYXl0QVV1Ug",
       "publishedAt": "2026-12-17T07:17:52Z",
@@ -2009,6 +2009,16 @@
       "via": "rss"
     },
     {
+      "title": "Joint Maritime Information Center Update 119 to JMIC Advisory Note: 01 March – 03 December 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSEJBY3p5QVlRTXJLQ1JJVW5JbklkRk53NFg0VHRrT0tmVUVmLWRoYmZaUExNbUZxeGV2UTN4UmsyeERLSWlMenRfQ0sxc3dzUXE2dlJYVTAwTGpuY3FBbGdCQndwZEU3cTNDSEF4YjlvTXJ2U2p3TjdiemhIQTRTR184N0lMYVQwaGhoSjJtcFduNEoza2J1eDBfRFRCcFdZWm8zSm1EdGhoRTlRVnlhQ3l1bW5FYTllXzFtSWxGQjI5WlU",
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "source": "UKMTO",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Palm Oil Rallies as Bullish Drivers Offset Weak Demand",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MRzlNaGhYZWRSMlJzTjRYZW5lU2VsTEZFZVhDU1kzalZrd3dOLXl5ZGFPTnJqa0xoSWhYa19UNm9DZUxPSEYtNUZMTzFhNm8xOFItLVVMMTFUSmxZM3FqdU5tbWx1eVpKanMw",
       "publishedAt": "2026-12-02T03:43:27Z",
@@ -2313,7 +2323,7 @@
       "channels": [
         "google"
       ],
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "Fed",
