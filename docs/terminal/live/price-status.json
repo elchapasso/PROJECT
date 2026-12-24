@@ -1,27 +1,25 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-24T16:31:37Z",
- "dataChangedAt": "2026-12-23T20:54:01Z",
+ "checkedAt": "2026-12-24T20:52:22Z",
+ "dataChangedAt": "2026-12-24T20:52:22Z",
  "today": "2026-12-24",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
-   "ok": false,
-   "seconds": 40.2,
-   "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-11-09&endPeriod=2026-12-24&format=csvdata : The read operation timed out",
-   "failingSince": "2026-12-24T16:31:37Z",
-   "lastSuccess": "2026-12-24T01:31:43Z"
+   "ok": true,
+   "seconds": 39.8,
+   "lastSuccess": "2026-12-24T20:52:22Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.5,
-   "lastSuccess": "2026-12-24T16:31:37Z"
+   "seconds": 1.6,
+   "lastSuccess": "2026-12-24T20:52:22Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": false,
-   "seconds": 5.6,
+   "seconds": 6.7,
    "error": "MPOB : en-tête Date / janvier…décembre introuvable",
    "failingSince": "2026-12-24T16:31:37Z",
    "lastSuccess": "2026-12-24T01:31:43Z"
@@ -29,19 +27,19 @@
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.4,
-   "lastSuccess": "2026-12-24T16:31:37Z"
+   "seconds": 0.5,
+   "lastSuccess": "2026-12-24T20:52:22Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 6.5,
-   "lastSuccess": "2026-12-24T16:31:37Z"
+   "seconds": 6.3,
+   "lastSuccess": "2026-12-24T20:52:22Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": false,
-   "seconds": 17.7,
+   "seconds": 17.8,
    "error": "MAGyP : aucun bulletin lisible (2026-12-24 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=24%2F12%2F2026 : HTTP Error 404: Not Found)",
    "failingSince": "2026-12-24T01:31:43Z",
    "lastSuccess": "2026-12-23T20:54:01Z"
@@ -98,27 +96,54 @@
   },
   "eurUsd": {
    "source": "ecb",
-   "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-11-09&endPeriod=2026-12-24&format=csvdata : The read operation timed out",
-   "count": 508,
-   "last": "2026-12-23",
-   "lastValue": 1.0678
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-24",
+     1.0695
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 509,
+   "last": "2026-12-24",
+   "lastValue": 1.0695
   },
   "eurMyr": {
    "source": "ecb",
-   "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-11-09&endPeriod=2026-12-24&format=csvdata : The read operation timed out",
-   "count": 508,
-   "last": "2026-12-23",
-   "lastValue": 4.4527
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-24",
+     4.4481
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 509,
+   "last": "2026-12-24",
+   "lastValue": 4.4481
   },
   "eurIdr": {
    "source": "ecb",
-   "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-11-09&endPeriod=2026-12-24&format=csvdata : The read operation timed out",
-   "count": 508,
-   "last": "2026-12-23",
-   "lastValue": 19674.91
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-24",
+     19709.66
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 509,
+   "last": "2026-12-24",
+   "lastValue": 19709.66
   },
   "ulsdNy": {
    "source": "fred",
