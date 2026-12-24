@@ -1,115 +1,93 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-23T20:54:01Z",
+ "checkedAt": "2026-12-24T01:31:43Z",
  "dataChangedAt": "2026-12-23T20:54:01Z",
- "today": "2026-12-23",
+ "today": "2026-12-24",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 7.3,
-   "lastSuccess": "2026-12-23T20:54:01Z"
+   "seconds": 27.1,
+   "lastSuccess": "2026-12-24T01:31:43Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.6,
-   "lastSuccess": "2026-12-23T20:54:01Z"
+   "seconds": 1.9,
+   "lastSuccess": "2026-12-24T01:31:43Z"
   },
   "mpob": {
    "name": "MPOB",
    "ok": true,
    "seconds": 1.5,
-   "lastSuccess": "2026-12-23T20:54:01Z"
+   "lastSuccess": "2026-12-24T01:31:43Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.6,
-   "lastSuccess": "2026-12-23T20:54:01Z"
+   "lastSuccess": "2026-12-24T01:31:43Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
    "seconds": 6.1,
-   "lastSuccess": "2026-12-23T20:54:01Z"
+   "lastSuccess": "2026-12-24T01:31:43Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
-   "ok": true,
+   "ok": false,
    "seconds": 19.3,
+   "error": "MAGyP : aucun bulletin lisible (2026-12-24 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=24%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "failingSince": "2026-12-24T01:31:43Z",
    "lastSuccess": "2026-12-23T20:54:01Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-24 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=24%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 291,
    "last": "2026-12-22",
    "lastValue": 1143
   },
   "arSoyMeal": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-24 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=24%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 291,
    "last": "2026-12-22",
    "lastValue": 382
   },
   "arSoySeed": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-24 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=24%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 291,
    "last": "2026-12-22",
    "lastValue": 478
   },
   "arSunOil": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-24 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=24%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 292,
    "last": "2026-12-22",
    "lastValue": 1222
   },
   "arSunMeal": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-24 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=24%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 305,
    "last": "2026-12-22",
    "lastValue": 191
   },
   "arSunSeed": {
    "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-24 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=24%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 305,
    "last": "2026-12-22",
    "lastValue": 542
@@ -153,29 +131,8 @@
   "ulsdNy": {
    "source": "fred",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-16",
-     3.288
-    ],
-    [
-     "2026-12-17",
-     3.319
-    ],
-    [
-     "2026-12-18",
-     3.319
-    ],
-    [
-     "2026-12-21",
-     3.334
-    ],
-    [
-     "2026-12-22",
-     3.388
-    ]
-   ],
-   "addedCount": 5,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
