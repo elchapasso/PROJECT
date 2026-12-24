@@ -1,8 +1,58 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-24T11:54:13Z",
-  "collectedAt": "2026-12-24T11:54:13Z",
+  "checkedAt": "2026-12-24T19:12:41Z",
+  "collectedAt": "2026-12-24T19:12:41Z",
   "articles": [
+    {
+      "title": "Diesel Prices Dip Below $5 for First Time in Months",
+      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+      "publishedAt": "2026-12-24T19:07:31Z",
+      "source": "The New York Times",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z",
+      "publishedAt": "2026-12-24T16:33:27Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8",
+      "publishedAt": "2026-12-24T15:55:51Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+      "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+      "publishedAt": "2026-12-24T13:14:33Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Malaysian palm oil prices continue to rise on firm export demand",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSmZ4RE94RFZ6Rld5czVWQUxIMThlQWxnRFp3RThxRzF1cU9EclhYRVFBaUF0emlMa2IzcEJfa1BsVWdlVm9IU01YVGxjVzVnLUZaLVFSdHROamJZV19DbVFfamtzUWRBbWlEdWt0QjRaeGY2MU9sYldHc1hJdklhUnRaZzFrb0Q1OFNpMGtad3YwMy1jMUtmay1hSU42N2piVGc",
+      "publishedAt": "2026-12-24T12:35:53Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
     {
       "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw",
@@ -14,22 +64,12 @@
       "via": "google"
     },
     {
-      "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z",
-      "publishedAt": "2026-12-24T10:29:30Z",
+      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWh6WUc0YzFZOERlTktPVXQwWTFwelJZdXcxTGwyLXgxRzBrNUxwanZuekZMazNoZ1JLZ09UQ3NnYTNnR1B3X1JUQkctMTVGMmpYMEV2by1OMnN0aHRYZkJqUHVNanRrOFJFcXB1NWhWbmFaVFRrVnk4SGpQRG1iS2ZmWmN0QU0xRkVKV3Uyby1xcnFibmtvUkRvWkZuSFI0dUN5VGFjZldLZEgzemc",
+      "publishedAt": "2026-12-24T10:07:48Z",
       "source": "Reuters",
       "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8",
-      "publishedAt": "2026-12-24T06:36:00Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
+        "energy"
       ],
       "via": "google"
     },
@@ -54,11 +94,12 @@
       "via": "google"
     },
     {
-      "title": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path",
+      "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
       "publishedAt": "2026-12-24T00:06:52Z",
       "source": "Bloomberg",
       "topics": [
+        "energy",
         "fx"
       ],
       "via": "rss"
@@ -342,6 +383,16 @@
       "source": "Reuters",
       "topics": [
         "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Transnet’s First-Half Loss Widens on Power, Diesel Costs",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM05obW1NQm4wZjBRY0RDTmJzeHRpOV9DSDF6V0h6bExBNEp4aEdLSGYySU9oRjdJbHVHZEJDR1JMaFhYQ21neGtWeHFCUVg1cDVKSGp5ZW9PT0Z5d0xPWEcyNUQ3Y21KQnRIUlQ4OXh0VHRYMTZLSFBWMkt6dWE4S243VjdwSjdtbEh5YnZGZS1sSE5RaUJXdW5oeGs4STB4ejI1MHFESWEwU0l3YmpJUG13",
+      "publishedAt": "2026-12-22T16:50:47Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
       ],
       "via": "google"
     },
@@ -1030,16 +1081,6 @@
       "via": "google"
     },
     {
-      "title": "India's ethanol makers urge duty-free corn imports and rice export curbs",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFNLNUY5dGVJNzU4Tm44Nkw2bmZ3bDRGdlByd0xrRl91MXQ5U3lKaF9oYWpEUGtVMC1IbjNMNDZWLUMzY3g3LWFldGlFdHZ1bE8tWjlEWEhpeUpCc0ZUcW45UVN1ZEF6S00xeEpkbXh1M1phNm5KSmxYcFBpYjJ5R2M1aHNRQlQ4UmJYNTdZaVIwOEUtNFhqaUxtZm96dl9UYjN1X2kxT1BGeDZheUY1SWFrYmVLZw",
-      "publishedAt": "2026-12-18T08:29:20Z",
-      "source": "Reuters",
-      "topics": [
-        "biofuels"
-      ],
-      "via": "google"
-    },
-    {
       "title": "New podcast episode explores how the Age of Electricity, the Hormuz crisis and AI are affecting energy jobs",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlVmTUdPTktYQTFWVEYtX2RFVXhwaGNDVkhrNTNqSnhERUVJRkpLOEtTc0x3dngycDVNQ0lIUlp1OU9SNEgtWW1zMVJFLWxKcnBZX2wzVXo0a2JfdUU1blJockQ2WGJTX2xONXgzbHNyUFU2aFcyVVg5TmRmMkFZQlhsekZrbDc4R21tTm9pNndFYkRMWDBfMmUwdnNqR19TaWlLLXJ6clB3R1ZubVVYVVltTXhTeFJZUUkxdkR3VGNYTURFTlpOWW94WQ",
       "publishedAt": "2026-12-18T07:00:00Z",
@@ -1084,16 +1125,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3VxWVE2OFFacWVjNGN4NWZRYUpYM01oWXMyU1psQ0RRSWIwM1h1Q2xibGJYU1VhQWVQUE13VXJKcHB3R3Z5MEtkTjhyanFQNm1ZU25oSVRHUTdzRG01REQ3MjM1eVM1WTFxdGtqSTZIZEFkYk0yalpFOFRMMm5ha2RMbHNiWmxhaFFiS2MyaFBpYWd5d3AxT3l0NnVEZ0dRaVA4UHVXcDF4S0trTEE",
       "publishedAt": "2026-12-17T22:46:28Z",
       "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw",
-      "publishedAt": "2026-12-17T21:50:18Z",
-      "source": "Bloomberg",
       "topics": [
         "shipping"
       ],
@@ -1525,16 +1556,6 @@
       "via": "rss"
     },
     {
-      "title": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
-      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
-      "publishedAt": "2026-12-13T16:07:20Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Indonesia’s palm oil exports could decline by 20% in 2026/27",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczdHWXN0dlBiUkk0VnVxVUZYT3BVaEpDeTZvekVfVWVYOW5iOW9GZ2pvNEdYWmFBb0lvU2FjZ1Z0Z2VPZGtlUjk5U1BjZXpYcVZ6c3BfUHhKWV9lanA5WHVEaEZMY3A0ZF9uNjd5TjlEcFZEa25YV0J1a0J1M01hLVRYZFg0NUFORHZfUy1vbXFMZkJmdWRDcURn",
       "publishedAt": "2026-12-12T08:00:00Z",
@@ -1825,16 +1846,6 @@
       "via": "rss"
     },
     {
-      "title": "FOB St. Petersburg is becoming the new export basis for Russian sunflower oil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHhzOC1KSG9YVmExYzI4anZpVk5FNXFha0RJOWo5T1BGWWdSd1BSdExDSlE3Q2FRSHRDWW01SjU3WnRuTjV1d2Q0cTdpOUVTWXQxZHowQlR6VV9fbFE5R3NfM0UyX1ZMbk82SVV5VFc3alRZZGJhb0JXbkFiemZ6c1I0d1FDbVlFRHJZZWVfMVBQYnVNWWpWcjdpWlRyRF94UmdPU0dweFJxQkRCYzhJYkdn",
-      "publishedAt": "2026-12-07T05:32:42Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0bTRxaEJBZmplMFAxZGVLdW4wclF1WUpJSkxtVzdhajBXbkoyMkh3eFVoZE1FQVdmZG5VNzU4bXg2WFVkRElXVTRRWDdLYS1Na3lTVU4yZTRFWmV5SUFFa0NDN3g2ajV0NEtfdA",
       "publishedAt": "2026-12-06T21:51:50Z",
@@ -1945,7 +1956,7 @@
       "via": "google"
     },
     {
-      "title": "Palm Oil Retreats from 3-Week High",
+      "title": "Palm Oil Retreats from Recent Rally",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44WnhyeURMd0wtdWlTbUExOE5NTHhBeGdScnA4MHRNTTZvS2JyMHZMT2JuQVdab3RpajgtaWM1b2x3aXd3MEhxT3dKQTQxQWJ1aC1ydGEzdU1ydDQxbUs4ZERNWHNaYkEyLTY4",
       "publishedAt": "2026-12-03T04:04:03Z",
       "source": "Trading Economics",
@@ -2214,26 +2225,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "publishedAt": "2026-11-24T19:00:00Z",
-      "source": "Fed",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Trump Administration Imposes Sanctions on Megaspeed, Singaporean Firm at Center of Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/11/23/business/trump-administration-megaspeed-trade-blacklist-nvidia.html",
-      "publishedAt": "2026-11-24T14:17:40Z",
-      "source": "The New York Times",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2329,7 +2320,7 @@
       "channels": [
         "rss"
       ],
-      "articles": 3
+      "articles": 2
     },
     {
       "name": "Federal Register · EPA",
