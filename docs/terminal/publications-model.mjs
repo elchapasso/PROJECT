@@ -1,7 +1,7 @@
 // Rapports & publications : fiche de chaque rapport suivi (dernière publication, chiffres clés, prochaines dates).
 // Les dates viennent du calendrier (calendar-feed.json · reports) ; les dernières publications et les chiffres clés
 // du même flux (calendar-feed.json · latest), actualisé par GitHub Actions.
-import {reportCatalog} from './calendar-model.mjs?v=20261114-calendrier';
+import {reportCatalog} from './calendar-model.mjs?v=20261225b';
 
 const ESMIS='https://esmis.nal.usda.gov/publication/';
 export const publicationGroups={all:'Tous',us:'États-Unis',sam:'Amérique du Sud',asia:'Asie',macro:'Devises'};
@@ -22,9 +22,8 @@ export const publicationCards=[
   {kind:'fas-oilseeds',group:'us',frequency:'Mensuel, avec le WASDE',page:'https://www.fas.usda.gov/data/oilseeds-world-markets-and-trade',archive:ESMIS+'oilseeds-world-markets-and-trade'},
   {kind:'conab',group:'sam',frequency:'Mensuel',page:'https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos',archive:'https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos'},
   {kind:'conab-progress',group:'sam',frequency:'Hebdomadaire (lundi)',page:'https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra',archive:'https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra'},
-  {kind:'anec',group:'sam',frequency:'Hebdomadaire',page:'https://anec.com.br/',archive:'https://anec.com.br/'},
   {kind:'bcba',group:'sam',frequency:'Hebdomadaire (jeudi)',page:'https://www.bolsadecereales.com/estimaciones-informes',archive:'https://www.bolsadecereales.com/estimaciones-informes'},
-  {kind:'mpob',group:'asia',frequency:'Mensuel (vers le 10)',page:'https://bepi.mpob.gov.my/',archive:'https://bepi.mpob.gov.my/'},
+  {kind:'mpob',group:'asia',frequency:'Mensuel (vers le 10)',page:'https://mpob.gov.my/',archive:'https://mpob.gov.my/'},
   {kind:'sea',group:'asia',frequency:'Mensuel (vers le milieu du mois)',page:'https://seaofindia.com/category/statistical-update/import-of-vegetable-oil/',archive:'https://seaofindia.com/category/statistical-update/import-of-vegetable-oil/'},
   {kind:'forex',group:'macro',frequency:'Annonces de la semaine',page:'https://www.forexfactory.com/calendar',archive:'https://www.forexfactory.com/calendar'},
 ];

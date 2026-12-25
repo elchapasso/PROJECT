@@ -13,6 +13,8 @@ const FIELDS={
 };
 const NULLABLE=new Set(['canola']);
 const WB_BOUNDS={'wb-sbo':[300,4000],'wb-palm':[300,3000],'wb-pko':[300,5000],'wb-soy':[150,1200],'wb-sm':[120,1000],brent:[20,250],wti:[20,250]};
+// Prix FOB officiels argentins (USD/t) repris d’une republication quand le serveur du ministère ne répond pas.
+const AR_FOB={arSoyOil:[400,3000],arSunOil:[400,3500],arSoyMeal:[120,900],arSoySeed:[180,1000],arSunMeal:[60,700],arSunSeed:[200,1400]};
 const inside=(v,[min,max])=>Number.isFinite(v)&&v>=min&&v<=max;
 
 export function checkFundamentals(feed,{today}={}){
@@ -50,6 +52,11 @@ export function checkFundamentals(feed,{today}={}){
     if(!row?.route||!row?.product||!row?.source||!row?.basis)errors.push(where+' : route, produit, base et source obligatoires');
     if(!inside(row?.low,[300,3500])||!inside(row?.high,[300,3500])||row.high<row.low)errors.push(where+' : prix invalide');
   }
+  for(const row of feed.arFob??[]){
+    const where='arFob '+(row?.series??'?')+' '+(row?.date??'?');
+    common(row,where,row?.date);
+    if(!AR_FOB[row?.series]||!inside(row.value,AR_FOB[row.series]))errors.push(where+' : série inconnue ou prix hors bornes');
+  }
   return errors;
 }
 export const latestFundamentals=(feeds,options)=>feeds.filter(feed=>feed&&!checkFundamentals(feed,options).length)
@@ -67,7 +74,12 @@ function setYear(list,month,value){
   entry.volumes[Number(m)-1]=value;
 }
 // Complète sur place les séries déjà chargées par le site. Sans effet si la même version est appliquée deux fois.
-export function applyFundamentals(feed,{mpobHistory,seaHistory,nopaHistory,chinaSoybeanImports,biofuelNativeSeries,biofuelSeries,seedPrices}){
+export function applyFundamentals(feed,{mpobHistory,seaHistory,nopaHistory,chinaSoybeanImports,biofuelNativeSeries,biofuelSeries,seedPrices,spreadPrices,liveRows}){
+  // Secours : seulement aux dates que la source officielle n’a pas fournies.
+  for(const r of feed.arFob??[])for(const target of [spreadPrices,liveRows]){
+    const rows=target?.[r.series];
+    if(rows&&!rows.some(row=>row[0]===r.date))upsert(rows,[r.date,r.value,r.url]);
+  }
   for(const r of feed.mpob??[])upsert(mpobHistory,[r.month,r.stocks,r.production,r.exports]);
   for(const r of feed.india??[])upsert(seaHistory,[r.month,r.palm,r.sun,r.soy]);
   for(const r of feed.nopa??[])nopaHistory.set(r.month,{crush:r.crushMbu*BU_TO_MT,stocks:r.stocksMlb*LB_TO_MT,source:[r.source,r.url]});

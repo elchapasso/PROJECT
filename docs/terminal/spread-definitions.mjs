@@ -3,7 +3,7 @@ import {
   BEAN_LB_PER_BUSHEL,PERCENT_SCALE,LITRES_PER_CUBIC_METRE,MEAL_LB_PER_BUSHEL,OIL_LB_PER_BUSHEL,LB_PER_SHORT_TON,MEAL_SHORT_TON_PER_BUSHEL,OIL_DOLLARS_PER_BUSHEL,
   MEAL_CENTS_PER_BUSHEL,D4_PER_GALLON,GASOIL_KG_PER_LITRE,SOYOIL_KG_PER_LITRE,KG_PER_TONNE,
   HIP_CONVERSION_USD_PER_TONNE,HIP_BIODIESEL_KG_PER_CUBIC_METRE,
-} from './spread-model.mjs?v=20261113-marges';
+} from './spread-model.mjs?v=20261225b';
 
 const decimal=n=>String(n).replace('.',',');
 const tv='https://www.tradingview.com/symbols/';
@@ -15,7 +15,6 @@ const commission='https://agridata.ec.europa.eu/extensions/DashboardCereals/Oils
 const cmeHistory='https://www.cmegroup.com/market-data/cme-group-continuous-price-series.html';
 const investing='https://www.investing.com/commodities/';
 const fred='https://fred.stlouisfed.org/series/';
-const mpob='https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y';
 const eia=(code,description)=>({source:'EIA (via FRED)',url:fred+code,unit:'USD/gal',description});
 const imf=(code,description)=>({source:'FMI (via FRED)',url:fred+code,unit:'USD/t',description});
 const future=(source,symbol,unit,description,history,official=cmeHistory)=>({
@@ -54,8 +53,6 @@ export const spreadLegs={
     description:'Huile de palme brute FOB Belawan, Indonésie · cotations du tableau public IPOSS, relevées chaque jour.'},
   myPalmFob:{source:'IPOSS Data',url:'https://data.iposs.co.id/en/data/fob-price-cpo-cpko',unit:'USD/t',
     description:'Huile de palme brute FOB Port Klang, Malaisie · cotations du tableau public IPOSS, relevées chaque jour.'},
-  mpobCpo:{source:'MPOB · Malaysian Palm Oil Board',url:mpob,unit:'MYR/t',observationUrl:date=>mpob+'&tahun='+date.slice(0,4),
-    description:'Huile de palme brute, Malaisie · prix livré localement, moyenne quotidienne pondérée.'},
   ulsdNy:eia('DDFUELNYH','Gazole ULSD n° 2 · prix spot quotidien à New York Harbor.'),
   ulsdNyMonth:eia('MDFUELNYH','Gazole ULSD n° 2 · moyenne mensuelle du prix spot à New York Harbor.'),
   imfSoyOil:imf('PSOILUSDM','Huile de soja · prix de référence mondial du FMI (PSOIL), moyenne mensuelle.'),

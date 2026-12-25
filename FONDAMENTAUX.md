@@ -11,6 +11,9 @@
 | `eia` | EIA | fin de mois | `soybean`, `canola` en millions de livres (`null` si non publié) |
 | `worldBank` | Banque mondiale, Pink Sheet | début de mois | `values` par série : `wb-sbo`, `wb-palm`, `wb-pko`, `wb-soy`, `wb-sm`, `brent`, `wti` |
 | `fob` | Presse spécialisée | en continu | dernière cotation publique par route (`ukr`, `rus`, `bgr`, `col`) : `product`, `date`, `low`, `high`, `basis` |
+| `arFob` | Prix FOB officiels argentins repris par [PampaIA](https://pampaia.ar/en/agrodata/fob-prices/all) | jours ouvrés, seulement si le serveur du ministère ne répond pas | `series`, `date`, `value` en USD/t |
+
+Positions suivies par `arFob` : `arSoyOil` 15071000100Q, `arSunOil` 15121110310E, `arSoyMeal` 23040010100B, `arSoySeed` 12019000190C, `arSunSeed` 12060090910Y, `arSunMeal` 23063010310V. Relever la position exacte, jamais une autre. Une date déjà fournie par la source officielle n’est pas remplacée.
 
 Règles :
 

@@ -5,7 +5,7 @@ Chaque lecteur renvoie un dictionnaire {date, title, url, documents, figures} :
 - documents : [{label, url}] vers les fichiers officiels (PDF, texte, tableur) ;
 - figures : [{label, value, unit, previous?, previousLabel?, note?}] ; valeurs dans l’unité de la source.
 Les rapports USDA sont lus sur ESMIS (bibliothèque nationale d’agriculture), les ventes à l’exportation sur l’API
-ouverte de la FAS, les inspections sur USDA Market News, la CONAB sur son tableur de résultats, SEA et ANEC sur leurs sites.
+ouverte de la FAS, les inspections sur USDA Market News, la CONAB sur son tableur de résultats, SEA sur son site.
 """
 from __future__ import annotations
 
@@ -339,13 +339,6 @@ def sea_latest(feed: str, post: str) -> dict:
                 "documents": [{"label": "Circulaire (PDF)", "url": other[1]}] if other else [], "figures": []}
     released = date(int(pdf[4]), int(pdf[3]), int(pdf[2])).isoformat()
     return {"date": released, "title": title, "url": link, "documents": [{"label": "Circulaire (PDF)", "url": pdf[1]}], "figures": []}
-
-
-# ---------- ANEC : dernier relevé hebdomadaire ----------
-def anec_document(release: dict) -> dict:
-    """Fiche du dernier relevé ANEC, à partir de calendar_lib.anec_fetch (bibliothèque « Estatísticas »)."""
-    return {"date": release["date"].isoformat(), "title": f"Semaine {release['week']}/{release['year']}", "url": release["url"],
-            "documents": [{"label": "Relevé (PDF)", "url": release["pdf"]}] if release["pdf"] else [], "figures": []}
 
 
 # ---------- CFTC : positions des fonds (rapport désagrégé, futures seuls) ----------

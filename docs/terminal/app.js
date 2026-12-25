@@ -1,6 +1,6 @@
 
-import {AS_OF,labels,products,origins,groups,sources,seedEvents,seedCalendar,seedBalances,seedPrices,metrics,periodTypes,pairs,scoreWeights} from './data.js?v=20261225';
-import {emptyStore,byDate,unique,eventKey,balanceKey,quoteKey,pct,addDays,monthShift,stamp,allows,sentiment,align,corrReturns,balancesWithRatios,safeURL,validEvent,validBalance,validQuote,validCalendar,parseStore,previousPeriod,referenceDate} from './model.js?v=20261225';
+import {AS_OF,labels,products,origins,groups,sources,seedEvents,seedCalendar,seedBalances,seedPrices,metrics,periodTypes,pairs,scoreWeights} from './data.js?v=20261225b';
+import {emptyStore,byDate,unique,eventKey,balanceKey,quoteKey,pct,addDays,monthShift,stamp,allows,sentiment,align,corrReturns,balancesWithRatios,safeURL,validEvent,validBalance,validQuote,validCalendar,parseStore,previousPeriod,referenceDate} from './model.js?v=20261225b';
 import {mpobHistory,mpobHistorySources,seaHistory,seaHistorySources} from './palm-history.js?v=20261110-mpob';
 import {gapkiFeed as bundledGapkiFeed} from './gapki-data.mjs?v=20261225';
 import {validateGapkiFeed,gapkiFeedRank,gapkiRows,gapkiLabels,gapkiPublished,gapkiMissingMonths,gapkiYearToDate} from './gapki-model.mjs?v=20261117-gapki';
@@ -15,26 +15,26 @@ import {argentinaSoyHistory} from './argentina-soy-history.js?v=20261109-argenti
 import {abioveAnnualUpdate,abioveProjectionStart,abioveSampleStart,brazilSoyHistory} from './brazil-soy-history.js?v=20261110-abiove';
 import {sunflowerHistory,sunflowerSources} from './sunflower-history.js?v=20261112-uga';
 
-import {GASOIL_KG_PER_LITRE,spreadLegPoints} from './spread-model.mjs?v=20261113-marges';
-import {eurUsdSource,spreadLegs} from './spread-definitions.mjs?v=20261113-marges';
-import {spreadPrices,priceFeed} from './spread-live.mjs?v=20261113-marges';
-import {importance,topStories,sentimentSeries,priceReaction,marketReading,oilUsdSeries,sparkline} from './news-insights.mjs?v=20261225';
-import {sourceAlerts} from './price-feed.mjs?v=20261113-futures';
-import {focusSpreads,focusRows,focusStats,focusWindow,focusAverage,focusInputs,checkFocusParams} from './spread-focus.mjs?v=20261113-marges';
-import {focusMargins} from './margin-focus.mjs?v=20261225';
+import {GASOIL_KG_PER_LITRE,spreadLegPoints} from './spread-model.mjs?v=20261225b';
+import {eurUsdSource,spreadLegs} from './spread-definitions.mjs?v=20261225b';
+import {spreadPrices,priceFeed} from './spread-live.mjs?v=20261225b';
+import {importance,topStories,sentimentSeries,priceReaction,marketReading,oilUsdSeries,sparkline} from './news-insights.mjs?v=20261225b';
+import {sourceAlerts} from './price-feed.mjs?v=20261225b';
+import {focusSpreads,focusRows,focusStats,focusWindow,focusAverage,focusInputs,checkFocusParams} from './spread-focus.mjs?v=20261225b';
+import {focusMargins} from './margin-focus.mjs?v=20261225b';
 
 import {renderBalanceView,bindBalanceView} from './balance-view.mjs?v=20261225';
 import {renderCbotArgView,bindCbotArgView} from './cbot-arg-view.mjs?v=20261112-simulateur';
 import {renderCotView,bindCotView,cotCalendarEntries} from './cot-view.mjs?v=20261112-cot';
-import {feedEntries,toCasablanca,dateStatusLabels,FOREX_CALENDAR_URL,casablanca} from './calendar-model.mjs?v=20261114-calendrier';
-import {publicationCards,publicationGroups,cardSpec,nextDates,latestFor,figureDigits} from './publications-model.mjs?v=20261114-publications';
+import {feedEntries,toCasablanca,dateStatusLabels,FOREX_CALENDAR_URL,casablanca} from './calendar-model.mjs?v=20261225b';
+import {publicationCards,publicationGroups,cardSpec,nextDates,latestFor,figureDigits} from './publications-model.mjs?v=20261225b';
 
 import {renderEnergyNews,bindEnergyNews,refreshEnergyNews} from './energy-news-view.mjs?v=20261225';
 import {renderFreight,bindFreight,refreshFreight} from './freight-view.mjs?v=20261225';
-import {renderLandedCost,bindLandedCost} from './landed-cost-view.mjs?v=20261225';
-import {validRows,bopoRows,buildTicks,applyLiveQuotes} from './live-quotes.mjs?v=20261225';
-import {latestFundamentals,applyFundamentals} from './fundamentals-model.mjs?v=20261225';
-import {renderMacroFed,renderMacroBce,renderMacroFx,bindMacro,refreshMacro} from './macro-view.mjs?v=20261206-macro';
+import {renderLandedCost,bindLandedCost} from './landed-cost-view.mjs?v=20261225b';
+import {validRows,bopoRows,buildTicks,applyLiveQuotes} from './live-quotes.mjs?v=20261225b';
+import {latestFundamentals,applyFundamentals} from './fundamentals-model.mjs?v=20261225b';
+import {renderMacroFed,renderMacroBce,renderMacroFx,bindMacro,refreshMacro} from './macro-view.mjs?v=20261225b';
 
 const root=document.querySelector('#terminal');
 const dateFormat=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
@@ -145,6 +145,14 @@ function series(id,filter=state.filters){
   }).sort(([a],[b])=>a.localeCompare(b)):[];
   return {...base,values:Object.fromEntries(points.map(([k,v])=>[k,v.value])),points:Object.fromEntries(points)};
 }
+// Une série sans observation, ou dont la dernière est trop ancienne pour son rythme, n’est plus proposée à la lecture.
+const seriesAlive=id=>{
+  const last=Object.keys(series(id,{}).values).at(-1);
+  if(!last)return false;
+  const limit={day:12,week:21,month:100}[seedPrices[id].grain]??100;
+  const date=seedPrices[id].grain==='month'?addDays(monthShift(last,1)+'-01',-1):last;
+  return date>=addDays(calendarToday(),-limit);
+};
 const linesFrom=(ids)=>ids.map((id,i)=>{const s=series(id);return {label:s.name,color:colors[i%colors.length],points:Object.entries(s.points).map(([date,point])=>({...point,date}))};});
 const colors=['var(--series-1)','var(--series-2)','var(--series-3)','var(--series-4)','var(--series-5)','var(--series-6)','var(--series-7)'];
 const yearMonths=Array.from({length:12},(_,i)=>String(i+1).padStart(2,'0'));
@@ -1104,7 +1112,7 @@ function renderComplex(key){
   const events=matches(eventsFor(filter));
   const rows=matches(balancesFor(filter));
   const last=unique(rows.sort((a,b)=>a.date.localeCompare(b.date)||a.period.localeCompare(b.period)),r=>[r.origin,r.product,r.metric,r.periodType,r.variant].join('|')).sort(byDate);
-  const marketSeries=Object.keys(seedPrices).filter(id=>{
+  const marketSeries=Object.keys(seedPrices).filter(seriesAlive).filter(id=>{
     const s=seedPrices[id];return group.products.includes(s.product)&&(!origin||s.origin===origin)&&(!product||s.product===product);
   });
   const selectedOrigin=origin?origins[origin]:'Toutes les origines';
@@ -1160,7 +1168,7 @@ const grainNames={day:'Quotidien',week:'Hebdomadaire',month:'Mensuel'};
 const spreadLegName=id=>spreadLegs[id].fx?spreadLegs[id].unit:spreadLegs[id].description.split(' · ')[0];
 // Noms courts des composantes (boutons) et rôle stable d’une variante à l’autre : le change garde le rôle « fx »,
 // les autres prix gardent leur rang (huile puis palme, graines puis tourteau puis huile…).
-const componentNames={arSoyOil:'Huile de soja',zl:'Huile de soja',zlM:'Huile de soja',idPalmFob:'Huile de palme',myPalmFob:'Huile de palme',mpobCpo:'Huile de palme',
+const componentNames={arSoyOil:'Huile de soja',zl:'Huile de soja',zlM:'Huile de soja',idPalmFob:'Huile de palme',myPalmFob:'Huile de palme',
   fcpo:'Huile de palme',fcpoUsdM:'Huile de palme',ho:'Gazole ULSD',hoM:'Gazole ULSD',ulsdNy:'Gazole ULSD',gasoil:'Gasoil',gasoilM:'Gasoil',
   zs:'Graines de soja',zsM:'Graines de soja',arSoySeed:'Graines de soja',zm:'Tourteau de soja',zmM:'Tourteau de soja',arSoyMeal:'Tourteau de soja',
   arSunSeed:'Graines de tournesol',arSunMeal:'Tourteau de tournesol',arSunOil:'Huile de tournesol'};
@@ -1305,8 +1313,8 @@ function renderPairs(){
   const corr=corrReturns(rows), spread=last&&common?last.a-last.b:null;
   const deltaSpread=prior&&common?spread-(prior.a-prior.b):null;
   const mode=state.crossMode==='spread'&&common?'spread':'index';
-  const priceDict=Object.fromEntries(Object.entries(seedPrices).map(([k,s])=>[k,s.name]));
-  const seriesOptions=Object.fromEntries(pairs.flatMap((p,i)=>p.slice(0,2).every(id=>Object.keys(series(id,{}).values).length>1)&&seedPrices[p[0]].grain===seedPrices[p[1]].grain?[[String(i),pairLabel(p)]]:[]));
+  const priceDict=Object.fromEntries(Object.entries(seedPrices).filter(([k])=>seriesAlive(k)).map(([k,s])=>[k,s.name]));
+  const seriesOptions=Object.fromEntries(pairs.flatMap((p,i)=>p.slice(0,2).every(id=>seriesAlive(id)&&Object.keys(series(id,{}).values).length>1)&&seedPrices[p[0]].grain===seedPrices[p[1]].grain?[[String(i),pairLabel(p)]]:[]));
   seriesOptions.custom='Paire personnalisée';
   const changes=mode==='spread'?[{label:a.name+' moins '+b.name,color:colors[0],points:rows.map(r=>({date:r.date,value:r.a-r.b}))}]:[
     {label:a.name,color:colors[0],points:rows.map(r=>({date:r.date,value:100*r.a/first.a}))},
@@ -1336,7 +1344,7 @@ const priceSeriesNames={
   fcpo:'Huile de palme · Bursa FCPO',gasoil:'Low Sulphur Gasoil · ICE',
   arSoyOil:'Huile de soja · FOB Argentine',arSoyMeal:'Tourteau de soja · FOB Argentine',arSoySeed:'Graines de soja · FOB Argentine',
   arSunOil:'Huile de tournesol · FOB Argentine',arSunMeal:'Pellets de tournesol · FOB Argentine',arSunSeed:'Graines de tournesol · FOB Argentine',
-  idPalmFob:'CPO · FOB Belawan (Indonésie)',myPalmFob:'CPO · FOB Port Klang (Malaisie)',mpobCpo:'CPO livré · Malaisie (MPOB)',
+  idPalmFob:'CPO · FOB Belawan (Indonésie)',myPalmFob:'CPO · FOB Port Klang (Malaisie)',
   eurUsd:'EUR/USD · BCE',eurMyr:'EUR/MYR · BCE',eurIdr:'EUR/IDR · BCE',ulsdNy:'ULSD New York · spot',ulsdNyMonth:'ULSD New York · moyenne mensuelle',
   imfSoyOil:'Huile de soja · FMI, mensuel',imfPalmOil:'Huile de palme · FMI, mensuel',b100:'B100 · Brésil (ANP)',d4:'RIN D4 · EPA',hip:'HIP biodiesel · Indonésie (ESDM)',
 };
@@ -1367,10 +1375,10 @@ function priceStatusPanel(){
     'Flux automatique indisponible : le site affiche les prix intégrés lors de la dernière publication.';
   const heldList=held.length?'<ul class="price-held">'+held.map(h=>'<li><b>'+e(priceSeriesNames[h.series]||h.series)+'</b> · '+e(formatDate(h.date))+' : <span class="num">'+e(priceValue(h.series,h.value))+'</span>'+
     (h.previous!=null?' contre <span class="num">'+e(priceValue(h.series,h.previous))+'</span> le '+e(formatDate(h.previousDate)):'')+'. Écart inhabituel : la valeur sera publiée dès que la cotation suivante confirmera ce niveau.</li>').join('')+'</ul>':'';
-  const alertList=alerts.length?'<ul class="price-held">'+alerts.map(a=>'<li><b>'+e(a.name)+'</b> · '+(a.long?'en échec depuis le '+e(stampFormat.format(new Date(a.failingSince))):'indisponible lors de la dernière vérification')+'. Les prix déjà publiés restent affichés.</li>').join('')+'</ul>':'';
+  const alertList=alerts.length?'<ul class="price-held">'+alerts.map(a=>'<li><b>'+e(a.name)+'</b> · '+(a.long?'en échec depuis le '+e(stampFormat.format(new Date(a.failingSince))):'indisponible lors de la dernière vérification')+(a.id==='magyp'?'. Les prix officiels sont repris de PampaIA en attendant.':'. Les prix déjà publiés restent affichés.')+'</li>').join('')+'</ul>':'';
   return '<section class="panel price-status"><div class="spread-between"><div><h2>Actualisation automatique des prix</h2><p class="small">'+e(summary)+'</p></div>'+
     '<span class="badge '+(alerts.length||counts.error?'negative':counts.held?'mixed':'positive')+'"><span class="dot"></span>'+(live?'Flux automatique':'Copie intégrée')+'</span></div>'+heldList+alertList+
-    '<details><summary>État des séries</summary><p class="small">Trois vérifications par jour : 9 h 17 UTC (MPOB, IPOSS), 15 h 47 UTC (BCE) et 21 h 23 UTC (bulletins argentins, FRED, ANP). Chaque valeur est contrôlée : bornes de vraisemblance, cohérence avec l’historique et confirmation des écarts inhabituels. Les contrats à terme de Chicago, New York, Londres et Kuala Lumpur sont relevés une fois par jour sur TradingView, puis comparés à une somme de contrôle calculée par TradingView avant publication. Le D4 de l’EPA et le HIP indonésien restent saisis à la main.</p>'+
+    '<details><summary>État des séries</summary><p class="small">Trois vérifications par jour : 9 h 17 UTC (IPOSS), 15 h 47 UTC (BCE) et 21 h 23 UTC (bulletins argentins, FRED, ANP). Chaque valeur est contrôlée : bornes de vraisemblance, cohérence avec l’historique et confirmation des écarts inhabituels. Les contrats à terme de Chicago, New York, Londres et Kuala Lumpur sont relevés une fois par jour sur TradingView, puis comparés à une somme de contrôle calculée par TradingView avant publication. Le D4 de l’EPA et le HIP indonésien restent saisis à la main.</p>'+
     table(['Série','Dernière observation','État'],rows)+'</details></section>';
 }
 function renderCross(){
@@ -1391,10 +1399,10 @@ const readData=async url=>{
     return response.ok?await response.json():null;
   }catch{return null;}
 };
-const seriesTargets={mpobHistory,seaHistory,nopaHistory,chinaSoybeanImports,biofuelNativeSeries,biofuelSeries,seedPrices};
+const seriesTargets={spreadPrices,liveRows,mpobHistory,seaHistory,nopaHistory,chinaSoybeanImports,biofuelNativeSeries,biofuelSeries,seedPrices};
 async function refreshMarketData(){
   const [live,bundled,rates,energy]=await Promise.all([
-    readData(RAW_DATA+'news-live/docs/terminal/fundamentals-feed.json'),readData('./terminal/fundamentals-feed.json?v=20261225'),
+    readData(RAW_DATA+'news-live/docs/terminal/fundamentals-feed.json'),readData('./terminal/fundamentals-feed.json?v=20261225b'),
     readData(RAW_DATA+'futures-live/docs/terminal/live/rates-futures.json'),readData(RAW_DATA+'energy-news-live/docs/terminal/live/energy-news.json')]);
   const feed=latestFundamentals([live,bundled],{today:calendarToday()});
   const before=JSON.stringify([fundamentals?.updatedAt,['usdMad','eurMad','brent','wti'].map(id=>liveRows[id]?.at(-1))]);
@@ -1403,6 +1411,7 @@ async function refreshMarketData(){
     const valid=validRows(rows);
     if(valid.length)liveRows[id]=valid;
   }
+  liveRows.bopo=bopoRows(liveRows);
   applyLiveQuotes(seedPrices,liveRows,spreadLegs);
   const after=JSON.stringify([fundamentals?.updatedAt,['usdMad','eurMad','brent','wti'].map(id=>liveRows[id]?.at(-1))]);
   // Pas de nouveau rendu pendant une saisie ou une fenêtre ouverte.
@@ -1458,14 +1467,14 @@ function calendarCoverage(){
   return '<div class="notice calendar-coverage"><p><b>Actualisation automatique, toutes les deux heures.</b> Rapports agricoles : '+
     [['USDA WASDE','https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report'],
      ['USDA NASS','https://www.nass.usda.gov/Publications/Calendar/'],['USDA FAS','https://www.fas.usda.gov/programs/export-sales-reporting-program'],
-     ['NOPA','https://www.nopa.org/resources/nopa-monthly-crush-report/'],['MPOB','https://bepi.mpob.gov.my/'],
+     ['NOPA','https://www.nopa.org/resources/nopa-monthly-crush-report/'],['MPOB','https://mpob.gov.my/'],
      ['CONAB','https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos'],['SEA India','https://seaofindia.com/category/statistical-update/import-of-vegetable-oil/'],
-     ['ANEC','https://anec.com.br/'],['Bolsa de Cereales','https://www.bolsadecereales.com/estimaciones-informes'],['CFTC','https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm']]
+     ['Bolsa de Cereales','https://www.bolsadecereales.com/estimaciones-informes'],['CFTC','https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm']]
       .map(([name,url])=>link(url,name)).join(' · ')+'. '+
     link(FOREX_CALENDAR_URL,'Forex Factory')+' : annonces à impact fort et moyen sur l’USD, l’EUR et le CNY, semaine du '+e(week)+(outdated?' (dernière semaine disponible)':'')+'.</p>'+
     '<p>Heures à Casablanca. Un clic sur une publication ouvre sa page officielle ; « Détails » donne la lecture. '+
     'Date officielle : publiée par la source. Date selon la règle : tirée du rythme annoncé par la source (FAS le jeudi, MPOB le 10…). '+
-    'Date habituelle : publication sans calendrier officiel (SEA, ANEC, Bolsa de Cereales, inspections).'+e(checked)+'</p></div>';
+    'Date habituelle : publication sans calendrier officiel (SEA, Bolsa de Cereales, inspections).'+e(checked)+'</p></div>';
 }
 // Rapports & publications : une fiche par rapport, avec sa dernière publication, ses chiffres clés et ses prochaines dates.
 const pubNow=()=>{const p=casablanca(new Date().toISOString());return p.date+'T'+p.time;};
@@ -1613,7 +1622,7 @@ function dataHealth(){
   return [
     ['Actualités et synthèse du jour','Chaque matin, lundi à samedi',newsFeed.items[0]?.date??null,3,newsFeed.brief?'Synthèse du '+formatDate(newsFeed.brief.date):''],
     ['Contrats à terme (CBOT, FCPO, ICE, NYMEX)','Chaque matin, mardi à samedi',lastDate('zl','fcpo'),5,'Relevé TradingView contrôlé'],
-    ['FOB Argentine','Jours ouvrés argentins',lastDate('arSoyOil'),6,''],
+    ['FOB Argentine','Jours ouvrés argentins',lastDate('arSoyOil'),6,prices.some(a=>a.id==='magyp')?'Serveur officiel muet : prix officiels repris par PampaIA':''],
     ['FOB palme Indonésie et Malaisie','Jours ouvrés',lastDate('idPalmFob','myPalmFob'),6,''],
     ['Fixings BCE','Jours ouvrés',lastDate('eurUsd'),5,''],
     ['Dirham','Chaque matin, mardi à samedi',lastDate('usdMad'),5,'Cours de marché, pas le fixing Bank Al-Maghrib'],
@@ -1627,7 +1636,7 @@ function dataHealth(){
   ].map(row=>{
     const [,,date,limit]=row,age=date?Math.round((Date.parse(calendarToday())-Date.parse(date))/864e5):null;
     return {row,age,state:date===null?'loading':age<=limit?'ok':'late'};
-  }).concat(prices.map(a=>({row:[a.name,'Collecte automatique',a.lastSuccess?.slice(0,10)??null,0,'La source ne répond pas ; les prix déjà publiés restent affichés'],state:'failed'})));
+  }).concat(prices.filter(a=>a.id!=='magyp').map(a=>({row:[a.name,'Collecte automatique',a.lastSuccess?.slice(0,10)??null,0,'La source ne répond pas ; les prix déjà publiés restent affichés'],state:'failed'})));
 }
 function healthPanel(){
   const rows=dataHealth(),count=state=>rows.filter(r=>r.state===state).length;
@@ -1638,14 +1647,14 @@ function healthPanel(){
       e(name)+(detail?'<small>'+e(detail)+'</small>':''),e(rhythm),date?e(formatDate(date)):'—',badge(badges[state][1],badges[state][0])])));
 }
 function renderSources(){
-  const priceList=Object.keys(seedPrices).map(id=>{
+  const priceList=Object.keys(seedPrices).filter(seriesAlive).map(id=>{
     const s=series(id,{}),last=Object.keys(s.values).at(-1),source=s.points[last]?.source||s.source;
-    return [e(s.name)+'<small>'+e(s.definition)+'</small>',e(s.unit),last?valueCell(s.values[last],s.unit)+'<small>'+e(displayPeriod(last,s.grain))+'</small>':'Non disponible',link(s.points[last]?.url||s.url,source)];
+    return [e(s.name)+'<small>'+e(s.definition)+'</small>',e(s.unit),last?valueCell(s.values[last],s.unit,s.values[last]<20?4:2)+'<small>'+e(displayPeriod(last,s.grain))+'</small>':'Non disponible',link(s.points[last]?.url||s.url,source)];
   });
   return head('Configuration','Sources & données','Consultez les séries, les publications originales et le registre de saisie.')+
     '<div class="grid3">'+panel('<span class="eyebrow">Événements sourcés</span><b class="num">'+fullEvents().length+'</b><span class="muted">Publications et observations</span>','metric')+
     panel('<span class="eyebrow">Points fondamentaux</span><b class="num">'+fullBalances().length+'</b><span class="muted">Révisions comprises</span>','metric')+
-    panel('<span class="eyebrow">Séries de prix</span><b class="num">'+priceList.filter(p=>p[2]!=='Non disponible').length+' / '+priceList.length+'</b><span class="muted">Au moins une observation</span>','metric')+'</div>'+
+    panel('<span class="eyebrow">Séries de prix</span><b class="num">'+priceList.length+'</b><span class="muted">Toutes avec une donnée récente</span>','metric')+'</div>'+
     healthPanel()+
     section('Registre de données','Conservez une sauvegarde JSON pour retrouver vos ajouts sur un autre appareil.')+panel('<p class="analysis-text">Les ajouts, les données BCE synchronisées et les rapports archivés sont enregistrés dans ce navigateur. Le jeu initial comprend des données publiées ou des estimations identifiées. Les flux sous licence nécessitent une alimentation autorisée.</p><div class="toolbar">'+action('add',icon('plus')+' Ajouter une donnée','primary')+action('sync-fx',icon('refresh')+' Actualiser la BCE','ghost')+action('backup',icon('download')+' Sauvegarde JSON','ghost')+'<label class="button" for="import-data">Importer JSON</label><input class="sr" id="import-data" type="file" accept=".json,application/json"></div><p class="small">L’actualisation BCE récupère des taux de référence quotidiens pour EUR/USD, USD/BRL et USD/CNY.</p>')+
     section('Catalogue des séries','Prix physiques et cotations datées, avec leur unité d’origine')+panel(table(['Série','Unité','Dernière observation','Source'],priceList))+

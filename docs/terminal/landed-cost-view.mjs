@@ -1,6 +1,6 @@
 // Page « Prix rendu Casablanca » : compare les origines par huile, avec les FOB, le fret et le change du site.
 // Les prix et paramètres saisis restent dans ce navigateur.
-import {OILS,OFFERS,PARAMS,OLD_QUOTE_DAYS,landedDefaults,landedCost,rankOffers,readLandedStore,validPrice,priceLimits,ageDays} from './landed-cost-model.mjs?v=20261225';
+import {OILS,OFFERS,PARAMS,OLD_QUOTE_DAYS,landedDefaults,landedCost,rankOffers,readLandedStore,validPrice,priceLimits,ageDays} from './landed-cost-model.mjs?v=20261225b';
 import {loadFreight,landedFreight} from './freight-view.mjs?v=20261225';
 
 const STORE='olea-rendu-v1';

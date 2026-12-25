@@ -1,10 +1,10 @@
 """Calendrier des publications d’Oléa Terminal : lecture des calendriers officiels et règles de publication.
 
 Trois niveaux de date, repris par le site :
-- official : date publiée par la source (WASDE, NASS, NOPA, MPOB, CONAB, dernière publication ANEC) ;
+- official : date publiée par la source (WASDE, NASS, NOPA, CONAB) ;
 - rule : date tirée de la règle annoncée par la source (FAS : chaque jeudi 8 h 30 ET, reporté au vendredi
   après un jour férié ; MPOB : le 10 ; CONAB : progrès des récoltes chaque lundi à 19 h…) ;
-- usual : jour habituel d’une publication sans calendrier officiel (SEA, ANEC, Bolsa de Cereales, inspections).
+- usual : jour habituel d’une publication sans calendrier officiel (SEA, Bolsa de Cereales, inspections).
 Seule la bibliothèque standard est utilisée, sauf pypdf pour les calendriers PDF de NOPA et de la CONAB.
 """
 from __future__ import annotations
@@ -33,11 +33,10 @@ FOREX_XML = "https://nfs.faireconomy.media/ff_calendar_thisweek.xml"
 WASDE_URL = "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report"
 NASS_ROOT = "https://www.nass.usda.gov"
 NOPA_URL = "https://www.nopa.org/resources/nopa-monthly-crush-report/"
-MPOB_URL = "https://bepi.mpob.gov.my/"
+MPOB_URL = "https://mpob.gov.my/"
 CONAB_PDF = "https://www.gov.br/conab/pt-br/assuntos/imagens/calendario-de-safras-e-prohort-{year}.pdf"
 CONAB_GRAINS_URL = "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos"
 CONAB_PROGRESS_URL = "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra"
-ANEC_URL = "https://anec.com.br/estatisticas/"
 SEA_URL = "https://seaofindia.com/category/statistical-update/import-of-vegetable-oil/"
 EXPORT_SALES_URL = "https://www.fas.usda.gov/programs/export-sales-reporting-program"
 OILSEEDS_WMT_URL = "https://www.fas.usda.gov/data/oilseeds-world-markets-and-trade"
@@ -260,19 +259,6 @@ def nopa_pdf_url(html: str) -> str:
     return urljoin(NOPA_URL, unescape(match[1]))
 
 
-def mpob_next(html: str) -> tuple[date, date]:
-    """Encadré « Monthly Release of Malaysian Palm Oil Industry Performance (November 2026) Release Date: 10th December 2026 »."""
-    text = re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", html)))
-    match = re.search(r"Industry Performance \(\s*([A-Z][a-z]+)\s+(\d{4})\s*\)\s*Release Date:\s*(\d{1,2})\s*(?:st|nd|rd|th)?\s+([A-Z][a-z]+)\s+(\d{4})", text)
-    if not match:
-        raise ValueError("MPOB : date de publication introuvable")
-    period = datetime.strptime(f"1 {match[1]} {match[2]}", "%d %B %Y").date()
-    release = datetime.strptime(f"{match[3]} {match[4]} {match[5]}", "%d %B %Y").date()
-    if not 0 < (release - period).days < 75:
-        raise ValueError("MPOB : date de publication incohérente")
-    return release, period
-
-
 def conab_grain_dates(text: str) -> list[tuple[date, str]]:
     """Section GRÃOS du calendrier CONAB : « ANO-SAFRA 2026/27 · 2º 13/nov/2026 »."""
     start = text.find("GRÃOS")
@@ -291,72 +277,6 @@ def conab_grain_dates(text: str) -> list[tuple[date, str]]:
     if len(out) < 8:
         raise ValueError("CONAB : calendrier des grains incomplet")
     return out
-
-
-ANEC_ITEM = re.compile(r'href="((?:https?://(?:www\.)?anec\.com\.br)?/biblioteca/estatisticas-semana-(\d{1,2})-(\d{4})/?)"', re.I)
-ANEC_DATES = (
-    re.compile(r'(?:article:published_time|datePublished|dateCreated)["\'\s:=]+(?:content=)?["\']?(\d{4})-(\d{2})-(\d{2})'),
-    re.compile(r'<time[^>]*datetime=["\'](\d{4})-(\d{2})-(\d{2})'),
-)
-
-
-def anec_listing(html: str) -> tuple[str, int, int]:
-    """Dernier relevé hebdomadaire de la bibliothèque « Estatísticas » d’ANEC (site WordPress depuis novembre 2026).
-
-    Renvoie (adresse de la fiche, semaine, année) du relevé le plus récent.
-    """
-    items = {(int(year), int(week)): urljoin(ANEC_URL, url) for url, week, year in ANEC_ITEM.findall(html)}
-    if not items:
-        raise ValueError("ANEC : aucun relevé hebdomadaire dans la page Estatísticas")
-    (year, week), url = max(items.items())
-    return url, week, year
-
-
-def anec_release(html: str, url: str, week: int, year: int) -> dict:
-    """Date de mise en ligne et PDF d’une fiche « Estatísticas – Semana NN – AAAA ».
-
-    La date vient des métadonnées de la page, sinon de la date affichée (JJ.MM.AA ou JJ/MM/AAAA). Elle doit tomber
-    entre le lundi de la semaine couverte et 75 jours plus tard ; à défaut, la date habituelle (lundi + 17 jours) est retenue.
-    """
-    monday = date.fromisocalendar(year, week, 1)
-    plausible = lambda d: monday <= d <= monday + timedelta(days=75)
-    found = None
-    for pattern in ANEC_DATES:
-        for y, m, d in pattern.findall(html):
-            try:
-                candidate = date(int(y), int(m), int(d))
-            except ValueError:
-                continue
-            if plausible(candidate):
-                found = candidate
-                break
-        if found:
-            break
-    if not found:
-        text = re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I))
-        for d, m, y in re.findall(r"(?<![\d.])(\d{1,2})[./](\d{1,2})[./](\d{2}|\d{4})(?![\d.])", unescape(text)):
-            try:
-                candidate = date(int(y) + (2000 if len(y) == 2 else 0), int(m), int(d))
-            except ValueError:
-                continue
-            if plausible(candidate):
-                found = candidate
-                break
-    pdf = re.search(r'href="([^"]+\.pdf)"', html, flags=re.I)
-    return {"date": found or monday + timedelta(days=17), "estimated": not found, "url": url, "week": week, "year": year,
-            "pdf": urljoin(url, unescape(pdf[1])) if pdf else ""}
-
-
-def anec_fetch(fetch) -> dict:
-    """Lit la page Estatísticas puis la fiche du dernier relevé."""
-    url, week, year = anec_listing(fetch(ANEC_URL))
-    return anec_release(fetch(url), url, week, year)
-
-
-def anec_latest(release: dict) -> dict:
-    """Événement du calendrier pour le dernier relevé hebdomadaire des exportations ANEC."""
-    label = f"Semaine {release['week']}/{release['year']}" + (" · date estimée" if release["estimated"] else "")
-    return event("anec", release["date"], release["url"], "usual" if release["estimated"] else "official", None, label)
 
 
 # ---------- Forex Factory ----------
@@ -447,11 +367,3 @@ def rule_events(start: date, end: date, wasde: list[date], nopa: list[date], mpo
     for thursday in weekdays(start, end, 3):
         out.append(event("bcba", thursday, BCBA_URL, "usual"))
     return out
-
-
-def anec_next(latest: dict, today: date) -> list[dict]:
-    """Relevé ANEC suivant, attendu une semaine après le dernier (publication sans calendrier)."""
-    day = date.fromisoformat(latest["date"]) + timedelta(days=7)
-    while day < today:
-        day += timedelta(days=7)
-    return [event("anec", day, ANEC_URL, "usual")]

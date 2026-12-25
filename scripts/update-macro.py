@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import macro_lib as lib  # noqa: E402
 
 SCHEMA = 1
-SOURCE_NAMES = {"fred": "FRED · Réserve fédérale de Saint-Louis", "ecb": "Portail de données de la BCE", "bam": "Bank Al-Maghrib"}
+SOURCE_NAMES = {"fred": "FRED · Réserve fédérale de Saint-Louis", "ecb": "Portail de données de la BCE"}
 
 
 def load_json(path):
@@ -59,8 +59,7 @@ def main():
     prev_series = previous.get("series", {})
     keys = [k for k in lib.SERIES if not args.only or k in args.only.split(",")]
 
-    results, source_calls = {}, {"fred": [0, 0], "ecb": [0, 0], "bam": [0, 0]}
-    bam = None
+    results, source_calls = {}, {"fred": [0, 0], "ecb": [0, 0]}
     for key in keys:
         item = lib.SERIES[key]
         started = time.time()
@@ -68,19 +67,9 @@ def main():
             if item["source"] == "fred":
                 rows, used = lib.fetch_fred(key, today)
                 time.sleep(.4)
-            elif item["source"] == "ecb":
+            else:
                 rows, used = lib.fetch_ecb(key, today)
                 time.sleep(.3)
-            else:
-                if bam is None:
-                    try:
-                        bam = lib.fetch_bam()
-                    except lib.SourceError as error:
-                        bam = error
-                if isinstance(bam, Exception):
-                    raise bam
-                fetched = bam[item["ids"][0]]
-                rows, used = lib.merge_append(prev_series.get(key, {}).get("rows", []), fetched), item["ids"][0]
             if item["steps"]:
                 rows = lib.compress_steps(rows)
             errors = lib.check_rows(key, rows)
@@ -104,7 +93,7 @@ def main():
         else:
             rows, used = [], item["ids"][0]
         if rows:
-            series[key] = {"source": {"fred": "FRED", "ecb": "BCE", "bam": "Bank Al-Maghrib"}[item["source"]], "id": used,
+            series[key] = {"source": {"fred": "FRED", "ecb": "BCE"}[item["source"]], "id": used,
                            "label": item["label"], "unit": item["unit"], "freq": item["freq"], "url": lib.page_url(key, used), "rows": rows}
         entry = {"source": item["source"], "id": used, "count": len(rows), "last": rows[-1][0] if rows else None,
                  "lastValue": rows[-1][1] if rows else None}

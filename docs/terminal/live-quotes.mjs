@@ -31,11 +31,13 @@ export function buildTicks(rowsById,today){
 }
 
 const LINKS={brent:['EIA via FRED','https://fred.stlouisfed.org/series/DCOILBRENTEU'],wti:['EIA via FRED','https://fred.stlouisfed.org/series/DCOILWTICO'],
+  eurUsd:['BCE','https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html'],
   usdMad:['TradingView · FX_IDC','https://www.tradingview.com/symbols/USDMAD/']};
+const NOTES={usdMad:'Cours de marché relevé chaque matin, hors fixing de Bank Al-Maghrib.',eurUsd:'Cours de référence quotidien de la BCE.',brent:'Prix spot quotidien, Europe.',wti:'Prix spot quotidien, Cushing.'};
 // Anciennes clés de seedPrices → flux quotidien correspondant.
 const REPLACED={
   bo:['zl','Huile de soja · CBOT (1re échéance)','¢/lb'],zs:['zs','Graines de soja · CBOT (1re échéance)','¢/bu'],sm:['zm','Tourteau de soja · CBOT (1re échéance)','USD/short ton'],
-  'fcpo-jan27':['fcpo','Huile de palme · FCPO (1re échéance)','MYR/t'],'cpo-south-cash':['mpobCpo','CPO livré · Malaisie (MPOB)','MYR/t'],
+  'fcpo-jan27':['fcpo','Huile de palme · FCPO (1re échéance)','MYR/t'],
   'sbo-arg-official':['arSoyOil','Huile de soja Argentine · FOB officiel','USD/t'],go:['gasoil','Gasoil · ICE (1re échéance)','USD/t'],ho:['ho','Heating Oil · NYMEX (1re échéance)','USD/gal'],
   'fx-eur':['eurUsd','EUR/USD · Réf. BCE','USD/EUR'],'fx-mad':['usdMad','USD/MAD','MAD/USD'],
   'brent-daily':['brent','Brent · spot Europe','USD/b'],'wti-daily':['wti','WTI · spot Cushing','USD/b'],
@@ -52,7 +54,7 @@ export function applyLiveQuotes(seedPrices,rowsById,spreadLegs){
     const base=seedPrices[key]??{},leg=spreadLegs[id];
     const [source,url]=LINKS[id]??[leg?.source,leg?.url];
     seedPrices[key]={name,unit,product:product??base.product,origin:origin??base.origin,grain:'day',source,url,
-      definition:leg?.description??base.definition??'',values:Object.fromEntries(rows.map(r=>[r[0],r[1]]))};
+      definition:leg?.description??NOTES[id]??base.definition??'',values:Object.fromEntries(rows.map(r=>[r[0],r[1]]))};
   };
   for(const [key,spec] of Object.entries(REPLACED))put(key,spec);
   for(const [key,spec] of Object.entries(ADDED))put(key,spec);

@@ -55,8 +55,6 @@ export const reportCatalog={
   sea:{title:'SEA India · Importations d’huiles végétales',short:'SEA India',source:'SEA India',product:'palm',origin:'ind',importance:2,period:'data',
     expected:'Importations indiennes d’huiles de palme, de soja et de tournesol du mois précédent, et stocks dans les ports.',
     impact:'Des achats indiens plus forts soutiennent la palme et les huiles souples ; leur répartition révèle l’arbitrage entre huiles.'},
-  anec:{title:'ANEC · Exportations brésiliennes',short:'ANEC',source:'ANEC',product:'soy',origin:'bra',importance:2,period:'text',
-    expected:'Expéditions hebdomadaires et prévisions mensuelles de soja, de tourteau et de maïs du Brésil.',impact:sales},
   bcba:{title:'Bolsa de Cereales · Panorama agricole hebdomadaire',short:'Bolsa de Cereales',source:'Bolsa de Cereales',product:'soy',origin:'arg',importance:1,
     expected:'Avancement des semis et des récoltes, état des cultures et estimations de production en Argentine.',
     impact:'Les estimations argentines de soja et de tournesol orientent l’offre exportable d’huiles et de tourteaux.'},

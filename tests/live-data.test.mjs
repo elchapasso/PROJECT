@@ -49,3 +49,9 @@ test('droits argentins sur le soja : calendrier du décret 423/2026',()=>{
   assert.equal(argSoyDuty(24,'2026-12'),24);assert.equal(argSoyDuty(24,'2027-01'),23.75);
   assert.equal(argSoyDuty(24,'2027-12'),21);assert.equal(argSoyDuty(24,'2028-12'),15);
 });
+test('FOB argentins de secours : ajoutés aux dates manquantes, sans remplacer la source officielle',()=>{
+  const prices={arSoyOil:[['2026-12-22',1143]],arSunOil:[['2026-12-23',1225]]};
+  applyFundamentals({arFob:feed.arFob},{spreadPrices:prices});
+  assert.deepEqual(prices.arSoyOil.map(r=>r.slice(0,2)),[['2026-12-22',1143],['2026-12-23',1148]]);
+  assert.equal(prices.arSunOil[0][1],1225);
+});
