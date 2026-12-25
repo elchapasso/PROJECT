@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T15:07:29Z",
-  "collectedAt": "2026-12-25T15:07:29Z",
+  "checkedAt": "2026-12-25T20:49:56Z",
+  "collectedAt": "2026-12-25T20:49:56Z",
   "articles": [
     {
       "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
@@ -252,6 +252,16 @@
       "source": "Reuters",
       "topics": [
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "US Farmers’ Biofuels Win Doesn’t Mean Fight Is Over",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkxGSUk5UkRibjI0N3locktJWmFTTlN0WV9iS2lES19kT3BqaDhhT2ZBeldOWlQza3dWZUpuNGlySWItbS1ZblN5ZzkzZmRsejZaT2pMbHotM0JvZE5ERzlXUVdpbUZ4ekx4U0UxOThObEJ5bUs1cHRqaXNwQnhPU3JCdnZtb1lSMWY2RXRfRmNCVVlBZFR4ZnFBSmV6S19ydHRLWFBObw",
+      "publishedAt": "2026-12-23T12:19:57Z",
+      "source": "Bloomberg",
+      "topics": [
+        "biofuels"
       ],
       "via": "google"
     },
@@ -900,6 +910,16 @@
       "via": "rss"
     },
     {
+      "title": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg",
+      "publishedAt": "2026-12-19T15:44:53Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
       "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
       "publishedAt": "2026-12-19T14:56:56Z",
@@ -1081,26 +1101,6 @@
       "via": "rss"
     },
     {
-      "title": "Ethanol Firms Push India to Import Record Corn as Shortage Looms",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ethanol-firms-push-india-to-import-record-corn-as-shortage-looms",
-      "publishedAt": "2026-12-18T12:09:45Z",
-      "source": "Bloomberg",
-      "topics": [
-        "biofuels"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzY5cEhWMnZWQURKbFFGX09idFgyOFJlenBKMkl1dnVHOWtZaTRsQ3JINFNjUy1nck1YUFlhdnJxaVpVVW1sc2NvbjBvNEY3N0Q5bGFHSWZFOW1rWkV4NGZ6TUtaMnluWWVXeXYxMGxaVjh0YWxZbl85YVA0bTZkUDR0enVhLVpBZFgtN2FuWXg3OEx4SmhfOTExQTAxckJkSjc0X2xKWGY2a0NCT2Y2WkFUYmdHUQ",
-      "publishedAt": "2026-12-18T10:52:52Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Indonesia cuts palm oil exports by nearly 35% in October",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOEJ6SmJGOGdGcENfcmhWeG5NczFmYzVJWktsV0paMjNuUHQyZUhTZlJTMGdXQVg5bDJDeXFGN3FfVkVlUmFjbnJWWXJDVldsb3NodjNxc1RjSXA4VEpsdWs2Qk84N25qV2thUzJoNlpwakZ3ZGlqdVFraXBNQ0dPNEpFOHBIaVNlNnYwNFNEX0g2bG5Ienc",
       "publishedAt": "2026-12-18T09:57:48Z",
@@ -1273,22 +1273,22 @@
       "via": "rss"
     },
     {
+      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "source": "AIE",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Global grain and oilseed markets under pressure from intensifying export competition",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXo2eHNTeWo5U0hHd1NLTDA2LVpsZUpkZlQzMjZlWmVaSTZUQ2xRWjRsWTM3eXQ5Ui1ENUxOSEZhb2dPMW1Sd0xfZWNSZlU2VXN6RFZDeWNnYjREdmJCTFdKd2VvSlVscnllODE3aVZxbWJPdDZ6RDRabmh0NEp6WkluNVF2QVRrVUdNS3lEU3loN3l2V1B5TUxPZ0hpazZCRU5VQjhVRUY1TWNlblMyXzU0N09yYXl0QVV1Ug",
       "publishedAt": "2026-12-17T07:17:52Z",
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB",
-      "publishedAt": "2026-12-17T06:00:00Z",
-      "source": "AIE",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
