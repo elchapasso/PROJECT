@@ -3,7 +3,6 @@
 Chaque lecteur renvoie {série: [[date ISO, valeur native], ...]} et n’utilise que la bibliothèque standard,
 sauf ANP (classeur .xls ou .xlsx, modules xlrd et openpyxl). Les règles reprennent SPREADS.md :
 - MAGyP : bulletin du jour exact, position couvrant le mois de cotation, prix unique ;
-- MPOB : seuls les prix définitifs (NT, PH, « - » et les prix de 8 h 30 marqués ** sont exclus) ;
 - IPOSS : cotations FOB du tableau public, par port ;
 - ANP : B100, colonne Brasil, datée du dimanche de clôture de la semaine.
 """
@@ -24,7 +23,6 @@ USER_AGENT = "Mozilla/5.0 (compatible; OleaTerminal-PriceData/1.0; +https://gith
 MAGYP = "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php"
 ECB = "https://data-api.ecb.europa.eu/service/data/EXR/D."
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv"
-MPOB = "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun="
 IPOSS = "https://data.iposs.co.id/en/data/fob-price-cpo-cpko"
 ANP_BASE = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/"
 # Pages officielles qui publient le classeur ; le lien est relu à chaque passage (l’ANP a déplacé le fichier fin novembre 2026).
@@ -56,7 +54,7 @@ IPOSS_PORTS = {"port belawan": "idPalmFob", "port klang": "myPalmFob"}
 LIMITS = {
     "arSoyOil": (400, 3000, .12), "arSunOil": (400, 3500, .12), "arSoyMeal": (120, 900, .12),
     "arSoySeed": (180, 1000, .12), "arSunMeal": (60, 700, .15), "arSunSeed": (200, 1400, .12),
-    "idPalmFob": (350, 2600, .10), "myPalmFob": (350, 2600, .10), "mpobCpo": (1500, 9000, .10),
+    "idPalmFob": (350, 2600, .10), "myPalmFob": (350, 2600, .10),
     "eurUsd": (.8, 1.7, .04), "eurMyr": (2.5, 7.5, .05), "eurIdr": (10000, 30000, .05),
     "ulsdNy": (.8, 9, .15), "ulsdNyMonth": (.8, 9, .25), "imfSoyOil": (300, 3500, .25),
     "imfPalmOil": (250, 3000, .25), "b100": (1.5, 15, .15),
@@ -64,11 +62,11 @@ LIMITS = {
 # Séries mises à jour par la tâche automatique, avec leur source.
 AUTO_SERIES = {
     **{k: "magyp" for k in NCM}, **{k: "ecb" for k in ECB_SERIES}, **{k: "fred" for k in FRED_SERIES},
-    "mpobCpo": "mpob", "idPalmFob": "iposs", "myPalmFob": "iposs", "b100": "anp",
+    "idPalmFob": "iposs", "myPalmFob": "iposs", "b100": "anp",
 }
 # Délai au-delà duquel une série est signalée en retard (jours calendaires depuis la dernière observation).
 STALE_DAYS = {
-    "magyp": 6, "ecb": 5, "mpob": 6, "iposs": 6, "anp": 14,
+    "magyp": 6, "ecb": 5, "iposs": 6, "anp": 14,
     "ulsdNy": 14, "ulsdNyMonth": 70, "imfSoyOil": 100, "imfPalmOil": 100,
 }
 
@@ -177,50 +175,9 @@ def fetch_fred(end):
     return out
 
 
-# ---------- MPOB ----------
-MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
-FINAL_PRICE = re.compile(r"^\d{1,3}(?:,\d{3})*\.\d{2}$")
-
-
 def _cells(row_html):
     return [re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", "", c))).strip()
             for c in re.findall(r"<td[^>]*>(.*?)</td>", row_html, re.S | re.I)]
-
-
-def mpob_rows(html, year):
-    """Prix définitifs du tableau annuel MPOB : lignes = jours, colonnes = mois."""
-    rows = [_cells(r) for r in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I)]
-    headers = [r for r in rows if r and r[0].lower() == "date"]
-    if not headers or [c.lower() for c in headers[0][1:13]] != MONTHS:
-        raise SourceError("MPOB : en-tête Date / janvier…décembre introuvable")
-    values = {}
-    for cells in rows:
-        if len(cells) != 13 or not re.fullmatch(r"\d{2}", cells[0]):
-            continue
-        day = int(cells[0])
-        for month, text in enumerate(cells[1:], start=1):
-            if not FINAL_PRICE.match(text):
-                continue  # NT, PH, « - », vide, ou prix provisoire de 8 h 30 (**)
-            try:
-                observation = date(year, month, day)
-            except ValueError:
-                raise SourceError(f"MPOB : prix sur une date inexistante ({year}-{month}-{day})")
-            value = clean_number(text.replace(",", ""))
-            iso = observation.isoformat()
-            if iso in values and values[iso] != value:
-                raise SourceError(f"MPOB : deux prix différents pour le {iso}")
-            values[iso] = value
-    if not values:
-        raise SourceError(f"MPOB {year} : aucun prix définitif")
-    return {"mpobCpo": sorted([d, v] for d, v in values.items())}
-
-
-def fetch_mpob(today, deep=False):
-    years = [today.year - 1, today.year] if today.month == 1 or deep else [today.year]
-    rows = []
-    for year in years:
-        rows += mpob_rows(get(MPOB + str(year)), year)["mpobCpo"]
-    return {"mpobCpo": [r for r in rows if r[0] >= START.isoformat()]}
 
 
 # ---------- IPOSS · FOB Belawan et Port Klang ----------

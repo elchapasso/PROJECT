@@ -1,7 +1,7 @@
 // Marges de trituration : soja aux États-Unis (contrats CBOT relevés sur TradingView) et soja et tournesol en Argentine
 // (prix FOB officiels du Secrétariat de l’Agriculture). Même structure que les spreads de spread-focus.mjs :
 // chaque variante compare la valeur des coproduits au coût des graines, aux dates communes des prix.
-import {CENTS_PER_DOLLAR,LB_PER_SHORT_TON,BEAN_LB_PER_BUSHEL,KG_PER_TONNE,defaultYields} from './spread-model.mjs?v=20261113-marges';
+import {CENTS_PER_DOLLAR,LB_PER_SHORT_TON,BEAN_LB_PER_BUSHEL,KG_PER_TONNE,defaultYields} from './spread-model.mjs?v=20261225b';
 
 const KG_PER_LB=.45359237;
 export const BUSHELS_PER_TONNE=KG_PER_TONNE/(BEAN_LB_PER_BUSHEL*KG_PER_LB);

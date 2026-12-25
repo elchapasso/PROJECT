@@ -15,10 +15,6 @@ test('BOPO compares Argentine soybean oil with each palm oil reference on common
   assert.deepEqual(belawan.map(row=>row.date).filter(date=>date<='2026-11-11'),['2026-11-04','2026-11-05','2026-11-06','2026-11-10','2026-11-11']);
   assert.equal(at(belawan,'2026-11-05').value,1175-1130);
   assert.equal(at(belawan,'2026-11-11').value,1195-1102);
-  const malaysia=at(focusRows(variant('bopo','mpob'),spreadPrices,defaults,today),'2026-11-10');
-  close(malaysia.observations.usdm.value,4.056,.0005);
-  close(malaysia.b,3985/malaysia.observations.usdm.value);
-  close(malaysia.value,1188-malaysia.b);
   const delivered=at(focusRows(variant('bopo','belawan'),spreadPrices,{soyFreight:88,palmFreight:60},today),'2026-11-11');
   assert.equal(delivered.value,93+88-60);
 });
@@ -36,10 +32,6 @@ test('BOHO converts soybean oil and diesel to the chosen unit',()=>{
 test('POGO converts diesel from USD per gallon to USD per tonne',()=>{
   close(gallonsPerTonne(.845),312.63,.01);
   const {defaults}=spread('pogo');
-  const daily=focusRows(variant('pogo','mpob'),spreadPrices,defaults,today);
-  const row=at(daily,'2026-11-03');
-  close(row.b,4.823*gallonsPerTonne(.845));
-  close(row.a,4366/row.observations.usdm.value);
   const monthly=at(focusRows(variant('pogo','monthly'),spreadPrices,{density:.85},today),'2024-12-01');
   close(monthly.value,1072.124-674.869);
 });
@@ -60,13 +52,14 @@ test('daily futures spreads use the closes of the same session',()=>{
   assert.equal(spread('boho').variants[0].id,'futures');
   assert.equal(spread('pogo').variants[0].id,'futures');
   assert.deepEqual(focusInputs(spread('pogo'),variant('pogo','futures')),[]);
-  assert.equal(focusInputs(spread('pogo'),variant('pogo','mpob')),spread('pogo').inputs);
+  // sources retirées en décembre 2026 : plus aucune variante sur le prix MPOB quotidien
+  assert.ok([...spread('bopo').variants,...spread('pogo').variants].every(v=>!v.legs.includes('mpobCpo')));
 });
 
 test('rows stop at the reference date and keep source observations',()=>{
-  const rows=focusRows(variant('pogo','mpob'),spreadPrices,spread('pogo').defaults,'2025-01-10');
-  assert.deepEqual(rows.map(row=>row.date),['2025-01-02','2025-01-03','2025-01-06','2025-01-07','2025-01-08','2025-01-10']);
-  assert.deepEqual(Object.keys(rows[0].observations),['mpobCpo','usdm','ulsdNy']);
+  const rows=focusRows(variant('pogo','futures'),spreadPrices,spread('pogo').defaults,'2025-01-10');
+  assert.ok(rows.length>=5&&rows.at(-1).date<='2025-01-10');
+  assert.deepEqual(Object.keys(rows[0].observations),['fcpo','usdm','gasoil']);
   assert.ok(rows.every(row=>row.observations.usdm.date<=row.date));
 });
 
@@ -90,7 +83,7 @@ test('parameters outside their limits are rejected',()=>{
 });
 
 test('imported histories are ordered, positive and free of duplicate dates',()=>{
-  for(const [key,minimum] of [['ulsdNy',459],['ulsdNyMonth',142],['imfSoyOil',141],['imfPalmOil',141],['mpobCpo',448],
+  for(const [key,minimum] of [['ulsdNy',459],['ulsdNyMonth',142],['imfSoyOil',141],['imfPalmOil',141],
     ['zl',469],['zs',469],['zm',469],['ho',469],['gasoil',482],['fcpo',455]]){
     const rows=spreadPrices[key];
     assert.ok(rows.length>=minimum,key);

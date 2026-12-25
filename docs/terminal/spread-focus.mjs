@@ -1,6 +1,6 @@
 // Spreads de référence : BOPO, BOHO et POGO.
 // Chaque variante compare deux prix ramenés à la même unité, aux dates communes des deux sources.
-import {ZL_USD_PER_TONNE,CENTS_PER_DOLLAR,OIL_LB_PER_GALLON,GASOIL_KG_PER_LITRE,KG_PER_TONNE,spreadLegPoints} from './spread-model.mjs?v=20261113-marges';
+import {ZL_USD_PER_TONNE,CENTS_PER_DOLLAR,OIL_LB_PER_GALLON,GASOIL_KG_PER_LITRE,KG_PER_TONNE,spreadLegPoints} from './spread-model.mjs?v=20261225b';
 
 export const LITRES_PER_GALLON=3.785411784;
 export const gallonsPerTonne=density=>KG_PER_TONNE/(density*LITRES_PER_GALLON);
@@ -27,18 +27,14 @@ export const focusSpreads=[
     unit:()=>'USD/t',digits:()=>1,inputs:freightInputs,defaults:{soyFreight:0,palmFreight:0},
     reading:'Au-dessus de zéro, l’huile de soja coûte plus cher que l’huile de palme. Plus l’écart s’élargit, plus la palme gagne en compétitivité pour les acheteurs, avant droits et différences de qualité. Saisissez un fret pour chaque origine afin de comparer les deux huiles rendues à destination.',
     variants:[
-      {id:'belawan',label:'Indonésie · FOB Belawan',grain:'day',legs:['arSoyOil','idPalmFob'],context:'mpob',
+      {id:'belawan',label:'Indonésie · FOB Belawan',grain:'day',legs:['arSoyOil','idPalmFob'],context:'futures',
         sides:[['Huile de soja · FOB Argentine',(o,p)=>o.arSoyOil+p.soyFreight],['Huile de palme · FOB Belawan',(o,p)=>o.idPalmFob+p.palmFreight]],
         formula:p=>'Huile de soja brute FOB Argentine (USD/t) − huile de palme brute FOB Belawan, Indonésie (USD/t).'+freightText(p),
-        note:'Les cotations FOB Belawan proviennent du tableau public IPOSS, qui n’affiche que les derniers jours : Oléa les relève chaque jour depuis le 4 novembre 2026 et l’historique s’allonge à chaque cotation. La courbe de repère reprend le même calcul avec la palme de Malaisie.'},
-      {id:'klang',label:'Malaisie · FOB Port Klang',grain:'day',legs:['arSoyOil','myPalmFob'],context:'mpob',
+        note:'Les cotations FOB Belawan proviennent du tableau public IPOSS, qui n’affiche que les derniers jours : Oléa les relève chaque jour depuis le 4 novembre 2026 et l’historique s’allonge à chaque cotation. La courbe de repère donne le même écart sur les contrats à terme (CBOT − Bursa).'},
+      {id:'klang',label:'Malaisie · FOB Port Klang',grain:'day',legs:['arSoyOil','myPalmFob'],context:'futures',
         sides:[['Huile de soja · FOB Argentine',(o,p)=>o.arSoyOil+p.soyFreight],['Huile de palme · FOB Port Klang',(o,p)=>o.myPalmFob+p.palmFreight]],
         formula:p=>'Huile de soja brute FOB Argentine (USD/t) − huile de palme brute FOB Port Klang, Malaisie (USD/t).'+freightText(p),
-        note:'Les cotations FOB Port Klang proviennent du même tableau public IPOSS, relevé chaque jour depuis le 10 novembre 2026 : l’historique se constitue. La courbe de repère reprend le calcul avec le CPO livré MPOB.'},
-      {id:'mpob',label:'Malaisie · CPO MPOB',grain:'day',legs:['arSoyOil','mpobCpo','usdm'],
-        sides:[['Huile de soja · FOB Argentine',(o,p)=>o.arSoyOil+p.soyFreight],['Huile de palme · CPO Malaisie',(o,p)=>o.mpobCpo/o.usdm+p.palmFreight]],
-        formula:p=>'Huile de soja brute FOB Argentine (USD/t) − CPO Malaisie (MYR/t) ÷ USD/MYR.'+freightText(p),
-        note:'La Malaisie sert de repère régional avec un historique quotidien. Le prix MPOB est un prix livré localement et diffère du FOB indonésien.'},
+        note:'Les cotations FOB Port Klang proviennent du même tableau public IPOSS, relevé chaque jour depuis le 10 novembre 2026 : l’historique se constitue. La courbe de repère donne le même écart sur les contrats à terme (CBOT − Bursa).'},
       {id:'futures',label:'À terme · CBOT − Bursa',grain:'day',legs:['zl','fcpo','usdm'],
         sides:[['Huile de soja · CBOT',(o,p)=>o.zl*ZL_USD_PER_TONNE+p.soyFreight],['Huile de palme · Bursa Malaysia',(o,p)=>o.fcpo/o.usdm+p.palmFreight]],
         formula:p=>'Huile de soja CBOT (¢ US/lb) × '+decimal(ZL_USD_PER_TONNE)+' − huile de palme Bursa (MYR/t) ÷ USD/MYR.'+freightText(p),
@@ -76,10 +72,6 @@ export const focusSpreads=[
         sides:[['Huile de palme · Bursa Malaysia',o=>o.fcpo/o.usdm],['Gazole · ICE Low Sulphur Gasoil',o=>o.gasoil]],
         formula:()=>'Huile de palme Bursa (MYR/t) ÷ USD/MYR − Low Sulphur Gasoil ICE (USD/t).',
         note:futuresNote('MYX:FCPO1! et ICEEUR:ULS1!')+' Aux dates vérifiées, MYX:FCPO1! reprend les clôtures du contrat de référence de Bursa Malaysia. La conversion utilise le fixing BCE du jour.'},
-      {id:'mpob',label:'Physique · CPO Malaisie − ULSD New York',grain:'day',legs:['mpobCpo','usdm','ulsdNy'],
-        sides:[['Huile de palme · CPO Malaisie',o=>o.mpobCpo/o.usdm],['Gazole · ULSD New York',(o,p)=>o.ulsdNy*gallonsPerTonne(p.density)]],
-        formula:({density})=>'CPO Malaisie (MYR/t) ÷ USD/MYR − ULSD New York (USD/gal) × '+decimal(gallonsPerTonne(density),1)+' gal/t. La conversion retient '+decimal(density,3)+' kg/l.',
-        note:'Version sur prix physiques : CPO livré en Malaisie (MPOB) et prix spot ULSD à New York publié par l’EIA.'},
       {id:'monthly',label:'Mensuel · Bursa − ICE Gasoil',grain:'month',legs:['fcpoUsdM','gasoilM'],inputs:[],
         sides:[['Huile de palme · Bursa Malaysia',o=>o.fcpoUsdM],['Gazole · ICE Low Sulphur Gasoil',o=>o.gasoilM]],
         formula:()=>'Moyenne mensuelle de l’huile de palme Bursa convertie chaque jour en USD/t − moyenne mensuelle du Low Sulphur Gasoil ICE (USD/t).',

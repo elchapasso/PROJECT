@@ -16,7 +16,7 @@ export const products = {
 };
 export const origins = {us:'États-Unis',arg:'Argentine',bra:'Brésil',chn:'Chine',ind:'Inde',eu:'Union européenne',ukr:'Ukraine',rus:'Russie',bgr:'Bulgarie',rou:'Roumanie',sea:'Mer Noire',mys:'Malaisie',idn:'Indonésie',tha:'Thaïlande',col:'Colombie',latam:'Amérique latine',can:'Canada',aus:'Australie',mar:'Maroc',world:'Monde'};
 export const groups = {
-  soy:{name:'Complexe soja',products:['sbo','soy','sm'],origins:['us','arg','bra','chn','ind','eu'],watch:['USDA WASDE et Crop Progress','Crush et stocks NOPA','Ventes USDA et demande chinoise','CONAB, ANEC et Bolsa de Cereales','EPA, CBOT et marges de crush'], channels:[
+  soy:{name:'Complexe soja',products:['sbo','soy','sm'],origins:['us','arg','bra','chn','ind','eu'],watch:['USDA WASDE et Crop Progress','Crush et stocks NOPA','Ventes USDA et demande chinoise','CONAB et Bolsa de Cereales','EPA, CBOT et marges de crush'], channels:[
     ['Offre','Une récolte plus rapide peut accélérer les livraisons aux usines. Une hausse du crush augmente en parallèle l’offre d’huile et de tourteau.'],
     ['Demande','Le biodiesel américain et les achats indiens absorbent l’huile. Les achats chinois de graines modifient la géographie du crush.'],
     ['Stocks','Des stocks d’huile bas renforcent les tensions à court terme si les stocks commerciaux et la production ne compensent pas.'],
@@ -57,12 +57,11 @@ export const sources = {
   'USDA Export Sales':{url:'https://www.fas.usda.gov/programs/export-sales-reporting-program',scope:'Ventes et expéditions américaines'},
   NOPA:{url:'https://www.nopa.org/resources/nopa-monthly-crush-report/',scope:'Crush et stocks américains · données détaillées sous licence'},
   'StoneX (NOPA)':{url:'https://www.stonex.com/en-gb/insights/canada-know-risk-market-outlook-bearish-nopa-report-sends-oilseeds-lower/',scope:'Reprise publique du rapport NOPA'},
-  MPOB:{url:'https://bepi.mpob.gov.my/',scope:'Production, stocks et échanges de palme malaisiens'},
+  MPOB:{url:'https://mpob.gov.my/',scope:'Production, stocks et échanges de palme malaisiens'},
   'Bernama (Reuters)':{url:'https://bernama.com/en/news.php?id=2631217',scope:'Reprise publique du consensus Reuters'},
   Bernama:{url:'https://bernama.com/en/news.php?id=2631217',scope:'Clôtures Bursa publiées par la presse'},
   GAPKI:{url:'https://gapki.id/',scope:'Production, stocks et exportations indonésiens'},
   CONAB:{url:'https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos',scope:'Estimations et suivi des cultures brésiliennes'},
-  ANEC:{url:'https://anec.com.br/',scope:'Estimations des exportations brésiliennes'},
   'Bolsa de Cereales':{url:'https://www.bolsadecereales.com/',scope:'Estimations et suivi des cultures argentines'},
   'SEA India':{url:'https://seaofindia.com/',scope:'Importations indiennes et arbitrages entre huiles'},
   'Oil World':{url:'https://www.oilworld.biz/',scope:'Données et analyses sous licence'},
@@ -119,7 +118,7 @@ export const seedCalendar = [
   {id:'cal-nopa',date:'2026-11-16',time:'12:00',zone:'New York (ET)',title:'NOPA · Crush et stocks d’octobre',short:'NOPA',source:'NOPA',url:nopaCalendar,product:'sbo',origin:'us',importance:3,expected:'Crush et stocks des membres NOPA',previous:'Stocks septembre 1,053 Md lb (StoneX / NOPA)',consensus:'Non disponible',impact:'Stocks inférieurs aux attentes → soutien à l’huile. Crush plus fort → offre additionnelle si la demande ralentit.'},
   {id:'cal-fed',date:'2026-12-09',time:'',zone:'New York (ET)',title:'Fed · Réunion FOMC (8–9 déc.)',short:'FOMC',source:'Fed',url:sources.Fed.url,product:'fx',origin:'us',importance:2,expected:'Décision de taux et projections',previous:'Voir le calendrier FOMC',consensus:'Non disponible',impact:'Une surprise sur les taux peut modifier le dollar et la compétitivité des prix export.'},
   {id:'cal-wasde-dec',date:'2026-12-10',time:'12:00',zone:'New York (ET)',title:'USDA WASDE · Décembre',short:'WASDE',source:'USDA WASDE',url:sources['USDA WASDE'].url,product:'sbo',origin:'us',importance:3,expected:'Mise à jour des bilans de campagne',previous:'Publication de novembre programmée',consensus:'Non disponible',impact:'Surveiller les révisions de récolte et de demande.'},
-  ...[['conab','Bilan des cultures','CONAB','soy','bra'],['sea','Importations indiennes','SEA India','palm','ind'],['exports','Ventes export américaines','USDA Export Sales','soy','us'],['epa','Décisions réglementaires','EPA','bio','us'],['gapki','Bilan indonésien et mandats','GAPKI','palm','idn'],['anec','Estimations d’expédition','ANEC','soy','bra']].map(([id,title,source,product,origin])=>({id:'watch-'+id,title,source,product,origin,url:sources[source].url,date:'',time:'',zone:'',importance:2,expected:'Consulter la source',previous:'Non disponible',consensus:'Non disponible',impact:'À analyser lors de la prochaine publication confirmée.'})),
+  ...[['conab','Bilan des cultures','CONAB','soy','bra'],['sea','Importations indiennes','SEA India','palm','ind'],['exports','Ventes export américaines','USDA Export Sales','soy','us'],['epa','Décisions réglementaires','EPA','bio','us'],['gapki','Bilan indonésien et mandats','GAPKI','palm','idn']].map(([id,title,source,product,origin])=>({id:'watch-'+id,title,source,product,origin,url:sources[source].url,date:'',time:'',zone:'',importance:2,expected:'Consulter la source',previous:'Non disponible',consensus:'Non disponible',impact:'À analyser lors de la prochaine publication confirmée.'})),
 ];
 export const metrics={opening:'Stocks initiaux',production:'Production',imports:'Importations',domestic:'Consommation intérieure',crush:'Trituration',exports:'Exportations',ending:'Stocks finaux',ratio:'Stocks / utilisation',biofuel:'Usage biocarburants'};
 export const periodTypes={month:'Mois civil',campaign:'Campagne commerciale',year:'Année civile',week:'Semaine'};

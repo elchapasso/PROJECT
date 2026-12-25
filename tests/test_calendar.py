@@ -62,34 +62,12 @@ class Parsers(unittest.TestCase):
         renamed = '<a href="/s/2027-Crush-Report-Dates.pdf">2027 dates</a>'
         self.assertEqual(lib.nopa_pdf_url(renamed), "https://www.nopa.org/s/2027-Crush-Report-Dates.pdf")
 
-    def test_mpob_next_release(self):
-        release, period = lib.mpob_next(fixture("mpob.html"))
-        self.assertEqual((release, period), (date(2026, 12, 10), date(2026, 11, 1)))
-
     def test_conab_grain_survey_dates(self):
         rows = lib.conab_grain_dates(fixture("conab-2026.txt"))
         self.assertIn((date(2026, 12, 15), "3e relevé · récolte 2026/27"), rows)
         self.assertIn((date(2027, 1, 14), "4e relevé · récolte 2026/27"), rows)
         self.assertNotIn(date(2026, 11, 18), [d for d, _ in rows])  # date Prohort exclue
         self.assertEqual(len(rows), 13)
-
-    def test_anec_listing_picks_latest_week(self):
-        url, week, year = lib.anec_listing(fixture("anec-estatisticas.html"))
-        self.assertEqual((url, week, year), ("https://anec.com.br/biblioteca/estatisticas-semana-45-2026/", 45, 2026))
-
-    def test_anec_latest_weekly_release(self):
-        release = lib.anec_release(fixture("anec-semana.html"), "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/", 45, 2026)
-        self.assertEqual(release["pdf"], "https://anec.com.br/redeilpf_content/Shipment-Flow-ANEC-Week-45-2026.pdf")
-        row = lib.anec_latest(release)
-        self.assertEqual(row["date"], "2026-11-19")
-        self.assertEqual(row["status"], "official")
-        self.assertEqual(row["url"], "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/")
-        self.assertEqual(row["period"], "Semaine 45/2026")
-
-    def test_anec_release_without_date_is_estimated(self):
-        release = lib.anec_release("<html><body><h1>Semana 45</h1></body></html>", "https://anec.com.br/x/", 45, 2026)
-        self.assertTrue(release["estimated"])
-        self.assertEqual(lib.anec_latest(release)["status"], "usual")
 
     def test_forex_week_with_event_links(self):
         start, end, events = lib.forex_week(fixture("ff-week.json"), fixture("ff-week.xml", binary=True), date(2026, 11, 13))
@@ -130,8 +108,7 @@ class Rules(unittest.TestCase):
 class Update(unittest.TestCase):
     def fetcher(self):
         files = {
-            lib.FOREX_JSON: "ff-week.json", lib.FOREX_XML: "ff-week.xml", lib.WASDE_URL: "wasde.html", lib.MPOB_URL: "mpob.html",
-            lib.ANEC_URL: "anec-estatisticas.html", "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/": "anec-semana.html",
+            lib.FOREX_JSON: "ff-week.json", lib.FOREX_XML: "ff-week.xml", lib.WASDE_URL: "wasde.html",
             lib.nass_url(date(2026, 11, 1)): "nass-2026-11.html",
         }
 
@@ -146,11 +123,11 @@ class Update(unittest.TestCase):
         self.assertTrue(any(e.startswith("NASS") for e in errors))  # mois voisins absents des données de test
         self.assertTrue(any(e.startswith("NOPA") for e in errors))
         kinds = {r["kind"] for r in result["reports"]}
-        self.assertTrue({"wasde", "mpob", "anec", "fas-export-sales", "nopa", "sea", "conab-progress"} <= kinds)
+        self.assertTrue({"wasde", "mpob", "fas-export-sales", "nopa", "sea", "conab-progress"} <= kinds)
         ids = [r["id"] for r in result["reports"]]
         self.assertEqual(len(ids), len(set(ids)))
         mpob = [r for r in result["reports"] if r["kind"] == "mpob" and r["period"] == "2026-11"]
-        self.assertEqual([(r["date"], r["status"]) for r in mpob], [("2026-12-10", "official")])
+        self.assertEqual([(r["date"], r["status"]) for r in mpob], [("2026-12-10", "rule")])
         self.assertEqual(result["forexWeekStart"], "2026-11-08")
         json.dumps(result)
 

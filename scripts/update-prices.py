@@ -32,7 +32,7 @@ SCHEMA = 1
 ALERT_HOURS = {"anp": None}
 SOURCE_NAMES = {
     "magyp": "Secretaría de Agricultura · MAGyP", "ecb": "BCE · EXR", "fred": "FRED (EIA, FMI)",
-    "mpob": "MPOB", "iposs": "IPOSS Data", "anp": "ANP · Brésil",
+    "iposs": "IPOSS Data", "anp": "ANP · Brésil",
 }
 
 
@@ -132,7 +132,6 @@ def main():
     run("ecb", lambda: lib.fetch_ecb(today - timedelta(days=45), today))
     run("fred", lambda: lib.fetch_fred(today))
     deep = args.deep or today.weekday() == 6
-    run("mpob", lambda: lib.fetch_mpob(today, deep))
     run("iposs", lib.fetch_iposs)
     run("anp", lib.fetch_anp)
     run("magyp", lambda: fetch_magyp(current, today, deep))

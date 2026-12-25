@@ -49,24 +49,6 @@ class Parsers(unittest.TestCase):
         with self.assertRaises(lib.SourceError):
             lib.arg_rows({"error": "x"}, date(2026, 11, 12))
 
-    def test_mpob_keeps_final_prices_only(self):
-        rows = dict(lib.mpob_rows(MPOB_HTML, 2026)["mpobCpo"])
-        self.assertEqual(rows["2026-11-10"], 3985)
-        self.assertEqual(rows["2026-02-10"], 4082)
-        self.assertEqual(rows["2026-03-10"], 4332.5)
-        self.assertNotIn("2026-11-11", rows)  # prix de 8 h 30 marqué **
-        self.assertNotIn("2026-01-10", rows)  # NT
-        self.assertNotIn("2026-10-10", rows)  # PH
-        self.assertEqual(rows["2026-03-31"], 4700)
-        self.assertNotIn("2026-01-31", [d for d in rows if d.startswith("2026-01-3")])
-        with self.assertRaises(lib.SourceError):
-            lib.mpob_rows("<table><tr><td>Date</td></tr></table>", 2026)
-
-    def test_mpob_rejects_a_price_on_an_impossible_date(self):
-        broken = MPOB_HTML.replace("<td></td><td>4,700.00</td>", "<td>4,000.00</td><td>4,700.00</td>", 1)
-        with self.assertRaises(lib.SourceError):
-            lib.mpob_rows(broken, 2026)
-
     def test_iposs_splits_ports(self):
         rows = lib.iposs_rows(IPOSS_HTML)
         self.assertEqual(rows["idPalmFob"], [["2026-11-10", 1090], ["2026-11-11", 1102], ["2026-11-12", 1112]])

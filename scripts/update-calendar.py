@@ -59,16 +59,9 @@ def official_sources(today, fetch):
             out += [lib.event("conab", d, lib.CONAB_GRAINS_URL, "official", None, label) for d, label in lib.conab_grain_dates(text)]
         return out
 
-    def anec():
-        return [lib.anec_latest(lib.anec_fetch(fetch))]
-
-    def mpob():
-        release, period = lib.mpob_next(fetch(lib.MPOB_URL))
-        return [lib.event("mpob", release, lib.MPOB_URL, "official", lib.at_time(release, 12, 30, lib.KUALA_LUMPUR), lib.month_label(period))]
-
     nass_kinds = sorted(set(lib.NASS_REPORTS.values()))
     return {"WASDE": (["wasde"], wasde), "NASS": (nass_kinds, nass), "NOPA": (["nopa"], nopa),
-            "CONAB": (["conab"], conab), "ANEC": (["anec"], anec), "MPOB": (["mpob"], mpob)}
+            "CONAB": (["conab"], conab)}
 
 
 def update(current, today, now, fetch=lib.get):
@@ -107,15 +100,9 @@ def update(current, today, now, fetch=lib.get):
     official = list(reports.values())
     wasde = [date.fromisoformat(r["date"]) for r in official if r["kind"] == "wasde"]
     nopa = [date.fromisoformat(r["date"]) for r in official if r["kind"] == "nopa"]
-    mpob_rows = [r for r in official if r["kind"] == "mpob" and r["date"] >= today.isoformat()]
-    mpob = (date.fromisoformat(mpob_rows[0]["date"]), None) if mpob_rows else None
     start, end = today - timedelta(days=PAST_DAYS), today + timedelta(days=AHEAD_DAYS)
-    for row in lib.rule_events(start, end, wasde, nopa, mpob):
+    for row in lib.rule_events(start, end, wasde, nopa, None):
         reports.setdefault(row["id"], row)
-    anec = [r for r in official if r["kind"] == "anec"]
-    if anec:
-        for row in lib.anec_next(max(anec, key=lambda r: r["date"]), today):
-            reports.setdefault(row["id"], row)
     # Une même publication ne garde qu’une date par mois (MPOB, NOPA) : la date officielle l’emporte sur la règle.
     monthly = {}
     for row in sorted(reports.values(), key=lambda r: r["status"] != "official"):
@@ -148,7 +135,7 @@ def update_latest(current, today, fetch, reports):
     """Dernière publication de chaque rapport : date, documents officiels et chiffres clés.
 
     Un fichier déjà lu (même adresse) n’est pas relu ; une source en panne garde sa dernière lecture."""
-    latest = dict(current)
+    latest = {kind: entry for kind, entry in current.items() if kind != "anec"}  # relevé ANEC retiré en décembre 2026
     errors = []
     api_key = os.environ.get("FAS_API_KEY") or "DEMO_KEY"
 
@@ -203,7 +190,7 @@ def update_latest(current, today, fetch, reports):
 
     readers = {kind: (lambda kind=kind: esmis(kind)) for kind in rep.ESMIS_PAGES}
     readers |= {"fas-export-sales": export_sales, "usda-inspections": lambda: rep.inspections(fetch(rep.AMS_INSPECTIONS_TXT)),
-                "conab": conab, "sea": sea, "anec": lambda: rep.anec_document(lib.anec_fetch(fetch)), "cftc-cot": cot}
+                "conab": conab, "sea": sea, "cftc-cot": cot}
     with ThreadPoolExecutor(max_workers=6) as executor:
         jobs = {kind: executor.submit(reader) for kind, reader in readers.items()}
         for kind, job in jobs.items():

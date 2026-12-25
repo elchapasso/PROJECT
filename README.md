@@ -27,13 +27,13 @@ La vue [Simulateur CBOT – ARG](https://elchapasso.github.io/PROJECT/#cbot-arg)
 
 ## Actualisation automatique des prix
 
-Les prix des spreads et des marges (FOB argentins, CPO MPOB, FOB Belawan et Port Klang, fixings BCE, ULSD et références FMI, B100 brésilien) sont relus trois fois par jour par le workflow `.github/workflows/update-prices.yml` et publiés sur la branche `prices-live` après contrôle. Le site les charge à l’ouverture et revient à la copie intégrée si la branche est inaccessible. Les sources, les règles de lecture et les contrôles sont décrits dans [SPREADS.md](SPREADS.md#actualisation-automatique). Le D4 de l’EPA et le HIP indonésien restent saisis à la main. Depuis fin novembre 2026, le site de l’ANP refuse les serveurs de GitHub (HTTP 404) : le B100 brésilien reste à sa dernière lecture, signalé sur le site, sans courriel d’alerte.
+Les prix des spreads et des marges (FOB argentins, FOB Belawan et Port Klang, fixings BCE, ULSD et références FMI, B100 brésilien) sont relus trois fois par jour par le workflow `.github/workflows/update-prices.yml` et publiés sur la branche `prices-live` après contrôle. Le site les charge à l’ouverture et revient à la copie intégrée si la branche est inaccessible. Les sources, les règles de lecture et les contrôles sont décrits dans [SPREADS.md](SPREADS.md#actualisation-automatique). Le D4 de l’EPA et le HIP indonésien restent saisis à la main. Depuis fin novembre 2026, le site de l’ANP refuse les serveurs de GitHub (HTTP 404) : le B100 brésilien reste à sa dernière lecture, signalé sur le site, sans courriel d’alerte.
 
 ## Macro & taux
 
 La rubrique **Macro & taux** réunit trois pages : [Fed · États-Unis](https://elchapasso.github.io/PROJECT/#fed), [BCE · Zone euro](https://elchapasso.github.io/PROJECT/#bce) et [Risque de change MAD](https://elchapasso.github.io/PROJECT/#change). Elles donnent les probabilités des prochaines décisions de la Fed (méthode CME FedWatch recalculée sur les contrats Fed Funds) et de la BCE (contrats €STR 3 mois), les indicateurs que chaque banque centrale suit, des règles de Taylor paramétrables, la mécanique du panier du dirham (60 % euro, 40 % dollar), les cours à terme théoriques, des cônes de risque à 12 mois, des scénarios Fed / BCE et l’exposition en dirhams d’un cargo d’huile.
 
-Les séries officielles (FRED, portail de données de la BCE, Bank Al-Maghrib) sont relues quatre fois par jour par `.github/workflows/update-macro.yml` et publiées sur la branche `macro-live`. Les contrats de taux et les cours du dirham sont relevés chaque matin sur TradingView par la tâche planifiée des contrats à terme (`scripts/rates-runbook.md`) et publiés sur `futures-live`. Sources, méthodes et contrôles : [MACRO.md](MACRO.md). Tests : `python3 -m unittest tests.test_macro tests.test_rates` et `node --test tests/macro-model.test.mjs`.
+Les séries officielles (FRED, portail de données de la BCE) sont relues quatre fois par jour par `.github/workflows/update-macro.yml` et publiées sur la branche `macro-live`. Les contrats de taux et les cours du dirham sont relevés chaque matin sur TradingView par la tâche planifiée des contrats à terme (`scripts/rates-runbook.md`) et publiés sur `futures-live`. Sources, méthodes et contrôles : [MACRO.md](MACRO.md). Tests : `python3 -m unittest tests.test_macro tests.test_rates` et `node --test tests/macro-model.test.mjs`.
 
 ## Rapport COT · CFTC
 
@@ -89,7 +89,7 @@ La vue [Rapports & publications](https://elchapasso.github.io/PROJECT/#publicati
 Le même workflow que le calendrier (`update-calendar.yml`, toutes les deux heures) lit les dernières publications avec `scripts/reports_lib.py` et les écrit dans `calendar-feed.json` (clé `latest`) :
 
 - USDA : WASDE et rapports NASS sur [ESMIS](https://esmis.nal.usda.gov/) (fichier texte de la dernière publication) ; ventes à l’exportation sur l’API ouverte de la FAS (`api.fas.usda.gov`, clé `DEMO_KEY` ou secret `FAS_API_KEY` du dépôt, clé gratuite sur api.data.gov) ; inspections sur USDA Market News ;
-- CONAB : tableur du dernier relevé (production de soja) ; SEA India : dernière circulaire des importations ; ANEC : dernier relevé hebdomadaire ; CFTC : positions des fonds lues sur la branche `cot-live`.
+- CONAB : tableur du dernier relevé (production de soja) ; SEA India : dernière circulaire des importations ; CFTC : positions des fonds lues sur la branche `cot-live`.
 
 NOPA (données payantes), MPOB et la Bolsa de Cereales ne publient pas de chiffres exploitables en accès libre : leur fiche donne la date et le lien de la publication. Un fichier déjà lu n’est pas relu ; une source en panne garde sa dernière lecture. La page se relit toutes les 30 minutes tant qu’elle reste ouverte. Tests : `python3 -m unittest tests.test_reports` et `node --test tests/publications-model.test.mjs`.
 
@@ -104,12 +104,11 @@ Le workflow `.github/workflows/update-calendar.yml` exécute `scripts/update-cal
 | WASDE (12 h ET) | calendrier annuel du [WAOB](https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report) | officiel |
 | NASS : Crop Progress, Crop Production, Fats & Oils, Grain Stocks, Acreage, Prospective Plantings | [calendrier NASS](https://www.nass.usda.gov/Publications/Calendar/), quatre mois glissants | officiel |
 | NOPA (midi ET) | calendrier PDF de l’année, sinon le 15 ou le jour ouvré suivant | officiel ou règle |
-| MPOB (12 h 30, Kuala Lumpur) | date annoncée sur [bepi.mpob.gov.my](https://bepi.mpob.gov.my/), sinon le 10 | officiel ou règle |
+| MPOB (12 h 30, Kuala Lumpur) | le 10, ou le lundi suivant | règle |
 | CONAB : relevé des grains | calendrier PDF annuel | officiel |
 | CONAB : progrès des récoltes | chaque lundi à 19 h (Brasília), selon le même calendrier | règle |
 | FAS Weekly Export Sales | chaque jeudi 8 h 30 ET, vendredi après un jour férié fédéral | règle |
 | FAS Oilseeds: World Markets and Trade | jour du WASDE, 12 h 15 ET | règle |
-| ANEC | dernier relevé publié, puis une semaine plus tard | officiel puis habituel |
 | SEA India, Bolsa de Cereales (jeudi), inspections USDA (lundi 11 h ET) | jour habituel, sans calendrier officiel | habituel |
 | Forex Factory | flux de la semaine en cours : USD, EUR et CNY à impact fort ou moyen, jours fériés américains | officiel |
 

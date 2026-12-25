@@ -1,7 +1,7 @@
 // Rubrique « Macro & taux » : pages Fed · États-Unis, BCE · zone euro et Risque de change (EUR/USD, EUR/MAD, USD/MAD).
 // Données : branche macro-live (FRED, BCE, Bank Al-Maghrib, workflow update-macro.yml) et branche futures-live
 // (contrats Fed Funds, €STR et cours du dirham relevés sur TradingView, scripts/rates-runbook.md), avec copies intégrées.
-import * as M from './macro-model.mjs?v=20261206-macro';
+import * as M from './macro-model.mjs?v=20261225b';
 
 const RAW = 'https://raw.githubusercontent.com/elchapasso/PROJECT/';
 const LIVE_MACRO = RAW+'macro-live/docs/terminal/live/macro-feed.json';
@@ -458,10 +458,7 @@ export function renderMacroBce(ui){
 // ---------- Page Risque de change ----------
 function fxData(){
   const eurUsd=S('eurUsd');
-  const madEurDaily=S('madEur'),madUsdDaily=S('madUsd');
-  const merge=(a,b)=>{const map=new Map(a.map(r=>[r[0],r[1]]));for(const [d,v] of b)map.set(d,v);return [...map].sort((x,y)=>x[0].localeCompare(y[0]));};
-  const eurMad=merge(R('FX_IDC:EURMAD'),madEurDaily),usdMad=merge(R('FX_IDC:USDMAD'),madUsdDaily);
-  return {eurUsd,eurMad,usdMad,bam:{eur:M.last(madEurDaily),usd:M.last(madUsdDaily)}};
+  return {eurUsd,eurMad:R('FX_IDC:EURMAD'),usdMad:R('FX_IDC:USDMAD')};
 }
 function basketStats(eurMad,usdMad){
   // Variations hebdomadaires (vendredis du relevé FX_IDC) : EUR/USD implicite = EUR/MAD ÷ USD/MAD.
@@ -521,8 +518,8 @@ export function renderMacroFx(ui){
   }));
   const kpis='<div class="mc-kpis">'+
     kpi(ui,'EUR/USD',fmt(ui,lastEu?.[1],4),lastEu?'référence BCE du '+dayLabel(lastEu[0]):'',true)+
-    kpi(ui,'EUR/MAD',fmt(ui,lastEm?.[1],4),lastEm?(fx.bam.eur?.[0]===lastEm[0]?'Bank Al-Maghrib':'cours interbancaire')+' du '+dayLabel(lastEm[0]):'')+
-    kpi(ui,'USD/MAD',fmt(ui,lastUm?.[1],4),lastUm?(fx.bam.usd?.[0]===lastUm[0]?'Bank Al-Maghrib':'cours interbancaire')+' du '+dayLabel(lastUm[0]):'')+
+    kpi(ui,'EUR/MAD',fmt(ui,lastEm?.[1],4),lastEm?'cours interbancaire'+' du '+dayLabel(lastEm[0]):'')+
+    kpi(ui,'USD/MAD',fmt(ui,lastUm?.[1],4),lastUm?'cours interbancaire'+' du '+dayLabel(lastUm[0]):'')+
     kpi(ui,'Taux directeur BAM',fmt(ui,bamRate,2,'%'),'depuis le '+dayLabel(M.BAM_DECISIONS.at(-1)[0]))+
     kpi(ui,'Écart Fed − BCE',bp(ui,policyGap),'milieu de fourchette − taux de dépôt')+
     kpi(ui,'Écart 2 ans US − zone euro',bp(ui,s2),'Treasury − AAA zone euro')+
@@ -547,7 +544,7 @@ export function renderMacroFx(ui){
   const colorize=(lines,base)=>lines.map((l,i)=>({...l,color:i===0?c[base]:i===1?c[base]:i<4?c[5]:c[6]}));
   const histories={'EUR/USD':fx.eurUsd,'EUR/MAD':fx.eurMad,'USD/MAD':fx.usdMad};
   const projectionCharts=pairs.map((p,i)=>chartPanel(ui,p.name+' · historique et cônes à 12 mois','Terme théorique (parité des taux) et bandes de probabilité 68 % et 95 % (lognormales, volatilité actuelle).',
-    lineChart(ui,colorize(projection({...p,history:histories[p.name]}),i),{unit:p.unit,periodType:'day',quickRanges:false,label:p.name+' et projection',sourceLinks:p.name==='EUR/USD'?refs(['eurUsd']):[TV,...(fx.bam.eur?[['Bank Al-Maghrib','https://www.bkam.ma/Marches/Principaux-indicateurs/Marche-des-changes/Cours-de-change/Cours-de-reference']]:[])]}))).join('');
+    lineChart(ui,colorize(projection({...p,history:histories[p.name]}),i),{unit:p.unit,periodType:'day',quickRanges:false,label:p.name+' et projection',sourceLinks:p.name==='EUR/USD'?refs(['eurUsd']):[TV]}))).join('');
   // scénarios
   const H=Math.max(7,Math.min(730,+prefs.fx.horizon||90));
   const dSpread=(prefs.fx.fedShock-prefs.fx.ecbShock)/100;
@@ -612,7 +609,7 @@ export function renderMacroFx(ui){
     '<section class="panel">'+lineChart(ui,[{label:'Fed (milieu de fourchette)',rows:ym(fedMid)},{label:'BCE (dépôt)',rows:ym(dfrM)},{label:'Bank Al-Maghrib',rows:ym(bamM)}],
       {unit:'%',periodType:'month',label:'Taux directeurs',sourceLinks:[...refs(['usTargetLow','eaDfr']),M.BAM_SOURCE]})+
     '<p class="small mc-note">Bank Al-Maghrib a maintenu son taux à 2,25 % le 22 septembre 2026 (sixième statu quo depuis la baisse de mars 2025). Le Conseil se réunit chaque trimestre ; consultez '+ui.link('https://www.bkam.ma','bkam.ma')+' pour la date de décembre. '+ui.link(M.BAM_SOURCE[1],'Communiqué du 22 septembre 2026')+'.</p></section>'+
-    sourcesPanel(ui,['eurUsd','madEur','madUsd','us2y','ea2y','usSofr','eaEstr'])+
+    sourcesPanel(ui,['eurUsd','us2y','ea2y','usSofr','eaEstr'])+
     '</div>';
 }
 

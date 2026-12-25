@@ -5,7 +5,6 @@ Sources, toutes en accès libre et sans clé :
   marchés et projections médianes du FOMC (fichiers fredgraph.csv) ;
 - Portail de données de la BCE (data-api.ecb.europa.eu) : taux directeurs, €STR, IPCH (jeu HICP depuis le 4 février 2026), chômage, PIB, salaires
   négociés, M3, crédit, courbe des taux AAA, indice de stress CISS, EUR/USD ;
-- Bank Al-Maghrib : cours de référence EUR/MAD et USD/MAD du jour (page officielle « Cours de référence »).
 
 Chaque lecteur renvoie des lignes [date ISO, valeur]. Une série BCE peut avoir plusieurs clés candidates (changement
 de composition de la zone euro) : la première qui renvoie des données récentes est retenue et notée dans l’état.
@@ -26,7 +25,6 @@ FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv"
 FRED_PAGE = "https://fred.stlouisfed.org/series/"
 ECB = "https://data-api.ecb.europa.eu/service/data/"
 ECB_PAGE = "https://data.ecb.europa.eu/data/datasets/"
-BAM_RATES = "https://www.bkam.ma/Marches/Principaux-indicateurs/Marche-des-changes/Cours-de-change/Cours-de-reference"
 
 DAILY_START = date(2022, 1, 1)
 WEEKLY_START = date(2018, 1, 1)
@@ -101,17 +99,12 @@ SERIES = {
     "eaSpfLongTerm": spec("ecb", ["SPF/Q.U2.HICP.POINT.LT.Q.AVG", "SPF/Q.U2.HICP.POINT.P60M.Q.AVG"], "q", "%",
                           "Inflation attendue à long terme (SPF)", (-2, 10), digits=2),
     "eurUsd": spec("ecb", "EXR/D.USD.EUR.SP00.A", "d", "USD/EUR", "EUR/USD · référence BCE", (.7, 1.8), True, 4, date(2018, 1, 1)),
-    # ---------- Maroc · Bank Al-Maghrib ----------
-    "madEur": spec("bam", "EUR", "d", "MAD/EUR", "EUR/MAD · cours de référence", (8, 14), digits=4),
-    "madUsd": spec("bam", "USD", "d", "MAD/USD", "USD/MAD · cours de référence", (7, 13), digits=4),
 }
 
 # Délai (jours calendaires) au-delà duquel la dernière observation est jugée ancienne, par fréquence.
 STALE_DAYS = {"d": 8, "w": 21, "m": 80, "q": 200, "a": 800}
 # Délai avant alerte (passage en échec, courriel GitHub) d’une source ou d’une série obligatoire indisponible.
-# Bank Al-Maghrib refuse les serveurs de GitHub (HTTP 403) : sa lecture est tentée sans jamais alerter ; les cours MAD
-# quotidiens viennent du relevé TradingView de la tâche planifiée (scripts/rates-runbook.md).
-ALERT_HOURS = {"fred": 48, "ecb": 48, "bam": None, "series": 72}
+ALERT_HOURS = {"fred": 48, "ecb": 48, "series": 72}
 
 
 class SourceError(ValueError):
@@ -224,45 +217,6 @@ def fetch_ecb(key, today):
     raise SourceError(f"BCE {item['ids'][0]} : " + " ; ".join(errors[-2:]))
 
 
-# ---------- Bank Al-Maghrib ----------
-def bam_rows(html):
-    """Cours de référence du tableau « Cours de référence » : {"EUR": [[date, cours]], "USD": [...]}.
-
-    Le tableau donne les deux dernières dates de fixing (colonnes « Moyen »), dans l’ordre des en-têtes.
-    """
-    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
-    text = unescape(re.sub(r"<[^>]+>", " ", text))
-    text = re.sub(r"\s+", " ", text)
-    anchor = re.search(r"Devises?", text, flags=re.I)
-    if not anchor:
-        raise SourceError("Bank Al-Maghrib : tableau des cours de référence introuvable")
-    table = text[anchor.start():anchor.start() + 6000]
-    dates = []
-    for d, m, y in re.findall(r"(\d{2})/(\d{2})/(\d{4})", table[:400]):
-        iso = date(int(y), int(m), int(d)).isoformat()
-        if iso not in dates:
-            dates.append(iso)
-    if not dates:
-        raise SourceError("Bank Al-Maghrib : dates de fixing introuvables")
-    number = r"(\d{1,2},\d{2,5})"
-    patterns = {"EUR": rf"\bEURO?\b\s+{number}(?:\s+{number})?", "USD": rf"DOLLAR\s+U\.?\s?S\.?\s?A\.?\s+{number}(?:\s+{number})?"}
-    out = {}
-    for code, pattern in patterns.items():
-        match = re.search(pattern, table, flags=re.I)
-        if not match:
-            raise SourceError(f"Bank Al-Maghrib : ligne {code} introuvable")
-        values = [float(v.replace(",", ".")) for v in match.groups() if v]
-        out[code] = sorted([[dates[i], values[i]] for i in range(min(len(values), len(dates)))])
-    for (d1, eur), (d2, usd) in zip(out["EUR"], out["USD"]):
-        if d1 == d2 and not .85 <= eur / usd <= 1.6:
-            raise SourceError(f"Bank Al-Maghrib : EUR/USD implicite incohérent le {d1} ({eur / usd:.3f})")
-    return out
-
-
-def fetch_bam():
-    return bam_rows(get(BAM_RATES, timeout=60))
-
-
 # ---------- Contrôles et fusion ----------
 def is_stale(last, freq, today):
     return (today - date.fromisoformat(last)).days > STALE_DAYS[freq]
@@ -293,13 +247,6 @@ def compress_steps(rows):
         if not out or out[-1][1] != v or i == len(rows) - 1:
             out.append([d, v])
     return out
-
-
-def merge_append(current, fetched):
-    """Fusion par date (Bank Al-Maghrib : la page ne donne que les deux derniers fixings). La source l’emporte."""
-    rows = {d: v for d, v in current}
-    rows.update({d: v for d, v in fetched})
-    return [[d, rows[d]] for d in sorted(rows)]
 
 
 def parse_instant(text):
