@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:02:16.663Z",
+  "updatedAt": "2026-12-25T07:16:43.874Z",
   "items": [
     {
       "id": "2026-12-24-mys-fcpo-4685-midi",
@@ -22,6 +22,116 @@
       "morocco": "Pour nos achats : la palme reste ferme à l’approche de janvier ; avec Bursa fermée vendredi, les offres CIF Casablanca risquent d’être rares et peu compétitives jusqu’au 28 décembre.",
       "source": "Reuters (via Business Recorder)",
       "url": "https://www.brecorder.com/news/40455133/palm-oil-heads-for-second-straight-weekly-gains"
+    },
+    {
+      "id": "2026-12-24-mys-fcpo-4733-neuf-semaines",
+      "date": "2026-12-24",
+      "time": "Clôture Kuala Lumpur",
+      "product": "palm",
+      "origin": "mys",
+      "category": "trade",
+      "title": "FCPO mars clôture à 4 733 MYR/t (+54, +1,15 %), plus haut de neuf semaines, et gagne 3,95 % sur la semaine avant Noël",
+      "summary": "Jeudi, le contrat de mars sur Bursa Malaysia Derivatives a fini à 4 733 MYR/t (environ 1 138,84 USD/t), en hausse de 54 ringgits, sa meilleure clôture depuis neuf semaines ; il gagne 3,95 % sur la semaine, deuxième hausse hebdomadaire d’affilée. Les opérateurs citent l’huile de soja de Chicago (+0,46 %), des exportations fermes, une production qui ralentit, le réapprovisionnement chinois avant le Nouvel An lunaire et la taxe malaisienne à l’export abaissée ; le brut en repli et un marché clairsemé ont freiné la hausse. Bursa est fermé le 25 décembre et rouvre le 28.",
+      "number": "4 733 MYR/t",
+      "variation": "+54 MYR (+1,15 %) ; +3,95 % sur la semaine",
+      "period": "Séance du 24 déc. 2026",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "La palme suit la fermeté de l’huile de soja et parie sur la baisse saisonnière de la production malaisienne pour entamer des stocks records ; les achats chinois avant le Nouvel An lunaire soutiennent les exportations.",
+      "caveat": "Un nouveau recul du brut, qui rend la palme moins attractive pour le biodiesel, ou des exportations de fin décembre décevantes face à des stocks encore records effaceraient la hausse de la semaine.",
+      "morocco": "Pour nos achats : la palme a pris près de 4 % en ringgits en une semaine, ce qui réduit sa décote face aux huiles de soja et de tournesol ; les offres pour janvier-février devraient refléter ce niveau à la réouverture du 28 décembre.",
+      "source": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40455179/palm-oil-posts-nearly-4-weekly-gains-highest-close-in-nine-weeks"
+    },
+    {
+      "id": "2026-12-24-us-cbot-veille-noel",
+      "date": "2026-12-24",
+      "time": "Clôture Chicago",
+      "product": "sbo",
+      "origin": "us",
+      "category": "trade",
+      "title": "CBOT, veille de Noël : l’huile de soja gagne 9 à 15 points mais perd 45 points sur la semaine, le soja cède jusqu’à 7¾ cents",
+      "summary": "Jeudi, en séance écourtée, les contrats d’huile de soja ont gagné 9 à 15 points, mais l’échéance de janvier recule de 45 points sur la semaine. Le soja de janvier a fini à 12,79 USD/bu (−5¾ cents) et celui de mars à 12,76½ USD/bu (−7¾ cents), après des ventes en fin de séance ; le tourteau perd 0,80 à 2,70 USD. Les engagements d’exportation de soja américain atteignent 38,79 Mt, soit 82 % de l’objectif de l’USDA contre 75 % en moyenne à cette date. Chicago est fermé vendredi.",
+      "number": "+9 à +15 points",
+      "variation": "huile : −45 points sur la semaine (janvier) ; soja janvier −5¾ ¢ à 12,79 USD/bu",
+      "period": "Séance du 24 déc. 2026",
+      "impact": "mixed",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "La graine cède aux prises de bénéfices avant le congé, tandis que l’huile se raffermit à peine en séance ; sur la semaine, elle reste en baisse avec le pétrole, ce qui laisse la référence des huiles sud-américaines sans élan.",
+      "caveat": "Une reprise du brut ou la confirmation d’une sécheresse au Brésil relancerait la graine et l’huile à la réouverture du 28 décembre.",
+      "morocco": "Pour nos achats : l’huile de Chicago bouge peu, donc le coût de remplacement de l’huile argentine ou brésilienne reste proche de celui de la semaine ; les fixations sur le CBOT restent peu liquides jusqu’au 28 décembre.",
+      "source": "Barchart (via TradingView)",
+      "url": "https://www.tradingview.com/news/barchart:dc598a507094b:0-soybeans-fade-into-the-christmas-eve-close/"
+    },
+    {
+      "id": "2026-12-24-world-oman-deux-petroliers",
+      "date": "2026-12-24",
+      "time": "13:14 GMT",
+      "product": "freight",
+      "origin": "world",
+      "category": "geo",
+      "title": "Golfe d’Oman : deux pétroliers visés au mouillage près de Sohar et de Shinas, plusieurs victimes à bord de l’un d’eux",
+      "summary": "Jeudi, un pétrolier au mouillage à 22 milles nautiques au nord de Sohar a été touché par un projectile inconnu et compte plusieurs victimes, selon l’agence britannique UKMTO. Un second, au mouillage devant Shinas près de la frontière émiratie, n’a finalement pas été atteint : c’est le remorqueur amarré à son flanc qui a été frappé, sans blessé. Ces attaques prolongent la hausse des incidents contre des navires de commerce depuis une semaine, alors que Washington presse Téhéran de conclure un accord.",
+      "number": "2 pétroliers",
+      "variation": "22 milles au nord de Sohar ; devant Shinas",
+      "period": "24 déc. 2026",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Chaque attaque près des zones de transbordement d’Ormuz entretient les surprimes d’assurance et immobilise des tankers, ce qui soutient les taux des navires produits et des chimiquiers qui transportent aussi les huiles.",
+      "caveat": "Un accord entre Washington et Téhéran ou une accalmie durable des attaques ferait retomber la prime de risque sur le fret.",
+      "morocco": "Pour nos achats : pas d’effet direct sur les routes vers Casablanca, mais la tension garde les tankers MR et les chimiquiers chers ; le fret des lots d’Asie et d’Amérique du Sud est à reconfirmer auprès du courtier avant toute fixation.",
+      "source": "Reuters (via gCaptain)",
+      "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    },
+    {
+      "id": "2026-12-24-world-soutes-gibraltar-meteo",
+      "date": "2026-12-24",
+      "time": "09:00 GMT",
+      "product": "freight",
+      "origin": "world",
+      "category": "logistics",
+      "title": "Soutes : le mauvais temps bloque les arrivées à Gibraltar, une douzaine de navires en attente ; 13 à 18 jours de délai à Singapour",
+      "summary": "Selon ENGINE, le mauvais temps a suspendu jeudi le trafic entrant à Gibraltar, où une douzaine de navires attendent leurs soutes ; l’agent portuaire MH Bland prévient de possibles retards et le combustible y reste rare, avec plus d’une semaine de délai conseillée. À Singapour, VLSFO et HSFO sont difficiles à obtenir, les créneaux ayant été réservés avant Noël : il faut compter 13 à 18 jours pour le VLSFO, dont le prix recule de 7 USD/t. Le Brent cède 1,11 USD à 90,21 USD/b.",
+      "number": "≈ 12 navires en attente",
+      "variation": "VLSFO Singapour −7 USD/t ; délai 13-18 jours",
+      "period": "24 déc. 2026, 09:00 GMT",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Gibraltar est l’escale de soutage des navires qui entrent en Méditerranée ou touchent Casablanca : l’attente y ajoute des jours d’immobilisation, même si le prix du VLSFO baisse avec le brut.",
+      "caveat": "Le retour d’un temps calme à Gibraltar et la fin des fêtes à Singapour résorberaient l’attente en quelques jours ; un brut plus bas allège le coût des soutes.",
+      "morocco": "Pour nos achats : risque de quelques jours de retard pour les navires qui soutent à Gibraltar avant Casablanca ; vérifier les dates d’arrivée des lots attendus début janvier et la clause de surestaries.",
+      "source": "ENGINE",
+      "url": "https://www.engine.online/news/global-market-update-24-dec-85fe"
+    },
+    {
+      "id": "2026-12-24-us-chine-treve-juillet-2027",
+      "date": "2026-12-24",
+      "time": "",
+      "product": "soy",
+      "origin": "us",
+      "category": "policy",
+      "title": "États-Unis-Chine : trêve commerciale prolongée jusqu’au 10 juillet 2027, Pékin s’engage toujours sur 25 Mt de soja américain par an",
+      "summary": "Washington et Pékin ont prolongé leur trêve commerciale de six mois, jusqu’au 10 juillet 2027 : ni nouvelle hausse de droits de douane ni extension des contrôles à l’export. Selon la Maison Blanche, la Chine s’est engagée à acheter au moins 25 Mt de soja américain par an jusqu’en 2028, plus au moins 17 Md USD par an d’autres produits agricoles. Le ministère chinois du Commerce a confirmé jeudi. Le Congrès a toutefois voté un durcissement des contrôles sur les puces, que Donald Trump n’a pas encore signé, et la presse officielle chinoise menace de contre-mesures.",
+      "number": "≥ 25 Mt de soja par an",
+      "variation": "trêve prolongée de six mois (au lieu du 10 janvier)",
+      "period": "Annonce des 23-24 déc. 2026",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "medium",
+      "status": "confirmed",
+      "transmission": "Le maintien des achats chinois assure un débouché au soja américain et soutient la référence de Chicago ; il retire aussi au Brésil une part de la demande chinoise au moment où sa récolte arrive.",
+      "caveat": "Si Donald Trump signe la loi sur les puces et que Pékin riposte, par exemple en freinant ses achats agricoles, la trêve pourrait être remise en cause avant juillet.",
+      "morocco": "Pour nos achats : le risque d’un choc commercial sino-américain s’éloigne pour six mois, ce qui stabilise la référence de Chicago sur laquelle se fixent l’huile de soja argentine et brésilienne ; la loi sur les puces reste le point à surveiller.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
     },
     {
       "id": "2026-12-24-world-fret-mr-platts-87000",
@@ -132,6 +242,50 @@
       "morocco": "Pour nos achats : la détente du brut allège un peu le prix des huiles et des soutes, mais ne fait pas encore baisser un fret tiré par les attaques dans le Golfe.",
       "source": "Reuters (via AsiaOne)",
       "url": "https://www.asiaone.com/money/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran"
+    },
+    {
+      "id": "2026-12-23-arg-tournesol-rosario-370",
+      "date": "2026-12-23",
+      "time": "17:02 Buenos Aires",
+      "product": "sun",
+      "origin": "arg",
+      "category": "trade",
+      "title": "Argentine : le tournesol à 370 USD/t à Rosario, 360 USD/t pour janvier en pleine récolte, 400 USD/t pour mai",
+      "summary": "Aux prix de la Bourse de commerce de Rosario du 23 décembre, le tournesol livré avant le 31 décembre se paie 370 USD/t, comme en livraison contractuelle, et 390 USD/t pour le tournesol oléique. Les livraisons de janvier et de janvier-février tombent à 360 USD/t, puis la courbe remonte à 370 USD/t en février, 380 en mars, 385 en avril et 400 USD/t en mai. Le soja reste à 580 000 pesos/t.",
+      "number": "370 USD/t",
+      "variation": "janvier 360 USD/t ; mai 400 USD/t",
+      "period": "Prix du 23 déc. 2026",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "La décote des livraisons de janvier traduit l’arrivée d’une récolte en avance : une graine abondante et moins chère permet aux usines argentines de triturer davantage et d’offrir plus d’huile de tournesol à l’export au premier trimestre.",
+      "caveat": "Des rendements décevants dans le centre du pays ou une forte demande des usines relèveraient vite les prix de janvier.",
+      "morocco": "Pour nos achats : l’huile de tournesol argentine peut redevenir une alternative à la mer Noire pour février-mars si la trituration s’accélère ; le fret depuis Rosario décidera de sa compétitivité rendue Casablanca.",
+      "source": "Bourse de commerce de Rosario (via Agrofy News)",
+      "url": "https://news.agrofy.com.ar/noticia/217281/precios-granos-rosario-trigo-sube-us-212-marzo-soja-se-mantiene-580000"
+    },
+    {
+      "id": "2026-12-23-bra-inpe-chaleur-secheresse-2-janvier",
+      "date": "2026-12-23",
+      "time": "09:53 Brasília",
+      "product": "soy",
+      "origin": "bra",
+      "category": "weather",
+      "title": "Brésil : 60 à 130 mm de pluie en moins et +2 à +5 °C attendus jusqu’au 2 janvier au Mato Grosso et au Goiás, en plein remplissage",
+      "summary": "La prévision du CPTEC/INPE émise le 20 décembre annonce, du 20 décembre au 2 janvier, des pluies inférieures à la normale de 60 à 130 mm dans une partie du Mato Grosso et du Goiás, de 30 à 90 mm au Mato Grosso do Sul et de 10 à 90 mm au Matopiba, avec des températures moyennes de 2 à 5 °C au-dessus des normales et des maximales de 33 à 38 °C dans le Centre-Ouest. De nombreuses parcelles du Mato Grosso sont en remplissage des grains. Un retour plus large des pluies est attendu du 10 au 16 janvier ; la Conab maintient 181,6 Mt.",
+      "number": "−60 à −130 mm",
+      "variation": "+2 à +5 °C au-dessus des normales",
+      "period": "20 déc. 2026 - 2 janv. 2027",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "medium",
+      "status": "projection",
+      "transmission": "Chaleur et déficit de pluie pendant le remplissage des grains peuvent réduire les rendements du premier exportateur mondial ; la crainte d’une récolte plus faible soutient le soja et, par la trituration, l’huile.",
+      "caveat": "Des pluies plus précoces que prévu ou de bons rendements dans la récolte précoce du Mato Grosso dissiperaient la prime météo ; le Sud, très arrosé, peut compenser une partie des pertes.",
+      "morocco": "Pour nos achats : une récolte brésilienne revue en baisse renchérirait l’huile de soja sud-américaine du printemps ; c’est un risque à intégrer dans le calendrier de couverture du deuxième trimestre.",
+      "source": "Notícias Agrícolas (CPTEC/INPE)",
+      "url": "https://www.noticiasagricolas.com.br/noticia/433520"
     },
     {
       "id": "2026-12-23-arg-bcba-semis-soja-71",
@@ -6624,39 +6778,38 @@
     }
   ],
   "brief": {
-    "date": "2026-12-24",
-    "headline": "Le Brent perd 3,5 % et freine les huiles avant Noël ; la palme tient vers 4 685 MYR/t, le tournesol russe se détend et le fret des tankers MR a doublé en décembre.",
+    "date": "2026-12-25",
+    "headline": "La palme finit au plus haut de neuf semaines (4 733 MYR/t, +3,95 % sur la semaine) ; trêve sino-américaine prolongée au 10 juillet et chaleur sèche au Brésil.",
     "points": [
       {
         "complex": "soy",
         "impact": "mixed",
-        "text": "L’huile de soja de mars finit stable à 58,49 ¢/lb, freinée par le pétrole, et l’huile brésilienne FOB pour janvier perd 21,99 USD à 1 185,64 USD/t. Les ventes américaines de soja tombent au plus bas de la campagne, tandis qu’en Argentine 71 % du soja est semé, en bon état.",
+        "text": "La trêve sino-américaine est prolongée au 10 juillet 2027 avec 25 Mt de soja américain par an, et l’INPE annonce 60 à 130 mm de pluie en moins au Mato Grosso jusqu’au 2 janvier. Mais l’huile de soja de Chicago ne gagne que 9 à 15 points jeudi et perd 45 points sur la semaine avec le pétrole.",
         "ids": [
-          "2026-12-23-us-cbot-huile-58-49",
-          "2026-12-23-bra-sbo-fob-1185",
-          "2026-12-23-us-ventes-export-soja-421kt",
-          "2026-12-23-arg-bcba-semis-soja-71",
-          "2026-12-23-bra-anec-export-record-113-79"
+          "2026-12-24-us-chine-treve-juillet-2027",
+          "2026-12-23-bra-inpe-chaleur-secheresse-2-janvier",
+          "2026-12-24-us-cbot-veille-noel",
+          "2026-12-23-bra-sbo-fob-1185"
         ]
       },
       {
         "complex": "sun",
         "impact": "negative",
-        "text": "L’offre russe FOB Saint-Pétersbourg recule de 30 à 40 USD à 1 130-1 140 USD/t et l’Inde paie 20 à 30 USD de moins ; seul le Danube ukrainien gagne 10 USD. La récolte argentine, à 7,2 %, a une avance record et l’UE importe 24 % d’huile de moins depuis juillet.",
+        "text": "Peu d’affaires pendant les fêtes. En Argentine, le tournesol tombe à 360 USD/t pour janvier à Rosario, signe d’une récolte précoce et abondante ; l’offre russe FOB a reculé de 30 à 40 USD cette semaine et l’UE importe 24 % d’huile de moins depuis juillet.",
         "ids": [
+          "2026-12-23-arg-tournesol-rosario-370",
           "2026-12-23-ukr-sfo-danube-1080",
           "2026-12-22-rus-sfo-fob-1127",
-          "2026-12-23-arg-bcba-tournesol-recolte-7-2",
           "2026-12-23-eu-imports-huile-tournesol-690kt"
         ]
       },
       {
         "complex": "palm",
         "impact": "positive",
-        "text": "Le FCPO de mars a cédé 1 % mercredi à 4 678 MYR/t puis remonte à 4 685 MYR/t jeudi midi, en route pour +2,9 % sur la semaine. Le fonds des plantations indonésien voit le biodiesel 2027 vers 20 millions de kL (+19 %), et le MPOC attend 4 350-4 650 MYR/t en janvier.",
+        "text": "Le FCPO de mars finit jeudi à 4 733 MYR/t (+1,15 %), plus haut de neuf semaines, et gagne 3,95 % sur la semaine grâce au soja, à des exportations fermes et à une production qui ralentit ; Bursa rouvre le 28 décembre.",
         "ids": [
-          "2026-12-24-mys-fcpo-4685-midi",
-          "2026-12-23-mys-fcpo-4678-cloture",
+          "2026-12-24-mys-fcpo-4733-neuf-semaines",
+          "2026-12-21-mys-its-export-1-20-dec",
           "2026-12-23-idn-biodiesel-2027-20-ml",
           "2026-12-21-mys-mpoc-janvier-4350-4650"
         ]
@@ -6664,19 +6817,20 @@
       {
         "complex": "macro",
         "impact": "mixed",
-        "text": "Le Brent perd 3,46 % à 90,65 USD/b après que Donald Trump a écarté une action immédiate contre l’Iran, mais les attaques de pétroliers continuent près de Bassora et à Ormuz. L’indice MR de Platts dépasse 87 000 USD/jour, plus du double de début décembre ; le VLSFO est à 786 USD/t à Singapour et Gibraltar.",
+        "text": "Deux pétroliers visés jeudi au large d’Oman, après Bassora et Ormuz, entretiennent la prime de risque sur les tankers. À Gibraltar, le mauvais temps bloque une douzaine de navires en attente de soutes, tandis que le VLSFO de Singapour revient à 762 USD/t et que le Brent se tient vers 90 USD/b.",
         "ids": [
-          "2026-12-23-world-brent-90-65",
-          "2026-12-23-world-bassora-ormuz-petroliers",
-          "2026-12-24-world-fret-mr-platts-87000"
+          "2026-12-24-world-oman-deux-petroliers",
+          "2026-12-24-world-soutes-gibraltar-meteo",
+          "2026-12-24-world-fret-mr-platts-87000",
+          "2026-12-23-world-brent-90-65"
         ]
       }
     ],
     "watch": [
-      "25 décembre : Chicago et Kuala Lumpur fermés, Bursa rouvre le 28 ; jusqu’au 4 janvier, chaleur et temps sec annoncés au Brésil, où la récolte précoce démarre.",
-      "Jusqu’au 25 décembre au soir : trêve de Noël de 48 h entre Moscou et Kyiv, sans précision sur la mer Noire ; d’autres pauses sont prévues début janvier.",
-      "Fin décembre : droit russe à l’export d’huile de tournesol pour janvier et prix de référence indonésien du CPO, avant l’export de palme via DSI le 1er janvier.",
-      "30 décembre : entrée en application du règlement européen contre la déforestation (EUDR) pour la palme et le soja ; 10 janvier : fin de la trêve sino-américaine."
+      "28 décembre : réouverture de Bursa Malaysia et de Chicago après Noël, puis exportations malaisiennes du 1er au 25 décembre selon les inspecteurs de cargaisons.",
+      "Jusqu’au 2 janvier : chaleur et déficit de pluie au Mato Grosso et au Matopiba ; retour plus large des pluies attendu du 10 au 16 janvier selon l’INPE.",
+      "Fin décembre : droit russe à l’export d’huile de tournesol et prix de référence indonésien du CPO pour janvier ; export de palme indonésienne via DSI dès le 1er janvier.",
+      "30 décembre : application de l’EUDR à la palme et au soja ; signature ou veto de Donald Trump sur la loi américaine sur les puces, que Pékin menace de contrer."
     ]
   }
 }

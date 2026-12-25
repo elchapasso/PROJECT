@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:00:15.362Z",
+  "updatedAt": "2026-12-25T07:16:43.698Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -204,6 +204,12 @@
           "value": 786,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-vlsfo-hsfo-and-lsmgo-prices-all-rise-85ec"
+        },
+        {
+          "date": "2026-12-24",
+          "value": 762,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-lsmgo-and-hsfo-prices-fall-85f6"
         }
       ]
     },
