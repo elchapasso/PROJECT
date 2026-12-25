@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-20",
  "forexWeekEnd": "2026-12-26",
- "forexCheckedAt": "2026-12-25T09:40:17+00:00",
+ "forexCheckedAt": "2026-12-25T09:48:19+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -881,15 +881,6 @@
    "period": ""
   },
   {
-   "id": "anec-2026-11-05",
-   "kind": "anec",
-   "date": "2026-11-05",
-   "at": "2026-11-05T14:38:07.195000-03:00",
-   "url": "https://anec.com.br/article/anec-exportacoes-acumuladas-432026",
-   "status": "official",
-   "period": "Semaine 43/2026"
-  },
-  {
    "id": "nass-progress-2026-11-09",
    "kind": "nass-progress",
    "date": "2026-11-09",
@@ -930,7 +921,7 @@
    "kind": "mpob",
    "date": "2026-11-10",
    "at": "2026-11-10T12:30:00+08:00",
-   "url": "https://bepi.mpob.gov.my/",
+   "url": "https://mpob.gov.my/",
    "status": "rule",
    "period": "2026-10"
   },
@@ -1005,15 +996,6 @@
    "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
    "status": "rule",
    "period": ""
-  },
-  {
-   "id": "anec-2026-11-19",
-   "kind": "anec",
-   "date": "2026-11-19",
-   "at": "",
-   "url": "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/",
-   "status": "official",
-   "period": "Semaine 45/2026"
   },
   {
    "id": "bcba-2026-11-19",
@@ -1200,8 +1182,8 @@
    "kind": "mpob",
    "date": "2026-12-10",
    "at": "2026-12-10T12:30:00+08:00",
-   "url": "https://bepi.mpob.gov.my/",
-   "status": "official",
+   "url": "https://mpob.gov.my/",
+   "status": "rule",
    "period": "2026-11"
   },
   {
@@ -1322,15 +1304,6 @@
    "period": ""
   },
   {
-   "id": "anec-2026-12-31",
-   "kind": "anec",
-   "date": "2026-12-31",
-   "at": "",
-   "url": "https://anec.com.br/estatisticas/",
-   "status": "usual",
-   "period": ""
-  },
-  {
    "id": "bcba-2026-12-31",
    "kind": "bcba",
    "date": "2026-12-31",
@@ -1407,8 +1380,8 @@
    "kind": "mpob",
    "date": "2027-01-11",
    "at": "2027-01-11T12:30:00+08:00",
-   "url": "https://bepi.mpob.gov.my/",
-   "status": "official",
+   "url": "https://mpob.gov.my/",
+   "status": "rule",
    "period": "2026-12"
   },
   {
@@ -1668,7 +1641,7 @@
    "kind": "mpob",
    "date": "2027-02-10",
    "at": "2027-02-10T12:30:00+08:00",
-   "url": "https://bepi.mpob.gov.my/",
+   "url": "https://mpob.gov.my/",
    "status": "rule",
    "period": "2027-01"
   },
@@ -1857,7 +1830,7 @@
    "kind": "mpob",
    "date": "2027-03-10",
    "at": "2027-03-10T12:30:00+08:00",
-   "url": "https://bepi.mpob.gov.my/",
+   "url": "https://mpob.gov.my/",
    "status": "rule",
    "period": "2027-02"
   },
@@ -2073,7 +2046,7 @@
    "kind": "mpob",
    "date": "2027-04-12",
    "at": "2027-04-12T12:30:00+08:00",
-   "url": "https://bepi.mpob.gov.my/",
+   "url": "https://mpob.gov.my/",
    "status": "rule",
    "period": "2027-03"
   },
@@ -2244,7 +2217,7 @@
    "kind": "mpob",
    "date": "2027-05-10",
    "at": "2027-05-10T12:30:00+08:00",
-   "url": "https://bepi.mpob.gov.my/",
+   "url": "https://mpob.gov.my/",
    "status": "rule",
    "period": "2027-04"
   },
@@ -2492,7 +2465,7 @@
    "period": "2027-11"
   }
  ],
- "reportsCheckedAt": "2026-12-25T09:40:17+00:00",
+ "reportsCheckedAt": "2026-12-25T09:48:19+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2821,18 +2794,6 @@
    ],
    "figures": []
   },
-  "anec": {
-   "date": "2026-11-19",
-   "title": "Semaine 45/2026",
-   "url": "https://anec.com.br/biblioteca/estatisticas-semana-45-2026/",
-   "documents": [
-    {
-     "label": "Relevé (PDF)",
-     "url": "https://anec.com.br/redeilpf_content/Shipment-Flow-ANEC-Week-45-2026.pdf"
-    }
-   ],
-   "figures": []
-  },
   "cftc-cot": {
    "title": "Positions au 21/12/2026",
    "asOf": "2026-12-21",
@@ -2862,10 +2823,9 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-25T09:40:17+00:00",
+ "latestCheckedAt": "2026-12-25T09:48:19+00:00",
  "failingSince": {
-  "ANEC": "2026-12-19T18:35:06+00:00",
-  "MPOB": "2026-12-24T17:20:18+00:00",
-  "Rapports · anec": "2026-12-19T18:35:06+00:00"
+  "CONAB": "2026-12-25T09:48:19+00:00",
+  "Rapports · conab": "2026-12-25T09:48:19+00:00"
  }
 }
