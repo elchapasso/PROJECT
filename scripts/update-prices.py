@@ -81,6 +81,8 @@ def fetch_magyp(current, today, deep):
                 out.setdefault(key, []).append(row)
         except lib.SourceError as error:
             failures.append(f"{day} : {error}")
+            if not out and len(failures) >= 6:  # serveur muet : inutile d’essayer tous les jours demandés
+                raise lib.SourceError("MAGyP : aucun bulletin lisible (" + failures[-1] + ")")
         time.sleep(.8)
     if failures and len(failures) == len(days):
         raise lib.SourceError("MAGyP : aucun bulletin lisible (" + failures[-1] + ")")
