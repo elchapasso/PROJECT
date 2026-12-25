@@ -1,45 +1,37 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-25T09:35:41Z",
+ "checkedAt": "2026-12-25T09:47:28Z",
  "dataChangedAt": "2026-12-24T20:52:22Z",
  "today": "2026-12-25",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 3.0,
-   "lastSuccess": "2026-12-25T09:35:41Z"
+   "seconds": 14.1,
+   "lastSuccess": "2026-12-25T09:47:28Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.6,
-   "lastSuccess": "2026-12-25T09:35:41Z"
-  },
-  "mpob": {
-   "name": "MPOB",
-   "ok": false,
-   "seconds": 5.2,
-   "error": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2025 : redirigé vers https://mpob.gov.my/",
-   "failingSince": "2026-12-24T16:31:37Z",
-   "lastSuccess": "2026-12-24T01:31:43Z"
+   "seconds": 1.2,
+   "lastSuccess": "2026-12-25T09:47:28Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.4,
-   "lastSuccess": "2026-12-25T09:35:41Z"
+   "seconds": 0.3,
+   "lastSuccess": "2026-12-25T09:47:28Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 6.1,
-   "lastSuccess": "2026-12-25T09:35:41Z"
+   "seconds": 6.0,
+   "lastSuccess": "2026-12-25T09:47:28Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": false,
-   "seconds": 7.9,
+   "seconds": 8.1,
    "error": "MAGyP : aucun bulletin lisible (2026-09-03 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=03%2F09%2F2026 : HTTP Error 404: Not Found)",
    "failingSince": "2026-12-24T01:31:43Z",
    "lastSuccess": "2026-12-23T20:54:01Z"
@@ -177,14 +169,6 @@
    "count": 143,
    "last": "2026-11-01",
    "lastValue": 1013.64
-  },
-  "mpobCpo": {
-   "source": "mpob",
-   "status": "error",
-   "message": "https://bepi.mpob.gov.my/admin2/price_local_daily_view_cpo_msia.php?more=Y&jenis=1Y&tahun=2025 : redirigé vers https://mpob.gov.my/",
-   "count": 477,
-   "last": "2026-12-22",
-   "lastValue": 4409.5
   },
   "idPalmFob": {
    "source": "iposs",
