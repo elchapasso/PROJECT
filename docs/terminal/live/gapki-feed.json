@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-17T22:30:00Z",
-  "checkedAt": "2026-11-17T22:44:27Z",
+  "updatedAt": "2026-12-25T09:20:23Z",
+  "checkedAt": "2026-12-25T09:20:23Z",
   "unit": "kt",
   "release": {
-    "period": "2026-08",
-    "published": "2026-10-09",
-    "url": "https://gapki.id/news/2026/10/10/ekspor-sawit-agustus-2026-naik-1256-stok-turun/"
+    "period": "2026-10",
+    "published": "2026-12-18",
+    "url": "https://gapki.id/news/2026/12/21/ekspor-sawit-oktober-2026-turun-stok-meningkat/"
   },
   "months": [
     {
@@ -391,6 +391,30 @@
       "exports": 3588,
       "stock": 2214,
       "source": "https://gapki.id/news/2026/10/10/ekspor-sawit-agustus-2026-naik-1256-stok-turun/"
+    },
+    {
+      "month": "2026-09",
+      "cpo": 5467,
+      "pko": 519,
+      "food": 764,
+      "oleo": 190,
+      "biodiesel": 1323,
+      "consumption": 2277,
+      "exports": 3920,
+      "stock": 2006,
+      "source": "https://gapki.id/news/2026/11/18/ekspor-meningkat-stok-menurun/"
+    },
+    {
+      "month": "2026-10",
+      "cpo": 4837,
+      "pko": 460,
+      "food": 723,
+      "oleo": 186,
+      "biodiesel": 1340,
+      "consumption": 2249,
+      "exports": 2556,
+      "stock": 2503,
+      "source": "https://gapki.id/news/2026/12/21/ekspor-sawit-oktober-2026-turun-stok-meningkat/"
     }
   ],
   "annual": [
