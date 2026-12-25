@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-20",
  "forexWeekEnd": "2026-12-26",
- "forexCheckedAt": "2026-12-25T06:25:04+00:00",
+ "forexCheckedAt": "2026-12-25T09:40:17+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -1498,7 +1498,7 @@
    "date": "2027-01-15",
    "at": "2027-01-15T12:00:00-05:00",
    "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
-   "status": "rule",
+   "status": "official",
    "period": "2026-12"
   },
   {
@@ -1723,7 +1723,7 @@
    "date": "2027-02-16",
    "at": "2027-02-16T12:00:00-05:00",
    "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
-   "status": "rule",
+   "status": "official",
    "period": "2027-01"
   },
   {
@@ -1903,7 +1903,7 @@
    "date": "2027-03-15",
    "at": "2027-03-15T12:00:00-04:00",
    "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
-   "status": "rule",
+   "status": "official",
    "period": "2027-02"
   },
   {
@@ -2119,7 +2119,7 @@
    "date": "2027-04-15",
    "at": "2027-04-15T12:00:00-04:00",
    "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
-   "status": "rule",
+   "status": "official",
    "period": "2027-03"
   },
   {
@@ -2317,7 +2317,7 @@
    "date": "2027-05-17",
    "at": "2027-05-17T12:00:00-04:00",
    "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
-   "status": "rule",
+   "status": "official",
    "period": "2027-04"
   },
   {
@@ -2375,6 +2375,15 @@
    "period": "2027-06"
   },
   {
+   "id": "nopa-2027-06-15",
+   "kind": "nopa",
+   "date": "2027-06-15",
+   "at": "2027-06-15T12:00:00-04:00",
+   "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
+   "status": "official",
+   "period": "2027-05"
+  },
+  {
    "id": "wasde-2027-07-09",
    "kind": "wasde",
    "date": "2027-07-09",
@@ -2382,6 +2391,15 @@
    "url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
    "status": "official",
    "period": "2027-07"
+  },
+  {
+   "id": "nopa-2027-07-15",
+   "kind": "nopa",
+   "date": "2027-07-15",
+   "at": "2027-07-15T12:00:00-04:00",
+   "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
+   "status": "official",
+   "period": "2027-06"
   },
   {
    "id": "wasde-2027-08-12",
@@ -2393,6 +2411,15 @@
    "period": "2027-08"
   },
   {
+   "id": "nopa-2027-08-16",
+   "kind": "nopa",
+   "date": "2027-08-16",
+   "at": "2027-08-16T12:00:00-04:00",
+   "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
+   "status": "official",
+   "period": "2027-07"
+  },
+  {
    "id": "wasde-2027-09-10",
    "kind": "wasde",
    "date": "2027-09-10",
@@ -2400,6 +2427,15 @@
    "url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
    "status": "official",
    "period": "2027-09"
+  },
+  {
+   "id": "nopa-2027-09-15",
+   "kind": "nopa",
+   "date": "2027-09-15",
+   "at": "2027-09-15T12:00:00-04:00",
+   "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
+   "status": "official",
+   "period": "2027-08"
   },
   {
    "id": "wasde-2027-10-08",
@@ -2411,6 +2447,15 @@
    "period": "2027-10"
   },
   {
+   "id": "nopa-2027-10-15",
+   "kind": "nopa",
+   "date": "2027-10-15",
+   "at": "2027-10-15T12:00:00-04:00",
+   "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
+   "status": "official",
+   "period": "2027-09"
+  },
+  {
    "id": "wasde-2027-11-10",
    "kind": "wasde",
    "date": "2027-11-10",
@@ -2420,6 +2465,15 @@
    "period": "2027-11"
   },
   {
+   "id": "nopa-2027-11-15",
+   "kind": "nopa",
+   "date": "2027-11-15",
+   "at": "2027-11-15T12:00:00-05:00",
+   "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
+   "status": "official",
+   "period": "2027-10"
+  },
+  {
    "id": "wasde-2027-12-10",
    "kind": "wasde",
    "date": "2027-12-10",
@@ -2427,9 +2481,18 @@
    "url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
    "status": "official",
    "period": "2027-12"
+  },
+  {
+   "id": "nopa-2027-12-15",
+   "kind": "nopa",
+   "date": "2027-12-15",
+   "at": "2027-12-15T12:00:00-05:00",
+   "url": "https://www.nopa.org/resources/nopa-monthly-crush-report/",
+   "status": "official",
+   "period": "2027-11"
   }
  ],
- "reportsCheckedAt": "2026-12-25T06:25:04+00:00",
+ "reportsCheckedAt": "2026-12-25T09:40:17+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2747,13 +2810,13 @@
    ]
   },
   "sea": {
-   "date": "2026-11-16",
-   "title": "Vegetable Oil Imports – Nov.’25 – Oct.’ 26",
+   "date": "2026-12-15",
+   "title": "Vegetable Oil Imports – Nov.’25 – Nov.’ 26",
    "url": "https://seaofindia.com/import-of-veg-oils-november-2025/",
    "documents": [
     {
      "label": "Circulaire (PDF)",
-     "url": "https://seaofindia.com/wp-content/uploads/2026/10/EC-187-dt.-16.11.2026-Import-of-Veg.-Oils-Nov.25-Oct.26.pdf"
+     "url": "https://seaofindia.com/wp-content/uploads/2026/11/EC-213-dt-.-15.12.2026-Import-of-Veg-Oil-November-2026.pdf"
     }
    ],
    "figures": []
@@ -2771,25 +2834,25 @@
    "figures": []
   },
   "cftc-cot": {
-   "title": "Positions au 16/12/2026",
-   "asOf": "2026-12-16",
+   "title": "Positions au 21/12/2026",
+   "asOf": "2026-12-21",
    "figures": [
     {
      "label": "Huile de soja (ZL) · position nette des fonds",
-     "value": -3133,
+     "value": -2478,
      "unit": "contrats",
-     "previous": 1851,
+     "previous": -3133,
      "previousLabel": "semaine précédente"
     },
     {
      "label": "Graines de soja (ZS) · position nette des fonds",
-     "value": 124382,
+     "value": 137823,
      "unit": "contrats",
-     "previous": 138020,
+     "previous": 124382,
      "previousLabel": "semaine précédente"
     }
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-24",
    "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "documents": [
     {
@@ -2799,12 +2862,10 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-25T06:25:04+00:00",
+ "latestCheckedAt": "2026-12-25T09:40:17+00:00",
  "failingSince": {
-  "NOPA": "2026-12-17T22:14:45+00:00",
   "ANEC": "2026-12-19T18:35:06+00:00",
   "MPOB": "2026-12-24T17:20:18+00:00",
-  "Rapports · sea": "2026-12-15T12:48:08+00:00",
   "Rapports · anec": "2026-12-19T18:35:06+00:00"
  }
 }
