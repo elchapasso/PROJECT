@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T06:53:56Z",
-  "collectedAt": "2026-12-25T06:53:56Z",
+  "checkedAt": "2026-12-25T15:07:29Z",
+  "collectedAt": "2026-12-25T15:07:29Z",
   "articles": [
+    {
+      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+      "publishedAt": "2026-12-25T11:10:06Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Tulsa basketball player Brent Moss released by ICE after 2 days of detention - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWE56bEo1eldWRlB0SXphak5fNnVsa3M2eGZCX051NGF0WHZMZGxLb3hIQmVqWlptdnplX3c1QzJWVzYzVEhySFhjZm54c1hIc19xLTV6a0lGZ3JNZTNKZjVzdGhVRUZwc1phcWRwODdGMnVRR1ZqbTFMYWxIX0pYVFBLWGt3WnBuUWc",
@@ -60,6 +70,16 @@
       "source": "Reuters",
       "topics": [
         "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Egypt may increase wheat imports in early 2027 despite Black Sea uncertainty",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEFhWDlVZHFMcE5xQWFVS0tnNTgwaEpIaXY5ZmNZNWlNTFJUT2pueEg0YU9WR3RzVkpueFp2dS1MeXA4SjMzZFlDR1RJTTJVcXA2SnlmaEZkT0FtaUFCQmM5RzRwNEpvT0huRE5MR0J6V0VZMVV1WWpmVkFLLTdKdEgyZ1EyVXBBTmZ0ZjQwSU82RTVNLWJvUktsczZUSWJVdlR6MXJHc043c1l1RkNmQUZR",
+      "publishedAt": "2026-12-24T14:20:53Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -550,7 +570,7 @@
     {
       "title": "Delek, PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSGh3T0FvZG5xbHJFU1BDX1ByaTU4ZmxmRlZLd0ktZV9mZVM2NVo4TnNWemRVcF9oaTBtV09xRDdfQWtJOU1UMjJVY01iSU8weXZla0Rad3JWdktPWVp5Mlp4UlJjMmsyZmtuOHBKMzdYcGJpODktLWhoQnpiRWRaUGZNSm9sbTlTa2IzNEFLOTk0V0tHekJBLTFqUmF0djJMS3JrX1pmNngtWkdoZ2VoemNqYnBObzlocGVhWndlMk1fNmpDYm5IU0VFdzk",
-      "publishedAt": "2026-12-21T23:07:05Z",
+      "publishedAt": "2026-12-21T23:11:09Z",
       "source": "Reuters",
       "topics": [
         "energy"
@@ -1119,16 +1139,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "India’s Modi Meets With Zelenskyy, Discusses Black Sea Security",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
-      "publishedAt": "2026-12-18T04:21:25Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
     },
     {
       "title": "Zelenskyy tells Modi that Russia is blocking the Black Sea grain corridor",
@@ -1796,16 +1806,6 @@
       "via": "google"
     },
     {
-      "title": "Ukraine: Sunflower oil exports hit a season high",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTy1SdVJ5MVNuVUFwOXhMRUFkUWpfYWVaSFR5VzBZLVM3TWVaR1kzV3FjanJoZ1g3SFlrZ0ZDLTVKZFpXT3FHeWRoZllPTDIzbDhjdm1UNWtBNnlGZXB0eFo5aTBSSUxsS0RfN2JpVEV5dzJZZ1BEZ1RxOG1QdXNOMWRodlUyY01neGFV",
-      "publishedAt": "2026-12-09T08:00:00Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
       "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
       "publishedAt": "2026-12-08T17:06:07Z",
@@ -2225,16 +2225,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 117 to JMIC Advisory Note: 01 March – 26 November 2026",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3o4ZkxSNlh0eUNfcE1VdkMwVjgtLXVkMmVjRGZDaGJBY0xWa2VCSDQ1T0dEZFc5NXk4VUhDRFdHZENWUHhTYXRLeFlkLUZ4ZDJnTklONE93YVMtYnhTTTJvSTNVUmVoR25jSGNaTHlabGhjVUR6U1l0QmRsVEtXYzZjR055SHc",
-      "publishedAt": "2026-11-25T08:00:00Z",
-      "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2321,7 +2311,7 @@
       "channels": [
         "google"
       ],
-      "articles": 8
+      "articles": 7
     },
     {
       "name": "Fed",
