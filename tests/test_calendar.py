@@ -59,6 +59,8 @@ class Parsers(unittest.TestCase):
     def test_nopa_pdf_link(self):
         html = '<p>dates listed <a href="https://www.nopa.org/wp-content/uploads/2026/02/NOPA-ONLY-Crush-Reporting-Release-Dates-2026-FINAL.pdf">HERE</a></p>'
         self.assertTrue(lib.nopa_pdf_url(html).endswith("Release-Dates-2026-FINAL.pdf"))
+        renamed = '<a href="/s/2027-Crush-Report-Dates.pdf">2027 dates</a>'
+        self.assertEqual(lib.nopa_pdf_url(renamed), "https://www.nopa.org/s/2027-Crush-Report-Dates.pdf")
 
     def test_mpob_next_release(self):
         release, period = lib.mpob_next(fixture("mpob.html"))
@@ -175,6 +177,14 @@ class Alerts(unittest.TestCase):
         self.assertEqual(since["Forex Factory"], "2026-11-15T03:00:00+00:00")  # début de la panne conservé
         self.assertEqual(since["Rapports · wasde"], self.NOW)
         self.assertEqual(persistent, ["Forex Factory"])
+
+    def test_long_failure_alerts_only_once(self):
+        known = {"Forex Factory": "2026-11-15T03:00:00+00:00"}
+        errors = ["Forex Factory: HTTP Error 429"]
+        first = update_calendar.failing_sources(known, errors, self.NOW, "2026-11-15T13:42:00+00:00")
+        self.assertEqual(first[1], ["Forex Factory"])
+        later = update_calendar.failing_sources(known, errors, "2026-11-15T17:42:52+00:00", self.NOW)
+        self.assertEqual(later, (known, []))
 
     def test_recovered_source_leaves_the_list(self):
         since, persistent = update_calendar.failing_sources({"Forex Factory": "2026-11-14T00:00:00+00:00"}, [], self.NOW)

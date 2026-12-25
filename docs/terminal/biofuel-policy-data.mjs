@@ -1,4 +1,4 @@
-export const reviewedOn = '2026-11-13';
+export const reviewedOn = '2026-12-25';
 
 export const sources = {
   epaHistory: ['EPA · Mandats historiques', 'https://www.epa.gov/renewable-fuel-standard/renewable-fuel-annual-standards'],
@@ -12,14 +12,17 @@ export const sources = {
   idHistory: ['ESDM · Historique des livraisons', 'https://www.esdm.go.id/id/media-center/arsip-berita/mandatori-biodiesel-perkuat-ketahanan-energi-pemerintah-targetkan-stop-impor-solar-2026'],
   idAllocation: ['ESDM · Allocation initiale 2026', 'https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-tetapkan-alokasi-biodiesel-tahun-2026-sebesar-1565-juta-kl'],
   idRollout: ['ESDM · Déploiement du B50', 'https://www.esdm.go.id/id/media-center/arsip-berita/kawal-implementasi-b50-kementerian-esdm-perkuat-uji-teknis-dan-dialog-dengan-industri-otomotif'],
-  idLatest: ['ANTARA · Déclaration ESDM à l’IPOC', 'https://www.antaranews.com/berita/5850819/pemerintah-kaji-kecukupan-bahan-baku-b50-untuk-2027'],
-  idDate: ['Reuters · Cumul au 10 novembre 2026', 'https://www.newsx.com/world/update-1-indonesian-2026-biodiesel-consumption-reaches-1384-million-kl-as-of-november-10-official-says/'],
+  idLatest: ['Reuters (via Kontan) · Cumul au 9 décembre 2026 et allocation 2027', 'https://english.kontan.co.id/news/indonesia-to-set-biodiesel-allocation-of-168-million-kilolitres-for-next-year'],
   gapkiYear: ['GAPKI · Bilan 2025', 'https://gapki.id/news/2026/03/13/kinerja-sawit-2025-menguat-produksi-naik-ekspor-tembus-rp590-triliun/'],
   gapkiFeb: ['GAPKI · Janvier–février', 'https://gapki.id/news/2026/04/21/kinerja-sawit-februari-2026-melesat-produksi-konsumsi-ekspor-naik-stok-menipis/'],
   gapkiApr: ['GAPKI · Mars–avril', 'https://gapki.id/news/2026/06/29/kinerja-industri-sawit-indonesia-april-2026-menguat-produksi-dan-ekspor-naik-signifikan/'],
   gapkiJun: ['GAPKI · Mai–juin', 'https://gapki.id/news/2026/08/26/ekspor-sawit-indonesia-melonjak-64-pada-juni-2026-produksi-dan-konsumsi-ikut-naik/'],
   gapkiAug: ['GAPKI · Juillet–août', 'https://gapki.id/news/2026/10/10/ekspor-sawit-agustus-2026-naik-1256-stok-turun/'],
-  gapkiYtd: ['GAPKI · Cumul janvier–août 2026', 'https://gapki.id/news/2026/10/12/ipoc-2026-bahas-prospek-industri-sawit-dan-harga-minyak-nabati-2027/'],
+  gapkiSep: ['GAPKI · Septembre', 'https://gapki.id/news/2026/11/18/ekspor-meningkat-stok-menurun/'],
+  gapkiOct: ['GAPKI · Octobre et cumul 2026', 'https://gapki.id/news/2026/12/21/ekspor-sawit-oktober-2026-turun-stok-meningkat/'],
+  epaOct: ['EPA (via Ethanol Producer) · RIN d’octobre', 'https://ethanolproducer.com/articles/epa-205-billion-rins-generated-under-the-rfs-in-october'],
+  epaNov: ['EPA (via Biodiesel Magazine) · RIN de novembre', 'https://biodieselmagazine.com/articles/epa-201-billion-rins-generated-in-november'],
+  idFund: ['Reuters (via Business Recorder) · Fonds BPDP', 'https://www.brecorder.com/news/40454992/palm-oil-drops-as-investors-book-profits-after-two-day-jump'],
   gapkiForecast: ['GAPKI · Projections 2026 / 2027', 'https://gapki.id/news/2026/09/21/produksi-cpo-cukup-untuk-b50-tetapi-produktivitas-harus-jadi-kunci-menjaga-ekspor/'],
 };
 
@@ -61,6 +64,7 @@ export const palmMonthly = [
   ['2026-03', 1056, 'gapkiApr'], ['2026-04', 1137, 'gapkiApr'],
   ['2026-05', 1035, 'gapkiJun'], ['2026-06', 1131, 'gapkiJun'],
   ['2026-07', 1285, 'gapkiAug'], ['2026-08', 1350, 'gapkiAug'],
+  ['2026-09', 1323, 'gapkiSep'], ['2026-10', 1340, 'gapkiOct'],
 ];
 export const palmForecast = [
   ['2024', 11.447, 'Observé · GAPKI', 'gapkiYear'],
@@ -74,9 +78,12 @@ export const indonesiaDeliveries = [
   ['2023', 12.3, null, 'B35 dès février', 'idHistory'],
   ['2024', 13.2, null, 'B35', 'idHistory'],
   ['2025', 14.2, null, 'B40', 'idHistory'],
-  ['2026', 13.84, 16.75, 'B40 → B50 · cumul au 10 novembre', 'idLatest'],
+  ['2026', 15.4, 16.75, 'B40 → B50 · cumul au 9 décembre', 'idLatest'],
 ];
 export const initialAllocation2026 = 15.646372;
+
+// D4 : génération brute publiée par l’EPA, en millions de RIN (la série nette farmdoc s’arrête en septembre).
+export const grossD4 = [['2026-10', 757.87, 'epaOct'], ['2026-11', 724.77, 'epaNov']];
 
 // Catégories sélectionnées du tableau EIA, de mars à août 2026 (Mlb).
 // Cette comparaison n’est pas un total de toutes les matières premières.

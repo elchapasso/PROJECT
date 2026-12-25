@@ -144,7 +144,7 @@ function energyCharts({chart,e,link,num,formatDate,colors,series,spreadPrices,sp
   const mad = series('fx-mad', {});
   const fxRows = Object.entries(mad.values);
   const latestFx = mad.points[fxRows.at(-1)?.[0]];
-  const fx = {name:'USD/MAD', kind:'Fixing indicatif', unit:'MAD/USD', rows:fxRows, ref:[latestFx?.source||mad.source,latestFx?.url||mad.url]};
+  const fx = {name:'USD/MAD', kind:'Cours de marché', unit:'MAD/USD', rows:fxRows, ref:[latestFx?.source||mad.source,latestFx?.url||mad.url]};
   const cards = [...market,fx].map(({name,kind,unit,rows,ref}) => {
     const last = rows?.at(-1);
     const previous = rows?.at(-2);

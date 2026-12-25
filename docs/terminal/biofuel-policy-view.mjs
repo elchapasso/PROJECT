@@ -1,10 +1,10 @@
 import {
-  reviewedOn, sources, historicalGallons, adoptedBbdMandates, netD4, soyByFacility, palmMonthly,
+  reviewedOn, sources, grossD4, historicalGallons, adoptedBbdMandates, netD4, soyByFacility, palmMonthly,
   palmForecast, indonesiaDeliveries, initialAllocation2026, substituteSeries, bankEstimates,
-} from './biofuel-policy-data.mjs?v=20261114-biofuel-observations-v2';
+} from './biofuel-policy-data.mjs?v=20261225';
 import {
   MILLION_LB_TO_MT, monthlyHipGap, cumulativeNetRins,
-} from './biofuel-policy-model.mjs?v=20261114-biofuel-observations-v2';
+} from './biofuel-policy-model.mjs?v=20261225';
 
 const value = n => Number.isFinite(n) ? n : '';
 const graphLine = (label, color, points) => ({label, color:'var(--series-' + color + ')', points});
@@ -86,7 +86,10 @@ function usObservations(ui, totalSoy, canola, register) {
     ],{unit:'M RIN',periodType:'year',defaultScale:'zero'}, ['Début d’année','Stock estimé D4 + D5 (M RIN)','Statut'],
     bankEstimates.map(([year,n])=>[year,num(n,0),year===2027?'Projection':'Estimation']),['farmdoc','epaAvailable'],
     'Chaque point est une estimation du stock combiné D4 + D5 au début de l’année. Un stock plus élevé peut couvrir une partie des obligations et réduire le besoin de nouvelle génération. Le point 2027 est projeté. Le tableau officiel de l’EPA permet de consulter les D4 disponibles par millésime.');
-  return net + bank + facility +
+  const monthNames = {'2026-10':'octobre','2026-11':'novembre'};
+  const gross = ui.panel('<p class="small">Depuis la dernière mise à jour de farmdoc, l’EPA a publié la génération <strong>brute</strong> de D4 : '+
+    grossD4.map(([date,value])=>num(value,1)+' M RIN en '+monthNames[date]).join(', ')+'. Ces chiffres ne se comparent pas directement à la série nette ci-dessus.</p>'+ui.chartSources(sourceList(['epaOct','epaNov'])));
+  return net + gross + bank + facility +
     chartCard(ui, 'eia-matieres', 'Matières premières concurrentes', 'Comparaison des volumes consommés · mars à août 2026 · catégories EIA sélectionnées',
       comparisons.map(([label,list],i)=>graphLine(label,i+1,recent.map((date,m)=>({date,value:list[m]})))), {unit:'Mlb'},
       ['Mois',...comparisons.map(([label])=>label)], compRows.map(([date,...list])=>[date,...list.map(n=>num(n,0))]),['eia'],
@@ -99,27 +102,27 @@ function indonesiaObservations(ui, register) {
     [year,actual,allocation,status,sources[source][1]]);
   register('indonesie-livraisons', ['Année','Livré Md l','Allocation Md l','Période','Source'], annualRows);
   const latest = indonesiaDeliveries.at(-1);
-  const annual = chartCard(ui, 'indonesie-livraisons', 'Biodiesel · Livraisons et allocation', 'Le point 2026 correspond au cumul au 10 novembre',
+  const annual = chartCard(ui, 'indonesie-livraisons', 'Biodiesel · Livraisons et allocation', 'Le point 2026 correspond au cumul au 9 décembre',
     [
       graphLine('Livraisons annuelles',1,indonesiaDeliveries.slice(0,-1).map(point)),
-      graphLine('Livré en 2026 au 10 novembre',2,[point(latest)]),
+      graphLine('Livré en 2026 au 9 décembre',2,[point(latest)]),
       graphLine('Allocation 2026 annoncée en novembre',3,[{date:latest[0],value:latest[2]}]),
     ], {unit:'Md l',periodType:'year',defaultScale:'zero'}, ['Année','Livré (Md l)','Allocation (Md l)','Mélange / période'],
     indonesiaDeliveries.map(([year,actual,allocation,status])=>[year,num(actual,2),num(allocation,2),status]),
-    ['idHistory','idRollout','idLatest','idDate'],
-    'Les points 2021 à 2025 couvrent des années civiles complètes. En 2026, compare le cumul livré au 10 novembre à l’allocation de l’année. Le rapport entre les deux mesure l’avancement des livraisons, tandis que B40 et B50 désignent la proportion de biodiesel dans le mélange.');
+    ['idHistory','idRollout','idLatest'],
+    'Les points 2021 à 2025 couvrent des années civiles complètes. En 2026, compare le cumul livré au 9 décembre à l’allocation de l’année. Le rapport entre les deux mesure l’avancement des livraisons, tandis que B40 et B50 désignent la proportion de biodiesel dans le mélange.');
   register('indonesie-palme', ['Mois','Consommation filière biodiesel kt','Source'], palmMonthly.map(([date,kt,source])=>[date,kt,sources[source][1]]));
   register('indonesie-palme-annuelle', ['Année','Consommation Mt','Statut','Source'], palmForecast.map(([date,mt,status,source])=>[date,mt,status,sources[source][1]]));
   return kpis(ui, [
-    ['Biodiesel livré en 2026', num(latest[1],2)+' Md l', num(latest[1]/latest[2]*100,1)+' % de l’allocation annoncée · au 10 nov.'],
-    ['Palme absorbée par le biodiesel', num(palmMonthly.at(-1)[1]/1000,3)+' Mt', 'Août 2026 · GAPKI'],
-    ['Palme utilisée de janvier à août', num(palmMonthly.reduce((sum,[,kt])=>sum+kt,0)/1000,3)+' Mt', 'Somme des mois GAPKI 2026 · total publié arrondi à 9,2 Mt'],
+    ['Biodiesel livré en 2026', num(latest[1],2)+' Md l', num(latest[1]/latest[2]*100,1)+' % de l’allocation annoncée · au 9 déc.'],
+    ['Palme absorbée par le biodiesel', num(palmMonthly.at(-1)[1]/1000,3)+' Mt', 'Octobre 2026 · GAPKI'],
+    ['Palme utilisée de janvier à octobre', num(palmMonthly.reduce((sum,[,kt])=>sum+kt,0)/1000,3)+' Mt', 'Somme des mois GAPKI 2026 · cumul publié 11,870 Mt'],
     ['Scénario B50 sur douze mois', num(palmForecast.at(-1)[1],2)+' Mt', '2027 · GAPKI'],
-  ]) + annual + panel('<p class="small">L’ESDM avait initialement alloué '+num(initialAllocation2026,6)+' Md l pour 2026. Le ministère a lancé le B50 le 1er juillet 2026 avec une période de transition. Au 13 novembre, les modalités 2027 restaient en cours d’évaluation.</p>' +
-    chartSources(sourceList(['idAllocation','idRollout','idLatest']))) +
-    chartCard(ui, 'indonesie-palme', 'Huile de palme absorbée · Historique mensuel', 'GAPKI · consommation de la filière biodiesel, janvier à août 2026',
+  ]) + annual + panel('<p class="small">L’ESDM avait initialement alloué '+num(initialAllocation2026,6)+' Md l pour 2026. Le ministère a lancé le B50 le 1er juillet 2026 avec une période de transition. Pour 2027, il annonce une allocation initiale de 16,8 Md l, calée sur les capacités de production ; le fonds des plantations BPDP évoque plutôt environ 20 Md l.</p>' +
+    chartSources(sourceList(['idAllocation','idRollout','idLatest','idFund']))) +
+    chartCard(ui, 'indonesie-palme', 'Huile de palme absorbée · Historique mensuel', 'GAPKI · consommation de la filière biodiesel, janvier à octobre 2026',
       [graphLine('Consommation mensuelle',1,palmMonthly.map(([date,kt])=>({date,value:kt/1000})))], {unit:'Mt'},
-      ['Mois','Milliers de tonnes','Mt'], palmMonthly.map(([date,kt])=>[date,num(kt,0),num(kt/1000,3)]), ['gapkiFeb','gapkiApr','gapkiJun','gapkiAug','gapkiYtd'],
+      ['Mois','Milliers de tonnes','Mt'], palmMonthly.map(([date,kt])=>[date,num(kt,0),num(kt/1000,3)]), ['gapkiFeb','gapkiApr','gapkiJun','gapkiAug','gapkiSep','gapkiOct'],
       'Chaque point mesure la quantité d’huile de palme utilisée par la filière biodiesel pendant le mois. Une hausse indique que davantage de palme part vers cet usage domestique. Les chiffres sont publiés en milliers de tonnes par GAPKI et affichés en millions de tonnes.') +
     chartCard(ui, 'indonesie-palme-annuelle', 'Huile de palme absorbée · Annuel', 'Observations GAPKI, estimation 2026 et scénario 2027',
       [

@@ -1,7 +1,7 @@
 // Page « Fret » : estimation du fret vrac liquide vers Casablanca, repères publics,
 // cotations courtier (navigateur uniquement) et actualités du fret.
 import {SERIES, PROFILES, ROUTES, latest, estimateRoute, calibrationFactor, checkFreightFeed} from './freight-model.mjs?v=20261114-fret';
-import {validateEnergySnapshot} from './energy-news-view.mjs?v=20261114-v2';
+import {validateEnergySnapshot} from './energy-news-view.mjs?v=20261225';
 
 const LIVE = 'https://raw.githubusercontent.com/elchapasso/PROJECT/news-live/docs/terminal/freight-feed.json';
 const BUNDLED = new URL('./freight-feed.json', import.meta.url).href;
@@ -444,4 +444,18 @@ export function bindFreight(root, ui, render) {
     }
   });
   if (!lastRead || Date.now() - lastRead > 15 * 60_000) refreshFreight();
+}
+
+// ---------- Prix rendu Casablanca ----------
+export const loadFreight = () => refresh();
+// Fret estimé d’une origine à une date, sur la route de référence choisie dans la page Fret et calé sur la dernière cotation courtier.
+export function landedFreight(routeId, date) {
+  const route = ROUTES.find(r => r.id === routeId);
+  const legId = route && refLeg(route);
+  const leg = route && legEstimate(route, legId, date);
+  if (!leg) return null;
+  const cal = calibration(route);
+  const factor = cal?.factor ?? 1;
+  return {low: leg.low * factor, high: leg.high * factor, mid: (leg.low + leg.high) / 2 * factor, calibrated: !!cal,
+    label: route.port + ' · ' + (isAlt(route, legId) ? route.alt.label : route.legs.find(l => l.id === legId).label)};
 }

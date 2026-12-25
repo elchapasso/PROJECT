@@ -1,18 +1,24 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {gapkiFeed} from '../docs/terminal/gapki-data.mjs';
+import {gapkiFeed as bundled} from '../docs/terminal/gapki-data.mjs';
 import {validateGapkiFeed, gapkiMissingMonths, gapkiYearToDate, gapkiStockResiduals, newerGapkiFeed} from '../docs/terminal/gapki-model.mjs';
 
+// Les cas chiffrés portent sur la version d’août 2026 du flux ; la copie intégrée actuelle est contrôlée à part.
+const gapkiFeed = {...bundled, updatedAt: '2026-11-17T22:30:00Z', checkedAt: '2026-11-17T22:30:00Z', months: bundled.months.filter(r => r.month <= '2026-08'),
+  release: {period: '2026-08', published: '2026-10-09', url: 'https://gapki.id/news/2026/10/10/ekspor-sawit-agustus-2026-naik-1256-stok-turun/'}};
 const today = '2026-11-17';
 const clone = () => structuredClone(gapkiFeed);
 const month = (feed, m) => feed.months.find(r => r.month === m);
 
 test('la copie intégrée passe tous les contrôles', () => {
-  const {errors, warnings} = validateGapkiFeed(gapkiFeed, {today});
+  const {errors, warnings} = validateGapkiFeed(bundled, {today: '2026-12-25'});
   assert.deepEqual(errors, []);
   assert.deepEqual(warnings, []);
-  assert.equal(gapkiFeed.months[0].month, '2024-01');
-  assert.equal(gapkiFeed.release.period, gapkiFeed.months.at(-1).month);
+  assert.equal(bundled.months[0].month, '2024-01');
+  assert.equal(bundled.release.period, bundled.months.at(-1).month);
+  // Cumuls publiés par GAPKI pour janvier-octobre 2026.
+  const year = bundled.months.filter(r => r.month.startsWith('2026') && r.month <= '2026-10');
+  assert.equal(year.reduce((s, r) => s + r.exports, 0), 29846);
 });
 
 test('les cumuls 2024 égalent le bilan annuel et l’équation des stocks boucle', () => {

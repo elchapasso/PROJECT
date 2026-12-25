@@ -242,7 +242,7 @@ def nass_url(month: date) -> str:
 
 def nopa_dates(text: str) -> list[date]:
     """PDF « Statistics Reporting Dates » de NOPA : « For Calendar Year 2026 … Thursday, January 15 … »."""
-    year = re.search(r"Calendar Year (\d{4})", text)
+    year = re.search(r"Calendar Year\s+(\d{4})", text) or re.search(r"\b(20\d{2})\b", text)
     if not year:
         raise ValueError("NOPA : année du calendrier introuvable")
     months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
@@ -254,7 +254,7 @@ def nopa_dates(text: str) -> list[date]:
 
 
 def nopa_pdf_url(html: str) -> str:
-    match = re.search(r'href="([^"]+Release-Dates[^"]+\.pdf)"', html, flags=re.I)
+    match = re.search(r'href="([^"]*(?:Release|Crush-Report)-Dates[^"]*\.pdf)"', html, flags=re.I)
     if not match:
         raise ValueError("NOPA : lien du calendrier PDF introuvable")
     return urljoin(NOPA_URL, unescape(match[1]))

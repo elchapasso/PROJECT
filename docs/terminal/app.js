@@ -1,11 +1,11 @@
 
-import {AS_OF,labels,products,origins,groups,sources,seedEvents,seedCalendar,seedBalances,seedPrices,metrics,periodTypes,pairs,scoreWeights} from './data.js?v=20261114-news';
-import {emptyStore,byDate,unique,eventKey,balanceKey,quoteKey,pct,addDays,monthShift,stamp,allows,sentiment,align,corrReturns,balancesWithRatios,safeURL,validEvent,validBalance,validQuote,validCalendar,parseStore,previousPeriod,referenceDate} from './model.js?v=20261114-news';
+import {AS_OF,labels,products,origins,groups,sources,seedEvents,seedCalendar,seedBalances,seedPrices,metrics,periodTypes,pairs,scoreWeights} from './data.js?v=20261225';
+import {emptyStore,byDate,unique,eventKey,balanceKey,quoteKey,pct,addDays,monthShift,stamp,allows,sentiment,align,corrReturns,balancesWithRatios,safeURL,validEvent,validBalance,validQuote,validCalendar,parseStore,previousPeriod,referenceDate} from './model.js?v=20261225';
 import {mpobHistory,mpobHistorySources,seaHistory,seaHistorySources} from './palm-history.js?v=20261110-mpob';
-import {gapkiFeed as bundledGapkiFeed} from './gapki-data.mjs?v=20261117-gapki';
+import {gapkiFeed as bundledGapkiFeed} from './gapki-data.mjs?v=20261225';
 import {validateGapkiFeed,gapkiFeedRank,gapkiRows,gapkiLabels,gapkiPublished,gapkiMissingMonths,gapkiYearToDate} from './gapki-model.mjs?v=20261117-gapki';
 import {biofuelReleaseDate,biofuelSeries,biofuelNativeSeries} from './biofuels.js';
-import {renderBiofuelPolicy,bindBiofuelPolicy} from './biofuel-policy-view.mjs?v=20261114-biofuel-observations-v2';
+import {renderBiofuelPolicy,bindBiofuelPolicy} from './biofuel-policy-view.mjs?v=20261225';
 import {chinaSoybeanImports,chinaSoybeanSources} from './demand-history.js?v=20261111-market-close';
 import {indiaOrigins} from './india-origins.js';
 import {usSoyHistory} from './us-soy-history.js?v=20261109-soja';
@@ -18,19 +18,22 @@ import {sunflowerHistory,sunflowerSources} from './sunflower-history.js?v=202611
 import {GASOIL_KG_PER_LITRE,spreadLegPoints} from './spread-model.mjs?v=20261113-marges';
 import {eurUsdSource,spreadLegs} from './spread-definitions.mjs?v=20261113-marges';
 import {spreadPrices,priceFeed} from './spread-live.mjs?v=20261113-marges';
-import {importance,topStories,sentimentSeries,priceReaction,marketReading,oilUsdSeries,sparkline} from './news-insights.mjs?v=20261118-actu';
+import {importance,topStories,sentimentSeries,priceReaction,marketReading,oilUsdSeries,sparkline} from './news-insights.mjs?v=20261225';
 import {sourceAlerts} from './price-feed.mjs?v=20261113-futures';
 import {focusSpreads,focusRows,focusStats,focusWindow,focusAverage,focusInputs,checkFocusParams} from './spread-focus.mjs?v=20261113-marges';
-import {focusMargins} from './margin-focus.mjs?v=20261113-marges';
+import {focusMargins} from './margin-focus.mjs?v=20261225';
 
-import {renderBalanceView,bindBalanceView} from './balance-view.mjs?v=20261112-tournesol';
+import {renderBalanceView,bindBalanceView} from './balance-view.mjs?v=20261225';
 import {renderCbotArgView,bindCbotArgView} from './cbot-arg-view.mjs?v=20261112-simulateur';
 import {renderCotView,bindCotView,cotCalendarEntries} from './cot-view.mjs?v=20261112-cot';
 import {feedEntries,toCasablanca,dateStatusLabels,FOREX_CALENDAR_URL,casablanca} from './calendar-model.mjs?v=20261114-calendrier';
 import {publicationCards,publicationGroups,cardSpec,nextDates,latestFor,figureDigits} from './publications-model.mjs?v=20261114-publications';
 
-import {renderEnergyNews,bindEnergyNews,refreshEnergyNews} from './energy-news-view.mjs?v=20261114-v2';
-import {renderFreight,bindFreight,refreshFreight} from './freight-view.mjs?v=20261114-fret';
+import {renderEnergyNews,bindEnergyNews,refreshEnergyNews} from './energy-news-view.mjs?v=20261225';
+import {renderFreight,bindFreight,refreshFreight} from './freight-view.mjs?v=20261225';
+import {renderLandedCost,bindLandedCost} from './landed-cost-view.mjs?v=20261225';
+import {validRows,bopoRows,buildTicks,applyLiveQuotes} from './live-quotes.mjs?v=20261225';
+import {latestFundamentals,applyFundamentals} from './fundamentals-model.mjs?v=20261225';
 import {renderMacroFed,renderMacroBce,renderMacroFx,bindMacro,refreshMacro} from './macro-view.mjs?v=20261206-macro';
 
 const root=document.querySelector('#terminal');
@@ -57,7 +60,7 @@ const iconPaths={
 };
 const icon=(name,size=17)=>'<svg class="ico" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+iconPaths[name]+'"/></svg>';
 const menu=[
-  ['Terminal',[['overview','Marché & actualités','news'],['macro','Énergie & géopolitique','bolt'],['fret','Fret','ship'],['publications','Rapports & publications','report'],['calendar','Calendrier','calendar']]],
+  ['Terminal',[['overview','Marché & actualités','news'],['macro','Énergie & géopolitique','bolt'],['fret','Fret','ship'],['rendu','Prix rendu Casablanca','target'],['publications','Rapports & publications','report'],['calendar','Calendrier','calendar']]],
   ['Macro & taux',[['fed','Fed · États-Unis','bank'],['bce','BCE · Zone euro','euro'],['change','Risque de change MAD','fx']]],
   ['Complexes',[['soy','Soja & dérivés','leaf'],['sun','Tournesol','sun'],['palm','Palme','drop']]],
   ['Analyse',[['balances','Bilans offre / demande','table'],['demand','Demande','grain'],['cot','Rapport COT · CFTC','users'],['cross','Comparaisons & spreads','chart'],['cbot-arg','Simulateur CBOT – ARG','calc'],['biofuels','Biocarburants','drop']]],
@@ -73,8 +76,8 @@ const state={
   page:'overview',filters:{...FILTERS},theme:'light',mobile:false,chart:'daily',pubGroup:'all',
   indiaOriginPeriod:Object.keys(indiaOrigins).at(-1),indiaOriginMode:'volume',
   soyFamily:'soy',soyOrigin:'us',brazilSoyView:'monthly',sunFamily:'sun',sunOrigin:'ukr',sunView:'',seasonYears:{},
-  originTab:{},query:'',newsComplex:'all',newsOrigin:'',newsImpact:'',newsWindow:'30',newsLimit:60,newsSort:'recent',newsView:'full',newsSeen:'',
-  crossView:'spreads',crossPair:'0',crossRange:'8',crossMode:'index',crossA:'wb-sbo',crossB:'wb-palm',
+  originTab:{},query:'',newsComplex:'all',newsOrigin:'',newsImpact:'',newsWindow:'30',newsLimit:30,newsSort:'recent',newsView:'full',newsSeen:'',
+  crossView:'spreads',crossPair:'0',crossRange:'120',crossMode:'index',crossA:'wb-sbo',crossB:'wb-palm',
   month:calendarToday().slice(0,7),editType:'events',
 };
 try{if(localStorage.getItem('olea-theme')==='dark')state.theme='dark';}catch{}
@@ -93,6 +96,10 @@ const newsSeenBefore=readSeen();
 const newsReadNow=new Set();
 const isNewsNew=r=>newsSeenBefore!==null&&!newsSeenBefore.has(r.id)&&!newsReadNow.has(r.id);
 function rememberSeen(ids){try{localStorage.setItem(newsSeenKey,JSON.stringify([...new Set([...(readSeen()||[]),...ids])].slice(-4000)));}catch{}}
+// Cotations quotidiennes du bandeau, des rapports et du simulateur (live-quotes.mjs).
+const liveRows=Object.fromEntries(Object.entries(spreadPrices).map(([id,rows])=>[id,validRows(rows)]));
+liveRows.bopo=bopoRows(liveRows);
+let fundamentals=null;
 const fullEvents=()=>unique([...seedEvents,...newsFeed.items,...data.events],eventKey).sort(byDate);
 const fullBalances=()=>balancesWithRatios(unique([...seedBalances,...data.balances],balanceKey));
 let calendarFeed=null;
@@ -408,14 +415,15 @@ function filters(){
   select('status',labels.status,state.filters.status,'Tous les statuts','data-filter')+
   (Object.values(state.filters).some(Boolean)?action('reset','Réinitialiser','ghost'):'')+'</div>';
 }
+// Date la plus récente entre les cotations et les actualités, sans dépasser le jour même.
+const dataDate=()=>[...['zl','fcpo','eurUsd','arSoyOil'].map(id=>liveRows[id]?.at(-1)?.[0]),newsFeed.items[0]?.date].filter(d=>d&&d<=calendarToday()).sort().at(-1)??asOf();
 function shell(body){
-  const priceIds=['bo','zs','sm','fcpo-jan27','cpo-south-cash','brent-daily','wti-daily','fx-eur','fx-mad','rape-feb27','sbo-arg-official','wb-sbo','wb-palm','dce','go','ho'];
-  const ticks=priceIds.map(id=>{
-    const s=series(id,{}), dates=Object.keys(s.values),last=dates.at(-1),prev=dates.at(-2);
-    const change=pct(s.values[last],s.values[prev]);const direction=change>0?'positive':change<0?'negative':'muted';
-    return '<div class="tick" title="'+e(last?displayPeriod(last,s.grain)+' · '+s.points[last].source+' · '+s.definition:'Série non disponible')+'"><span>'+e(s.name)+'</span><div><b class="num">'+num(s.values[last],2)+'</b><small class="'+direction+'">'+(change===null?e(last?s.unit:'Non dispo.'):e(percent(change)))+'</small></div></div>';
+  const ticks=buildTicks(liveRows,calendarToday()).map(t=>{
+    const direction=t.change>0?'positive':t.change<0?'negative':'muted';
+    const change=t.change===null?'':t.absolute?sign(t.change,0):percent(t.change);
+    return '<a class="tick" href="#'+t.page+'" title="'+e(t.name+' · '+formatDate(t.date)+(t.previousDate?' · variation depuis le '+formatDate(t.previousDate):''))+'"><span>'+e(t.name)+'</span><div><b class="num">'+num(t.value,t.digits)+'</b><small>'+e(t.unit)+'</small></div><time datetime="'+t.date+'">'+e(newsShortDate(t))+(change?' · <span class="num '+direction+'">'+e(change)+'</span>':'')+'</time></a>';
   }).join('');
-  return '<div class="shell'+(state.mobile?' nav-open':'')+'"><aside class="sidebar" aria-label="Navigation principale"><a class="brand" href="#overview"><img src="./favicon.svg?v=20261109-ui" alt=""><div><strong>Oléa Terminal</strong><small>Intelligence de marché</small></div></a><nav class="navlist">'+menu.map(([group,items])=>'<p class="navlabel">'+e(group)+'</p>'+items.map(([key,title,ico])=>'<a class="navlink '+(state.page===key?'active':'')+'" '+(state.page===key?'aria-current="page"':'')+' href="#'+key+'">'+icon(ico)+e(title)+'</a>').join('')).join('')+'</nav><div class="sidefoot"><a class="navlink '+(state.page==='sources'?'active':'')+'" href="#sources">'+icon('database')+' Sources & données</a><small>Casablanca · Veille de marché</small></div></aside><div class="workarea"><header class="topbar"><div class="topbar-left">'+action('menu',icon('menu'),'icon mobile-toggle','aria-label="Ouvrir le menu" aria-expanded="'+state.mobile+'"')+'<span class="crumb"><span>Terminal / </span><strong>'+e(nav[state.page])+'</strong></span></div><div class="actions"><span class="snapshot"><span class="dot"></span>Données au '+e(formatDate(asOf()))+'</span>'+action('theme',icon(state.theme==='dark'?'sun':'moon'),'icon','aria-label="Changer de thème" title="Changer de thème"')+action('add',icon('plus')+' <span>Ajouter une donnée</span>','primary','aria-label="Ajouter une donnée"')+'</div></header><div class="ticker" aria-label="Repères datés">'+ticks+'</div><main class="content" id="main">'+(['overview','biofuels','demand','balances','cbot-arg','cot','publications','macro','fret','fed','bce','change'].includes(state.page)||state.page==='cross'&&state.crossView!=='pairs'?'':filters())+body+'<footer class="footer"><span>OLÉA TERMINAL · VEILLE SOURCÉE · AFRICA/CASABLANCA</span><span><a href="#sources">Sources et couverture</a> · Données datées</span></footer></main></div></div><dialog id="detail" class="dialog"></dialog><dialog id="entry" class="dialog"></dialog><div id="printout" class="printonly"></div><div id="toast" class="toast" role="status" hidden></div>';
+  return '<div class="shell'+(state.mobile?' nav-open':'')+'"><aside class="sidebar" aria-label="Navigation principale"><a class="brand" href="#overview"><img src="./favicon.svg?v=20261109-ui" alt=""><div><strong>Oléa Terminal</strong><small>Intelligence de marché</small></div></a><nav class="navlist">'+menu.map(([group,items])=>'<p class="navlabel">'+e(group)+'</p>'+items.map(([key,title,ico])=>'<a class="navlink '+(state.page===key?'active':'')+'" '+(state.page===key?'aria-current="page"':'')+' href="#'+key+'">'+icon(ico)+e(title)+'</a>').join('')).join('')+'</nav><div class="sidefoot"><a class="navlink '+(state.page==='sources'?'active':'')+'" href="#sources">'+icon('database')+' Sources & données</a><small>Casablanca · Veille de marché</small></div></aside><div class="workarea"><header class="topbar"><div class="topbar-left">'+action('menu',icon('menu'),'icon mobile-toggle','aria-label="Ouvrir le menu" aria-expanded="'+state.mobile+'"')+'<span class="crumb"><span>Terminal / </span><strong>'+e(nav[state.page])+'</strong></span></div><div class="actions"><span class="snapshot"><span class="dot"></span>Données au '+e(formatDate(dataDate()))+'</span>'+action('theme',icon(state.theme==='dark'?'sun':'moon'),'icon','aria-label="Changer de thème" title="Changer de thème"')+action('add',icon('plus')+' <span>Ajouter une donnée</span>','primary','aria-label="Ajouter une donnée"')+'</div></header><div class="ticker" aria-label="Repères datés">'+ticks+'</div><main class="content" id="main">'+(['overview','biofuels','demand','balances','cbot-arg','cot','publications','macro','fret','rendu','palm','sources','fed','bce','change'].includes(state.page)||state.page==='cross'&&state.crossView!=='pairs'?'':filters())+body+'<footer class="footer"><span>OLÉA TERMINAL · VEILLE SOURCÉE · AFRICA/CASABLANCA</span><span><a href="#sources">Sources et couverture</a> · Données datées</span></footer></main></div></div><dialog id="detail" class="dialog"></dialog><dialog id="entry" class="dialog"></dialog><div id="printout" class="printonly"></div><div id="toast" class="toast" role="status" hidden></div>';
 }
 
 
@@ -645,6 +653,8 @@ function renderMarket(){
     '<div id="news-feed">'+section('Flux d’actualités',rows.length+' actualité'+(rows.length>1?'s':'')+' · '+scope)+newsToolbar()+newsFeedHtml(rows)+'</div>'+
     section('Prix et agenda','Prix des huiles et prochaines publications')+marketPrices();
 }
+// Publications qui complètent une série historique (fundamentals-feed.json).
+const recentSources=block=>(fundamentals?.[block]??[]).map(row=>[row.source+' · '+displayPeriod(row.month,'month'),row.url]);
 function monthlyHistory(title,rows,names,sourceLinks,note){
   const period=displayPeriod(rows[0][0],'month')+' – '+displayPeriod(rows.at(-1)[0],'month');
   const lines=names.map((label,i)=>({label,color:colors[i],points:rows.map(([date,...values])=>({date,value:values[i]/1000,tonnes:values[i]}))}));
@@ -658,10 +668,11 @@ function mpobHistoryPanel(){
   const latest=mpobHistory.at(-1).slice(1);
   const previous=mpobHistory.at(-2).slice(1);
   const names=['Stocks fin de mois','Production de CPO','Exportations d’huile de palme'];
-  return section('Malaisie · Bilan MPOB d’octobre','Publié le 10 novembre 2026 · données provisoires')+
-    '<div class="grid3">'+names.map((name,i)=>panel('<h3>'+e(name)+'</h3><p>'+num(latest[i]/1e6,3)+' Mt</p><p class="small">'+e(sign(pct(latest[i],previous[i]),2)+' % m/m')+'</p>')).join('')+'</div>'+
+  const month=mpobHistory.at(-1)[0],release=fundamentals?.mpob?.findLast(row=>row.month===month);
+  return section('Malaisie · Bilan MPOB · '+displayPeriod(month,'month'),'Publié le '+formatDate(release?.published??'2026-11-10')+' · données provisoires'+(release?.change?' · variations MPOB, après révision du mois précédent':''))+
+    '<div class="grid3">'+names.map((name,i)=>panel('<h3>'+e(name)+'</h3><p>'+num(latest[i]/1e6,3)+' Mt</p><p class="small">'+e(sign(release?.change?.[['stocks','production','exports'][i]]??pct(latest[i],previous[i]),2)+' % m/m')+'</p>')).join('')+'</div>'+
     monthlyHistory('Malaisie · Historique MPOB',mpobHistory,names,
-    mpobHistorySources);
+    [...mpobHistorySources,...recentSources('mpob')]);
 }
 // Indonésie · bilans GAPKI (milliers de tonnes, null = non publié). La copie intégrée sert de secours ;
 // la branche gapki-live porte la version tenue à jour par la tâche planifiée décrite dans GAPKI.md.
@@ -796,7 +807,7 @@ function renderBiofuels(){
     })+
     '<div id="bio-eia" tabindex="-1">'+section('États-Unis · Consommation saisonnière EIA','Comparaison de janvier à décembre, en millions de tonnes.')+
     '<p class="small">Chaque courbe représente une année. Clique sur une année dans la légende pour l’afficher ou la masquer. Les mois masqués par l’EIA ou encore non publiés restent vides.</p>'+
-    '<p class="small">'+link(eiaFeedstocks,'EIA · Feedstocks Consumed for Production of Biofuels')+' · Publication du '+e(formatDate(biofuelReleaseDate))+'.</p>'+
+    '<p class="small">'+link(eiaFeedstocks,'EIA · Feedstocks Consumed for Production of Biofuels')+' · Publication du '+e(formatDate(fundamentals?.eia?.at(-1)?.published??biofuelReleaseDate))+'.</p>'+
     Object.keys(eiaBiofuelCharts).map(eiaBiofuelHistory).join('')+'</div>';
 }
 function indiaOriginChart(title,rows,column,share,source){
@@ -833,13 +844,13 @@ function renderIndiaOrigins(){
     '<p class="analysis-text">Palme : huile brute, oléine RBD et huile brute de palmiste. Soja et tournesol : brut et raffiné lorsque ventilés par SEA. Le bulletin 2023/24 ventile le soja et le tournesol bruts. « Autres origines » reprend le regroupement publié par SEA.</p>';
 }
 function renderDemand(){
-  const indiaEstimates=seedEvents.filter(event=>event.id.startsWith('market-1104-ind-'));
+  const indiaNews=fullEvents().filter(r=>r.origin==='ind'&&r.date>=addDays(newsToday(),-45)&&r.date<=newsToday()).sort((a,b)=>b.intensity-a.intensity||byRecent(a,b)).slice(0,6).sort(byRecent);
   return head('Analyse','Demande','Suivez les importations indiennes d’huiles végétales et comparez la saisonnalité des importations chinoises de graines de soja.')+
     monthlyHistory('Inde · Importations SEA India',seaHistory,['Huile de palme','Huile de tournesol','Huile de soja'],
-      seaHistorySources,'Le total palme inclut CPO, oléine brute et RBD, et huile de palmiste brute. Le soja et le tournesol incluent les volumes raffinés comptabilisés par SEA. La révision 2024/25 intègre les flux du Népal.')+
-    section('Inde · Estimations d’octobre','Négociants interrogés par Reuters · le tableau SEA suit les publications officielles')+panel(eventRows(indiaEstimates))+
+      [...seaHistorySources,...recentSources('india')],'Le total palme inclut CPO, oléine brute et RBD, et huile de palmiste brute. Le soja et le tournesol incluent les volumes raffinés comptabilisés par SEA. La révision 2024/25 intègre les flux du Népal. Octobre 2026 : palme et soja arrondis à la centaine de tonnes par la source.')+
+    section('Inde · Actualités de la demande','Fiches les plus fortes des 45 derniers jours')+panel(eventRows(indiaNews))+
     renderIndiaOrigins()+
-    seasonalHistory('Chine · Importations de graines de soja',chinaSoybeanImports,chinaSoybeanSources,
+    seasonalHistory('Chine · Importations de graines de soja',chinaSoybeanImports,[...chinaSoybeanSources,...recentSources('china')],
       '<p class="analysis-text">Douanes chinoises (GACC), toutes origines. Une courbe par année civile depuis 2020. Les mois non publiés restent vides.</p>',3);
 }
 const soyFamilies={soy:'Graines de soja · Soybeans',sbo:'Huile de soja · Soyoil'};
@@ -881,7 +892,10 @@ const usSoyYearbook='https://www.ers.usda.gov/data-products/oil-crops-yearbook';
 const usSoyNass='https://esmis.nal.usda.gov/publication/fats-and-oils-oilseed-crushings-production-consumption-and-stocks';
 const usSoyTrade='https://www.census.gov/foreign-trade/data/dataproducts.html';
 function usSoyDisplayRows(family){
-  return usSoyHistory[family].map(([date,imports,exports,domestic])=>{
+  // NOPA paraît plusieurs semaines avant le commerce extérieur : ses mois récents s’affichent sans attendre.
+  const known=new Set(usSoyHistory[family].map(([date])=>date));
+  const recent=[...nopaHistory.keys()].filter(date=>!known.has(date)&&date>usSoyHistory[family].at(-1)[0]).sort().map(date=>[date,null,null,null]);
+  return [...usSoyHistory[family],...recent].map(([date,imports,exports,domestic])=>{
     const nopa=nopaHistory.get(date);
     return family==='soy'?[date,imports,exports,nopa?.crush??null]:[date,imports,exports,domestic,nopa?.stocks??null];
   });
@@ -950,7 +964,7 @@ function argentinaSoyPanels(family){
     'Le commerce couvre les graines hors semences (NCM 12019000). Les volumes douaniers sont exprimés en poids net. La trituration reprend les volumes effectivement traités selon la SAGyP.';
   const fob=series('sbo-arg-official',{}),lastFob=Object.keys(fob.values).at(-1);
   const fobPanel=oil?panel('<h3>FOB officiel · Huile de soja brute</h3><p>'+valueCell(fob.values[lastFob],fob.unit,2)+'</p><p class="small">'+e(formatDate(lastFob))+' · '+link(fob.points[lastFob].url,fob.points[lastFob].source)+'</p>'):
-    panel('<h3>Fourchette FOB · Novembre 2026</h3><p>468,45 à 476,35 USD/t</p><p class="small">Cotations du 5 novembre 2026 · '+link('https://www.bolsadecereales.com/fob','Bolsa de Cereales de Buenos Aires')+'</p>');
+    panel('<h3>FOB officiel · Graines de soja</h3><p>'+valueCell(liveRows.arSoySeed.at(-1)[1],'USD/t',2)+'</p><p class="small">'+e(formatDate(liveRows.arSoySeed.at(-1)[0]))+' · '+link(spreadObservationUrl('arSoySeed',{date:liveRows.arSoySeed.at(-1)[0]}),spreadLegs.arSoySeed.source)+'</p>');
   const bcr=oil?'3,88 Mt d’huile embarquées':'5,31 Mt de graines embarquées';
   return section(products[family]+' · Argentine','Janvier 2020 – septembre 2026 · millions de tonnes métriques')+
     seasonYearPicker(years)+'<div class="grid2 flow">'+charts.join('')+'</div>'+
@@ -1292,7 +1306,7 @@ function renderPairs(){
   const deltaSpread=prior&&common?spread-(prior.a-prior.b):null;
   const mode=state.crossMode==='spread'&&common?'spread':'index';
   const priceDict=Object.fromEntries(Object.entries(seedPrices).map(([k,s])=>[k,s.name]));
-  const seriesOptions=Object.fromEntries(pairs.map((p,i)=>[String(i),pairLabel(p)]));
+  const seriesOptions=Object.fromEntries(pairs.flatMap((p,i)=>p.slice(0,2).every(id=>Object.keys(series(id,{}).values).length>1)&&seedPrices[p[0]].grain===seedPrices[p[1]].grain?[[String(i),pairLabel(p)]]:[]));
   seriesOptions.custom='Paire personnalisée';
   const changes=mode==='spread'?[{label:a.name+' moins '+b.name,color:colors[0],points:rows.map(r=>({date:r.date,value:r.a-r.b}))}]:[
     {label:a.name,color:colors[0],points:rows.map(r=>({date:r.date,value:100*r.a/first.a}))},
@@ -1369,8 +1383,33 @@ function renderCross(){
 
 
 const validBrief=b=>!!b&&typeof b.headline==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(b.date??'')&&Array.isArray(b.points)&&b.points.every(p=>typeof p?.text==='string'&&Object.hasOwn(labels.impact,p.impact));
+// Publications mensuelles et cotations FOB (fundamentals-feed.json) : la plus récente des deux copies l’emporte.
+const RAW_DATA='https://raw.githubusercontent.com/elchapasso/PROJECT/';
+const readData=async url=>{
+  try{
+    const response=await fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(7000)});
+    return response.ok?await response.json():null;
+  }catch{return null;}
+};
+const seriesTargets={mpobHistory,seaHistory,nopaHistory,chinaSoybeanImports,biofuelNativeSeries,biofuelSeries,seedPrices};
+async function refreshMarketData(){
+  const [live,bundled,rates,energy]=await Promise.all([
+    readData(RAW_DATA+'news-live/docs/terminal/fundamentals-feed.json'),readData('./terminal/fundamentals-feed.json?v=20261225'),
+    readData(RAW_DATA+'futures-live/docs/terminal/live/rates-futures.json'),readData(RAW_DATA+'energy-news-live/docs/terminal/live/energy-news.json')]);
+  const feed=latestFundamentals([live,bundled],{today:calendarToday()});
+  const before=JSON.stringify([fundamentals?.updatedAt,['usdMad','eurMad','brent','wti'].map(id=>liveRows[id]?.at(-1))]);
+  if(feed){fundamentals=feed;applyFundamentals(feed,seriesTargets);}
+  for(const [id,rows] of [['usdMad',rates?.series?.['FX_IDC:USDMAD']],['eurMad',rates?.series?.['FX_IDC:EURMAD']],['brent',energy?.spot?.brent],['wti',energy?.spot?.wti]]){
+    const valid=validRows(rows);
+    if(valid.length)liveRows[id]=valid;
+  }
+  applyLiveQuotes(seedPrices,liveRows,spreadLegs);
+  const after=JSON.stringify([fundamentals?.updatedAt,['usdMad','eurMad','brent','wti'].map(id=>liveRows[id]?.at(-1))]);
+  // Pas de nouveau rendu pendant une saisie ou une fenêtre ouverte.
+  if(before!==after&&!root.querySelector('dialog[open]')&&!document.activeElement?.matches('input,textarea,select'))render();
+}
 const liveNewsFeed='https://raw.githubusercontent.com/elchapasso/PROJECT/news-live/docs/terminal/news-feed.json';
-const newsPages=['overview','soy','sun','sources','fret'];
+const newsPages=['overview','soy','sun','demand','sources','fret'];
 async function refreshNews(){
   // La branche news-live porte la veille du jour ; la copie intégrée au site sert de secours. La plus récente l’emporte.
   const read=async url=>{
@@ -1409,7 +1448,7 @@ async function refreshCalendar(){
   }
   if(feed)calendarFeed=feed;
   calendarFeedLoaded=true;
-  if(['calendar','overview','publications'].includes(state.page)&&!root.querySelector('dialog[open]'))render();
+  if(['calendar','overview','publications','sources'].includes(state.page)&&!root.querySelector('dialog[open]'))render();
 }
 function calendarCoverage(){
   const week=calendarFeed?.forexWeekStart?
@@ -1502,7 +1541,7 @@ function getReport(end=calendarToday(),kind='weekly'){
   const scope=reportScope(end,kind);
   const weekly=kind==='weekly';
   const rows=eventsFor().filter(r=>r.date>=scope.start&&r.date<=end&&checkedStatus(r));
-  const seriesIds=weekly?['fcpo-jan27','bo','zs','sm','brent-daily','wti-daily','fx-eur','fx-mad','rape-feb27','sbo-arg-official']:['wb-sbo','wb-palm','wb-sm','wb-soy','brent','wti'];
+  const seriesIds=weekly?['bo','sbo-arg-official','sfo-arg-fob','fcpo-jan27','palm-idn-fob','zs','sm','brent-daily','wti-daily','fx-eur','fx-mad']:['wb-sbo','wb-palm','wb-sm','wb-soy','brent','wti'];
   const pricePeriod=end.slice(0,7);
   const prices=seriesIds.flatMap(id=>{
     const s=series(id),dates=Object.keys(s.values).filter(k=>weekly?k>=scope.start&&k<=end:k===pricePeriod).sort();
@@ -1511,7 +1550,7 @@ function getReport(end=calendarToday(),kind='weekly'){
     const previous=weekly?Object.keys(s.values).filter(k=>k<date).sort().at(-1):monthShift(date,-1);
     const year=weekly?null:monthShift(date,-12);
     const point=s.points[date];
-    return [s.name+' · '+num(s.values[date])+' '+s.unit+' ('+displayPeriod(date,s.grain)+')'+(previous&&s.values[previous]!==undefined?' · '+percent(pct(s.values[date],s.values[previous]))+' vs '+displayPeriod(previous,s.grain):'')+(year&&s.values[year]!==undefined?' · '+percent(pct(s.values[date],s.values[year]))+' a/a':'')+' ['+point.source+'] '+point.url];
+    return [s.name+' · '+num(s.values[date],s.values[date]<20?4:2)+' '+s.unit+' ('+displayPeriod(date,s.grain)+')'+(previous&&s.values[previous]!==undefined?' · '+percent(pct(s.values[date],s.values[previous]))+' vs '+displayPeriod(previous,s.grain):'')+(year&&s.values[year]!==undefined?' · '+percent(pct(s.values[date],s.values[year]))+' a/a':'')+' ['+point.source+'] '+point.url];
   });
   const snapshots=balancesFor().filter(r=>r.date<=asOf()&&(weekly?r.date>=scope.start&&r.date<=end:r.periodType==='month'?r.period===pricePeriod:r.date>=scope.start&&r.date<=end));
   const fundamental=unique(snapshots.filter(r=>['production','ending','exports','crush','ratio'].includes(r.metric)).sort((a,b)=>a.date.localeCompare(b.date)),r=>[r.product,r.origin,r.metric,r.periodType,r.variant,r.source].join('|')).sort(byDate).slice(0,12).map(r=>{
@@ -1565,6 +1604,39 @@ function briefHtml(print=false){
     return print?'<section><h2>'+e(g.name)+'</h2>'+limited+content+'</section>':panel('<h2>'+e(g.name)+'</h2>'+limited+content);
   }).join('');
 }
+// Fraîcheur de chaque flux : [nom, fréquence attendue, date de la dernière donnée, retard admis en jours, détail].
+const lastDate=(...ids)=>ids.map(id=>liveRows[id]?.at(-1)?.[0]).filter(Boolean).sort().at(-1)??null;
+const monthEnd=month=>month?addDays(monthShift(month,1)+'-01',-1):null;
+function dataHealth(){
+  const failing=calendarFeed?.failingSince??{},failed=Object.keys(failing);
+  const prices=priceFeed.status?sourceAlerts(priceFeed.status):[];
+  return [
+    ['Actualités et synthèse du jour','Chaque matin, lundi à samedi',newsFeed.items[0]?.date??null,3,newsFeed.brief?'Synthèse du '+formatDate(newsFeed.brief.date):''],
+    ['Contrats à terme (CBOT, FCPO, ICE, NYMEX)','Chaque matin, mardi à samedi',lastDate('zl','fcpo'),5,'Relevé TradingView contrôlé'],
+    ['FOB Argentine','Jours ouvrés argentins',lastDate('arSoyOil'),6,''],
+    ['FOB palme Indonésie et Malaisie','Jours ouvrés',lastDate('idPalmFob','myPalmFob'),6,''],
+    ['Fixings BCE','Jours ouvrés',lastDate('eurUsd'),5,''],
+    ['Dirham','Chaque matin, mardi à samedi',lastDate('usdMad'),5,'Cours de marché, pas le fixing Bank Al-Maghrib'],
+    ['Pétrole spot (EIA via FRED)','Jours ouvrés, avec quelques jours de décalage',lastDate('brent'),10,''],
+    ['Calendrier et rapports officiels','Toutes les deux heures',calendarFeed?.reportsCheckedAt?.slice(0,10)??null,2,failed.length?'Sources à relire : '+failed.map(name=>name.replace('Rapports · ','').toUpperCase()).filter((n,i,l)=>l.indexOf(n)===i).join(', '):'Toutes les sources répondent'],
+    ['MPOB · Malaisie','Mensuel, vers le 10',monthEnd(mpobHistory.at(-1)[0]),42,displayPeriod(mpobHistory.at(-1)[0],'month')],
+    ['GAPKI · Indonésie','Mensuel, environ deux mois après',monthEnd(gapkiFeed.release.period),85,displayPeriod(gapkiFeed.release.period,'month')],
+    ['SEA India','Mensuel, vers le 15',monthEnd(seaHistory.at(-1)[0]),47,displayPeriod(seaHistory.at(-1)[0],'month')],
+    ['NOPA · États-Unis','Mensuel, vers le 15',monthEnd([...nopaHistory.keys()].sort().at(-1)),47,displayPeriod([...nopaHistory.keys()].sort().at(-1),'month')],
+    ['WASDE · USDA','Mensuel, vers le 10',fullBalances().filter(r=>r.source==='USDA WASDE').map(r=>r.date).sort().at(-1),35,''],
+  ].map(row=>{
+    const [,,date,limit]=row,age=date?Math.round((Date.parse(calendarToday())-Date.parse(date))/864e5):null;
+    return {row,age,state:date===null?'loading':age<=limit?'ok':'late'};
+  }).concat(prices.map(a=>({row:[a.name,'Collecte automatique',a.lastSuccess?.slice(0,10)??null,0,'La source ne répond pas ; les prix déjà publiés restent affichés'],state:'failed'})));
+}
+function healthPanel(){
+  const rows=dataHealth(),count=state=>rows.filter(r=>r.state===state).length;
+  const badges={ok:['À jour','positive'],late:['En retard','mixed'],failed:['Source en panne','negative'],loading:['Chargement','pending']};
+  return section('État des données','Date de la dernière donnée de chaque flux')+panel('<div class="health-summary">'+
+    ['ok','late','failed'].filter(count).map(k=>badge(badges[k][1],count(k)+' · '+badges[k][0].toLowerCase())).join('')+'</div>'+
+    table(['Flux','Rythme','Dernière donnée','État'],rows.map(({row:[name,rhythm,date,,detail],state})=>[
+      e(name)+(detail?'<small>'+e(detail)+'</small>':''),e(rhythm),date?e(formatDate(date)):'—',badge(badges[state][1],badges[state][0])])));
+}
 function renderSources(){
   const priceList=Object.keys(seedPrices).map(id=>{
     const s=series(id,{}),last=Object.keys(s.values).at(-1),source=s.points[last]?.source||s.source;
@@ -1574,6 +1646,7 @@ function renderSources(){
     '<div class="grid3">'+panel('<span class="eyebrow">Événements sourcés</span><b class="num">'+fullEvents().length+'</b><span class="muted">Publications et observations</span>','metric')+
     panel('<span class="eyebrow">Points fondamentaux</span><b class="num">'+fullBalances().length+'</b><span class="muted">Révisions comprises</span>','metric')+
     panel('<span class="eyebrow">Séries de prix</span><b class="num">'+priceList.filter(p=>p[2]!=='Non disponible').length+' / '+priceList.length+'</b><span class="muted">Au moins une observation</span>','metric')+'</div>'+
+    healthPanel()+
     section('Registre de données','Conservez une sauvegarde JSON pour retrouver vos ajouts sur un autre appareil.')+panel('<p class="analysis-text">Les ajouts, les données BCE synchronisées et les rapports archivés sont enregistrés dans ce navigateur. Le jeu initial comprend des données publiées ou des estimations identifiées. Les flux sous licence nécessitent une alimentation autorisée.</p><div class="toolbar">'+action('add',icon('plus')+' Ajouter une donnée','primary')+action('sync-fx',icon('refresh')+' Actualiser la BCE','ghost')+action('backup',icon('download')+' Sauvegarde JSON','ghost')+'<label class="button" for="import-data">Importer JSON</label><input class="sr" id="import-data" type="file" accept=".json,application/json"></div><p class="small">L’actualisation BCE récupère des taux de référence quotidiens pour EUR/USD, USD/BRL et USD/CNY.</p>')+
     section('Catalogue des séries','Prix physiques et cotations datées, avec leur unité d’origine')+panel(table(['Série','Unité','Dernière observation','Source'],priceList))+
     section('Répertoire des sources','Accès aux publications et aux sources sous licence')+panel(table(['Source','Périmètre','Couverture'],Object.entries(sources).map(([name,v])=>[link(v.url,name),e(v.scope),name==='BCE'?'Actualisation via API':fullEvents().some(r=>r.source===name)||fullCalendar().some(r=>r.source===name&&r.date)?'Publication citée':'À renseigner'])));
@@ -1583,9 +1656,13 @@ function renderSources(){
 const energyUi={e,icon,chart,link,num,formatDate,colors,series,spreadPrices,spreadLegs};
 const freightUi={e,icon,chart,link,num,formatDate,colors,section,panel,empty,csv,toast:text=>toast(text),newsItem,
   freightEvents:()=>fullEvents().filter(r=>r.product==='freight'&&r.date>=addDays(newsToday(),-60)&&r.date<=newsToday()).sort(byRecent)};
+const landedUi={e,icon,chart,link,num,formatDate,colors,head,section,csv,toast:text=>toast(text),
+  legSource:id=>({source:spreadLegs[id].source,url:spreadLegs[id].url}),
+  landed:()=>({rowsById:liveRows,quotes:fundamentals?.fob??[],today:calendarToday()})};
 const macroUi={e,icon,chart,link,num,formatDate,colors,section,panel,empty,table,toast:text=>toast(text)};
 const pageRender={
   overview:renderMarket,soy:()=>renderComplex('soy'),sun:()=>renderComplex('sun'),palm:renderPalm,
+  rendu:()=>renderLandedCost(landedUi),
   publications:renderPublications,macro:()=>renderEnergyNews(energyUi),fret:()=>renderFreight(freightUi),
   fed:()=>renderMacroFed(macroUi),bce:()=>renderMacroBce(macroUi),change:()=>renderMacroFx(macroUi),
   balances:renderBalances,demand:renderDemand,cot:renderCot,cross:renderCross,'cbot-arg':renderCbotArg,biofuels:renderBiofuels,calendar:renderCalendar,sources:renderSources,
@@ -1608,6 +1685,7 @@ function render(){
   bindEnergyNews(root,energyUi,render);
   bindFreight(root,freightUi,render);
   bindMacro(root,macroUi,render);
+  bindLandedCost(root,landedUi,render);
   if(focusFilter)root.querySelector('[data-filter="'+CSS.escape(focusFilter)+'"]')?.focus({preventScroll:true});
   if(focusControl)root.querySelector('[data-control="'+CSS.escape(focusControl)+'"]')?.focus({preventScroll:true});
 }
@@ -1781,7 +1859,7 @@ const controlActions={
     if(key==='sunOrigin'&&value!==state.sunOrigin)state.sunView='';
     state[key]=value;
     if(key==='newsComplex')state.newsOrigin='';
-    if(key.startsWith('news'))state.newsLimit=60;
+    if(key.startsWith('news'))state.newsLimit=30;
     if(key==='newsSort'||key==='newsView')try{localStorage.setItem('olea-news-prefs',JSON.stringify({sort:state.newsSort,view:state.newsView}));}catch{}
     render();
   },
@@ -1859,14 +1937,14 @@ const controlActions={
   'news-filter':el=>{
     const complex=el.dataset.complex,origin=el.dataset.origin||'';
     const same=state.newsComplex===complex&&state.newsOrigin===origin;
-    state.newsComplex=same?'all':complex;state.newsOrigin=same?'':origin;state.newsLimit=60;
+    state.newsComplex=same?'all':complex;state.newsOrigin=same?'':origin;state.newsLimit=30;
     render();
     document.getElementById('news-feed')?.scrollIntoView({behavior:'smooth',block:'start'});
   },
-  'news-reset':()=>{Object.assign(state,{newsComplex:'all',newsOrigin:'',newsImpact:'',query:'',newsSeen:'',newsLimit:60});render();},
+  'news-reset':()=>{Object.assign(state,{newsComplex:'all',newsOrigin:'',newsImpact:'',query:'',newsSeen:'',newsLimit:30});render();},
   'news-mark-read':()=>{for(const r of fullEvents())newsReadNow.add(r.id);state.newsSeen='';render();toast('Toutes les fiches sont marquées comme lues.');},
   'news-copy':copyNewsItem,
-  'news-more':()=>{state.newsLimit+=60;render();},
+  'news-more':()=>{state.newsLimit+=30;render();},
   backup:()=>download('olea_registre.json',JSON.stringify(data,null,2),'application/json'),
   'copy-brief':copyBrief,
   'sync-fx':syncFX,
@@ -1919,13 +1997,15 @@ root.addEventListener('change',event=>{
   }
   render();
 });
+applyLiveQuotes(seedPrices,liveRows,spreadLegs);
 window.addEventListener('hashchange',()=>{state.page=readPage();state.mobile=false;render();window.scrollTo(0,0);});
 render();
+refreshMarketData();
 refreshCalendar();
 refreshNews();
 refreshGapki();
 // Rapports et calendrier relus toutes les 30 minutes tant que la page est affichée.
-setInterval(()=>{if(document.visibilityState==='visible'){refreshCalendar();refreshNews();refreshGapki();}},30*60*1000);
+setInterval(()=>{if(document.visibilityState==='visible'){refreshCalendar();refreshNews();refreshGapki();refreshMarketData();}},30*60*1000);
 setInterval(()=>{if(document.visibilityState==='visible'&&state.page==='macro')refreshEnergyNews();},15*60*1000);
 setInterval(()=>{if(document.visibilityState==='visible'&&state.page==='fret')refreshFreight();},15*60*1000);
 setInterval(()=>{if(document.visibilityState==='visible'&&['fed','bce','change'].includes(state.page))refreshMacro(true);},30*60*1000);

@@ -777,3 +777,12 @@
 .news-row .news-source{font-size:11px;justify-self:end;text-align:right}
 @media(max-width:1100px){.essentials{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.news-row{grid-template-columns:44px 14px minmax(0,1fr);}.news-row-tags{grid-column:3}.news-row-title{grid-column:1/-1}.news-row .intensity,.news-row .news-source{grid-column:auto;justify-self:start}.brief-points li{grid-template-columns:minmax(0,1fr)}}
+/* Bandeau de cotations */
+@media(min-width:761px){.ticker{grid-auto-columns:minmax(176px,1fr)}}a.tick span{white-space:nowrap}a.tick{color:var(--text);text-decoration:none!important}a.tick:hover{background:var(--surface2)}.tick time{display:block;margin-top:3px;font-size:10px;color:var(--sub)}
+/* Prix rendu Casablanca */
+.landed-cards .metric b small{font-size:12px;color:var(--muted);letter-spacing:0}.landed-origin{margin:3px 0 5px;font-size:13px;font-weight:650}
+.landed-table{min-width:860px}.landed-table td{vertical-align:middle}.landed-table td.num{white-space:nowrap}.landed-group th{background:var(--surface)!important;color:var(--copper)!important;padding-top:16px!important;letter-spacing:.04em}
+.landed-best td{background:color-mix(in srgb,var(--green) 6%,transparent)}.landed-input{width:96px;padding:6px 8px;text-align:right}.landed-note{margin-top:12px}.landed-input::placeholder{color:var(--muted);opacity:1}
+.landed-settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}.landed-settings .field{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--muted)}.landed-settings small{font-size:11px;line-height:1.4}
+/* État des données */
+.health-summary{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}

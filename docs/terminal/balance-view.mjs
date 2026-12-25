@@ -1,5 +1,5 @@
-import {balanceSections,balanceProducts,balanceOrigins,balanceRows,worldBalances,soyBalances,supplyFields,useFields} from './balance-data.mjs?v=20261112-tournesol';
-import {applyBalanceShock,balanceContributions,balanceInputFields,calculateBalance,normalizeCampaignLabel,parseBalanceVolume,readBalanceScenarios,scenarioName} from './balance-model.mjs?v=20261111-visualisations';
+import {balanceSections,balanceProducts,balanceOrigins,balanceRows,worldBalances,soyBalances,supplyFields,useFields} from './balance-data.mjs?v=20261225';
+import {applyBalanceShock,balanceContributions,balanceInputFields,calculateBalance,normalizeCampaignLabel,parseBalanceVolume,readBalanceScenarios,scenarioName} from './balance-model.mjs?v=20261225';
 
 const localKey='olea-balance-scenarios-v1';
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

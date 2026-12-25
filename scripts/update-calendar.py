@@ -222,18 +222,20 @@ def source_name(error: str) -> str:
     return error.split(": ", 1)[0]
 
 
-def failing_sources(known: dict, errors: list[str], now: str):
+def failing_sources(known: dict, errors: list[str], now: str, checked_before: str | None = None):
     """Début de l’échec en cours pour chaque source en panne, et sources en panne depuis ALERT_AFTER_HOURS.
 
     Une source qui répond de nouveau sort de la liste ; une panne passagère (limite de débit, serveur surchargé)
-    est signalée sans faire échouer le passage, puisque les dates déjà connues restent affichées."""
+    est signalée sans faire échouer le passage, puisque les dates déjà connues restent affichées. Une panne durable
+    n’alerte qu’une fois : au premier passage après le délai (`checked_before` est l’heure du passage précédent)."""
     since = {}
     for error in errors:
         name = source_name(error)
         since[name] = known.get(name, now)
     limit = timedelta(hours=ALERT_AFTER_HOURS)
     persistent = sorted(name for name, start in since.items()
-                        if datetime.fromisoformat(now) - datetime.fromisoformat(start) >= limit)
+                        if datetime.fromisoformat(now) - datetime.fromisoformat(start) >= limit
+                        and not (checked_before and datetime.fromisoformat(checked_before) - datetime.fromisoformat(start) >= limit))
     return since, persistent
 
 
@@ -248,13 +250,14 @@ def main():
     result["latest"], latest_errors = update_latest(previous.get("latest", {}), today, lib.get, result["reports"])
     result["latestCheckedAt"] = now.isoformat(timespec="seconds")
     errors += latest_errors
-    result["failingSince"], persistent = failing_sources(previous.get("failingSince", {}), errors, result["latestCheckedAt"])
+    result["failingSince"], persistent = failing_sources(previous.get("failingSince", {}), errors, result["latestCheckedAt"],
+                                                         previous.get("latestCheckedAt"))
     for error in errors:
         name = source_name(error)
         if name in persistent:
             print(f"::error::{error} (indisponible depuis {result['failingSince'][name]})")
         else:
-            print(f"::warning::{error} (passager : nouvel essai au prochain passage)")
+            print(f"::warning::{error} (indisponible depuis {result['failingSince'][name]} : nouvel essai au prochain passage)")
     if not result.get("forexWeekStart") or not any(r["status"] == "official" for r in result["reports"]):
         raise SystemExit("Les sources du calendrier n’ont produit aucune donnée exploitable")
     args.snapshot.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")

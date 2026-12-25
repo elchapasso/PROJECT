@@ -1,0 +1,23 @@
+# Publications mensuelles et cotations FOB publiques
+
+`fundamentals-feed.json` ajoute aux séries historiques du site les chiffres publiés chaque mois, sans modifier le code. Le site compare la copie de la branche `news-live` (`docs/terminal/fundamentals-feed.json`) et la copie intégrée, puis applique la plus récente (`updatedAt`) si elle passe les contrôles.
+
+| Bloc | Source | Publication | Champs |
+| --- | --- | --- | --- |
+| `mpob` | MPOB (Malaisie) | vers le 10 | `stocks`, `production`, `exports` en tonnes ; `change` = variations officielles en % (facultatif) |
+| `india` | SEA India | vers le 15 | `palm`, `sun`, `soy` en tonnes, brut et raffiné |
+| `nopa` | NOPA (États-Unis) | vers le 15 | `crushMbu` en millions de boisseaux, `stocksMlb` en millions de livres |
+| `china` | Douanes chinoises | vers le 8 | `soybeans` en millions de tonnes |
+| `eia` | EIA | fin de mois | `soybean`, `canola` en millions de livres (`null` si non publié) |
+| `worldBank` | Banque mondiale, Pink Sheet | début de mois | `values` par série : `wb-sbo`, `wb-palm`, `wb-pko`, `wb-soy`, `wb-sm`, `brent`, `wti` |
+| `fob` | Presse spécialisée | en continu | dernière cotation publique par route (`ukr`, `rus`, `bgr`, `col`) : `product`, `date`, `low`, `high`, `basis` |
+
+Règles :
+
+- Chaque ligne porte `month`, `published`, `source` et un lien `https://` vers la page qui donne le chiffre. Ne jamais estimer ni reporter une valeur.
+- Une révision remplace la ligne du même mois. Une ligne par mois et par bloc.
+- `fob` : indiquer la base exacte dans `basis` (port, FOB ou prix acheteur, mois de livraison). Garder seulement la dernière cotation par route et par huile.
+- Mettre `updatedAt` à l’heure de la modification (UTC), puis contrôler : `node scripts/check-fundamentals.mjs <fichier>`.
+- Publier uniquement sur `news-live`.
+
+Les bilans GAPKI suivent [GAPKI.md](GAPKI.md), les bilans WASDE sont dans `data.js` et `balance-data.mjs`.

@@ -2,8 +2,8 @@
 // Le site lit d’abord docs/terminal/live/gapki-feed.json sur la branche gapki-live, tenue à jour par la tâche planifiée
 // décrite dans GAPKI.md ; cette copie sert de secours. Contrôle : node scripts/update-gapki.mjs --check-bundled
 export const gapkiFeed={
-  "updatedAt":"2026-11-17T22:30:00Z","checkedAt":"2026-11-17T22:30:00Z","unit":"kt",
-  "release":{"period":"2026-08","published":"2026-10-09","url":"https://gapki.id/news/2026/10/10/ekspor-sawit-agustus-2026-naik-1256-stok-turun/"},
+  "updatedAt":"2026-12-25T09:20:23Z","checkedAt":"2026-12-25T09:20:23Z","unit":"kt",
+  "release":{"period":"2026-10","published":"2026-12-18","url":"https://gapki.id/news/2026/12/21/ekspor-sawit-oktober-2026-turun-stok-meningkat/"},
   "months":[
     {"month":"2024-01","cpo":4232,"pko":402,"food":800,"oleo":187,"biodiesel":957,"consumption":1942,"exports":2810,"stock":3032,"source":"https://gapki.id/news/2024/04/01/ekspor-tertinggi-ke-uni-eropa-naik-1463-persen-pada-januari-2024/"},
     {"month":"2024-02","cpo":3883,"pko":369,"food":769,"oleo":175,"biodiesel":920,"consumption":1864,"exports":2166,"stock":3264,"source":"https://gapki.id/news/2024/05/01/produksi-ekspor-turun-stok-naik/"},
@@ -36,7 +36,9 @@ export const gapkiFeed={
     {"month":"2026-05","cpo":4165,"pko":387,"food":856,"oleo":187,"biodiesel":1035,"consumption":2078,"exports":1996,"stock":3042,"source":"https://gapki.id/news/2026/07/15/ekspor-sawit-turun-28-stok-cpo-nasional-capai-304-juta-ton/"},
     {"month":"2026-06","cpo":4823,"pko":449,"food":878,"oleo":192,"biodiesel":1131,"consumption":2201,"exports":3275,"stock":2844,"source":"https://gapki.id/news/2026/08/26/ekspor-sawit-indonesia-melonjak-64-pada-juni-2026-produksi-dan-konsumsi-ikut-naik/"},
     {"month":"2026-07","cpo":4904,"pko":466,"food":805,"oleo":185,"biodiesel":1285,"consumption":2275,"exports":3188,"stock":null,"source":"https://gapki.id/news/2026/10/10/ekspor-sawit-agustus-2026-naik-1256-stok-turun/"},
-    {"month":"2026-08","cpo":4880,"pko":464,"food":775,"oleo":180,"biodiesel":1350,"consumption":2304,"exports":3588,"stock":2214,"source":"https://gapki.id/news/2026/10/10/ekspor-sawit-agustus-2026-naik-1256-stok-turun/"}
+    {"month":"2026-08","cpo":4880,"pko":464,"food":775,"oleo":180,"biodiesel":1350,"consumption":2304,"exports":3588,"stock":2214,"source":"https://gapki.id/news/2026/10/10/ekspor-sawit-agustus-2026-naik-1256-stok-turun/"},
+    {"month":"2026-09","cpo":5467,"pko":519,"food":764,"oleo":190,"biodiesel":1323,"consumption":2277,"exports":3920,"stock":2006,"source":"https://gapki.id/news/2026/11/18/ekspor-meningkat-stok-menurun/"},
+    {"month":"2026-10","cpo":4837,"pko":460,"food":723,"oleo":186,"biodiesel":1340,"consumption":2249,"exports":2556,"stock":2503,"source":"https://gapki.id/news/2026/12/21/ekspor-sawit-oktober-2026-turun-stok-meningkat/"}
   ],
   "annual":[
     {"year":2024,"cpo":48164,"pko":4598,"food":10205,"oleo":2207,"biodiesel":11447,"consumption":23859,"exports":29535,"stock":2577,"source":"https://gapki.id/en/news/2025/03/07/production-drops-indonesian-market-shrinks/"},
