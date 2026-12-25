@@ -1,5 +1,5 @@
 
-export const AS_OF = '2026-11-11';
+export const AS_OF = '2026-12-10';
 export const labels = {
   impact: {positive:'Haussier',negative:'Baissier',mixed:'Mixte',neutral:'Neutre'},
   horizon: {short:'Court terme',medium:'Moyen terme',long:'Long terme'},
@@ -191,6 +191,9 @@ export const seedPrices={
   rso:{...watchPrice('Colza · Europe','rso','eu','USD/t','LSEG'),grain:'month'},
 };
 export const pairs=[
+  ['sfo-arg-fob','sbo-arg-official','Même origine et même base FOB. Un tournesol proche du soja favorise son retour dans les mélanges et les achats alimentaires.'],
+  ['sbo-arg-official','palm-idn-fob','C’est le BOPO du terminal. Un écart réduit rend l’huile de soja plus compétitive ; un écart large favorise la palme.'],
+  ['sfo-arg-fob','palm-idn-fob','La substitution dépend de l’usage, du point de fusion recherché et du fret, plus long depuis l’Asie.'],
   ['wb-sbo','wb-palm','La substitution dépend du grade, du prix rendu et de l’usage. Les deux cotations ont des bases géographiques différentes.'],
   ['wb-sbo','sfo','Un tournesol plus cher au rendu peut orienter la demande alimentaire vers le soja.'],
   ['sfo','wb-palm','Le remplacement du tournesol par la palme dépend des applications, des droits et des spécifications.'],
@@ -459,3 +462,31 @@ Object.assign(novemberCalendar,{
   expected:'Soja US 300 M bu de stocks finaux · Huile de soja US 1 698 M lb · Usage biocarburants 17 800 M lb',
 });
 seedCalendar.find(item=>item.id==='cal-wasde-dec').previous='WASDE novembre · stocks finaux US : soja 300 M bu, huile 1 698 M lb';
+
+// ---------- WASDE du 10 décembre 2026 ----------
+const DEC='https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.pdf';
+const decWASDE='2026-12-10';
+const decOilBalances={
+  us:[.66,14.92,.32,14.95,.18,.77],
+  arg:[.25,8.68,.14,1.99,6.75,.33],
+  bra:[.20,13.27,.10,11.40,1.90,.26],
+  ind:[1.74,1.82,5,6.95,.02,1.59],
+  chn:[.80,21.56,.15,20.70,1,.81],
+  eu:[.69,2.82,.65,2.73,.80,.63],
+  world:[6.47,75.33,13.71,73.86,15.14,6.51],
+};
+for(const [origin,values] of Object.entries(decOilBalances)){
+  seedBalances.push(...balance(origin,'sbo','2026/27',decWASDE,Object.fromEntries(oilKeys.map((key,index)=>[key,values[index]])),'Mt','campaign','projection','USDA WASDE',DEC));
+}
+seedBalances.push(
+  ...balance('us','soy','2026/27',decWASDE,{opening:315,production:4574,imports:25,domestic:2874,crush:2760,exports:1740,ending:300},'M bu','campaign','projection','USDA WASDE',DEC),
+  ...balance('us','sbo','2026/27',decWASDE,{biofuel:17800},'M lb','campaign','projection','USDA WASDE',DEC),
+  ...balance('us','sbo','2025/26',decWASDE,{biofuel:14828},'M lb','campaign','estimate','USDA WASDE',DEC),
+  ...balance('arg','soy','2026/27',decWASDE,{opening:23.63,production:50,imports:6.50,domestic:49.65,crush:43.50,exports:6.75,ending:23.73},'Mt','campaign','projection','USDA WASDE',DEC),
+  ...balance('bra','soy','2026/27',decWASDE,{opening:37.88,production:186,imports:1.10,domestic:69.60,crush:65,exports:118,ending:37.38},'Mt','campaign','projection','USDA WASDE',DEC),
+  ...balance('chn','soy','2026/27',decWASDE,{opening:44.36,production:21,imports:115,domestic:136,crush:111,exports:.10,ending:44.26},'Mt','campaign','projection','USDA WASDE',DEC),
+  ...balance('world','soy','2026/27',decWASDE,{opening:125.11,production:442.82,imports:191.92,domestic:442.69,crush:386.07,exports:193.11,ending:124.06},'Mt','campaign','projection','USDA WASDE',DEC),
+  ...balance('mys','palm','2026-11',decWASDE,{production:1.879567,exports:1.431132,ending:3.701182},'Mt','month','confirmed','MPOB','https://finimize.com/content/malaysias-palm-oil-stockpiles-hit-a-fresh-record-in-november'),
+  ...balance('us','sbo','2026-10','2026-11-16',{ending:1171},'M lb','month','confirmed','NOPA','https://www.totalfarmmarketing.com/tfm-daily-market-summary-11-16-2026/'),
+  ...balance('us','sbo','2026-11','2026-12-15',{ending:1374},'M lb','month','confirmed','NOPA','https://www.riotimesonline.com/grains-soy-corn-latam-tuesday-december-15-2026/'),
+);

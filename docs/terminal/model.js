@@ -1,5 +1,5 @@
 
-import {AS_OF,scoreWeights,scoreCategories,labels,products,origins,metrics,periodTypes,seedPrices} from './data.js?v=20261114-news';
+import {AS_OF,scoreWeights,scoreCategories,labels,products,origins,metrics,periodTypes,seedPrices} from './data.js?v=20261225';
 
 export const emptyStore=()=>({events:[],balances:[],quotes:[],calendar:[],reports:[]});
 export const byDate=(a,b)=>b.date.localeCompare(a.date);

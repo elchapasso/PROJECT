@@ -16,7 +16,7 @@ import math
 import re
 from datetime import date, datetime, timedelta
 from html import unescape
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 START = date(2025, 1, 1)
@@ -82,6 +82,8 @@ def get(url, timeout=40, binary=False):
     try:
         with urlopen(request, timeout=timeout) as response:
             body = response.read()
+            if urlsplit(response.geturl()).hostname.removeprefix("www.") != urlsplit(url).hostname.removeprefix("www."):
+                raise SourceError(f"redirigé vers {response.geturl()}")
     except Exception as error:  # réseau, HTTP, délai
         raise SourceError(f"{url} : {error}") from error
     return body if binary else body.decode("utf-8-sig", "replace")

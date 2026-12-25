@@ -1,4 +1,4 @@
-import {soyBalances,supplyFields,useFields} from './balance-data.mjs?v=20261111';
+import {soyBalances,supplyFields,useFields} from './balance-data.mjs?v=20261225';
 
 export const balanceInputFields=product=>[...supplyFields,...useFields[product]];
 const isVolume=value=>Number.isFinite(value)&&value>=0&&value<=1e9;

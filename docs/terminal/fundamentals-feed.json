@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-25T09:20:23Z",
+  "mpob": [
+    {"month": "2026-11", "stocks": 3701182, "production": 1879567, "exports": 1431132, "change": {"stocks": 2.17, "production": -12.73, "exports": -16.41}, "published": "2026-12-10", "source": "MPOB (via Finimize)", "url": "https://finimize.com/content/malaysias-palm-oil-stockpiles-hit-a-fresh-record-in-november"}
+  ],
+  "india": [
+    {"month": "2026-10", "palm": 874700, "sun": 223778, "soy": 660500, "published": "2026-11-16", "source": "SEA India (via UkrAgroConsult)", "url": "https://ukragroconsult.com/en/news/india-more-than-doubles-sunflower-oil-imports-in-october/"},
+    {"month": "2026-11", "palm": 965528, "sun": 114855, "soy": 401164, "published": "2026-12-15", "source": "SEA India (via Reuters, The Star)", "url": "https://www.thestar.com.my/business/business-news/2026/12/15/india-palm-oil-imports-hit-15-month-high-as-refiners-switch-from-rival-oils"}
+  ],
+  "nopa": [
+    {"month": "2026-10", "crushMbu": 234.191, "stocksMlb": 1171, "published": "2026-11-16", "source": "Total Farm Marketing · 16 nov. 2026", "url": "https://www.totalfarmmarketing.com/tfm-daily-market-summary-11-16-2026/"},
+    {"month": "2026-11", "crushMbu": 226.33, "stocksMlb": 1374, "published": "2026-12-15", "source": "The Rio Times · 15 déc. 2026", "url": "https://www.riotimesonline.com/grains-soy-corn-latam-tuesday-december-15-2026/"}
+  ],
+  "china": [
+    {"month": "2026-11", "soybeans": 6.1, "published": "2026-12-08", "source": "Douanes chinoises via UkrAgroConsult · Nov. 2026", "url": "https://ukragroconsult.com/en/news/chinas-november-soybean-imports-fall-to-an-eight-year-low/"}
+  ],
+  "eia": [
+    {"month": "2026-09", "soybean": 1413, "canola": null, "published": "2026-12-02", "source": "EIA", "url": "https://www.eia.gov/dnav/pet/pet_pnp_feedbiofuel_dcu_nus_m.htm"}
+  ],
+  "worldBank": [
+    {"month": "2026-10", "values": {"wb-palm": 1125}, "published": "2026-12-02", "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf"},
+    {"month": "2026-11", "values": {"wb-sbo": 1420, "wb-palm": 1086, "wb-pko": 2630, "wb-soy": 508, "wb-sm": 450, "brent": 95.3}, "published": "2026-12-02", "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf"}
+  ],
+  "fob": [
+    {"route": "ukr", "product": "sfo", "date": "2026-12-23", "low": 1080, "high": 1090, "basis": "Prix acheteur aux ports du Danube, frais de mise à FOB non compris", "source": "UkrAgroConsult", "url": "https://ukragroconsult.com/en/news/rising-palm-and-soybean-oil-prices-have-yet-to-support-sunflower-oil-prices/"},
+    {"route": "rus", "product": "sfo", "date": "2026-12-03", "low": 1165, "high": 1165, "basis": "FOB mer Noire, décembre", "source": "Agroinvestor (Oil World)", "url": "https://www.agroinvestor.ru/markets/news/46930-stoimost-podsolnechnogo-masla-na-bazise-chernogo-morya-snizhaetsya/"}
+  ]
+}

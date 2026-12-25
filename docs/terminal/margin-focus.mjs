@@ -54,7 +54,14 @@ const argFormula=(names,net)=>({oilYield,mealYield,cost,dexOil,dexMeal,dexSeed})
   ' − graines FOB'+(net?' × (1 − '+percent(dexSeed)+')':'')+(cost?' − '+decimal(cost)+' USD/t de coût de trituration et frais':'')+', par tonne de graines (USD/t).';
 // Taux par défaut : droits d’exportation en vigueur depuis le Décret 877/2025 (Boletín Oficial du 12/12/2025),
 // maintenus pour 2026 par le Décret 423/2026, qui prévoit une baisse mensuelle à partir de janvier 2027.
+// Soja et dérivés : −0,25 point par mois en 2027, puis −0,5 point par mois en 2028 (graines 24 % → 21 % fin 2027 → 15 % fin 2028).
 export const ARG_DUTIES_UNTIL='2026-12-31';
+const casablancaMonth=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Casablanca'}).format(new Date()).slice(0,7);
+export function argSoyDuty(base,month=casablancaMonth()){
+  const months=(Number(month.slice(0,4))-2027)*12+Number(month.slice(5,7));
+  return base-.25*Math.min(12,Math.max(0,months))-.5*Math.min(12,Math.max(0,months-12));
+}
+const soyDuties={dexSeed:argSoyDuty(24),dexOil:argSoyDuty(22.5),dexMeal:argSoyDuty(22.5)};
 const dutyNote=(rates,today=new Date().toISOString().slice(0,10))=>
   'Les droits par défaut ('+rates+') sont ceux en vigueur depuis le Décret 877/2025 (12/12/2025), maintenus en 2026 par le Décret 423/2026. Ils s’appliquent à toute la période affichée et restent modifiables.'+
   (today>ARG_DUTIES_UNTIL?' Attention : le Décret 423/2026 réduit ces taux chaque mois depuis janvier 2027 ; saisissez le taux du mois.':' Le Décret 423/2026 les réduira chaque mois à partir de janvier 2027.');
@@ -89,13 +96,13 @@ export const focusMargins=[
     summary:'Valeur FOB de l’huile et du tourteau tirés d’une tonne de soja, moins le prix FOB de la tonne de graines.',
     unit:()=>'USD/t de graines',digits:()=>1,
     inputs:[...yieldInputs([.15,.23],[.7,.85,'tourteau']),...dutyInputs('tourteau')],
-    defaults:{...defaultYields.arSoy,cost:0,dexSeed:24,dexOil:22.5,dexMeal:22.5},
+    defaults:{...defaultYields.arSoy,cost:0,...soyDuties},
     reading:'Au-dessus de zéro, l’huile et le tourteau valent plus que les graines. La version nette de droits approche la marge d’un triturateur argentin, qui achète les graines sur le marché intérieur et exporte l’huile et le tourteau : l’écart entre le droit sur les graines et celui sur les produits pèse directement sur sa marge.',
     variants:[
       {id:'fob',label:'FOB · avant droits',grain:'day',legs:['arSoyOil','arSoyMeal','arSoySeed'],sides:argSides('arSoyOil','arSoyMeal','arSoySeed',false),parts:argParts(soyNames,'arSoyOil','arSoyMeal','arSoySeed',false),
         inputs:yieldInputs([.15,.23],[.7,.85,'tourteau']),formula:argFormula(['huile de soja','tourteau'],false),note:argNote},
       {id:'net',label:'Net des droits d’exportation',grain:'day',legs:['arSoyOil','arSoyMeal','arSoySeed'],sides:argSides('arSoyOil','arSoyMeal','arSoySeed',true),parts:argParts(soyNames,'arSoyOil','arSoyMeal','arSoySeed',true),
-        formula:argFormula(['huile de soja','tourteau'],true),note:argNote+' '+dutyNote('graines 24 %, huile et tourteau 22,5 %')},
+        formula:argFormula(['huile de soja','tourteau'],true),note:argNote+' Les droits par défaut (graines '+percent(soyDuties.dexSeed)+', huile et tourteau '+percent(soyDuties.dexOil)+') sont ceux du mois en cours : 24 % et 22,5 % en 2026, puis une baisse de 0,25 point par mois en 2027 et de 0,5 point par mois en 2028 (Décret 423/2026). Ils s’appliquent à toute la période affichée et restent modifiables.'},
     ]},
   {id:'arSunCrush',code:'Trituration tournesol AR',valueLabel:'Dernière marge',title:'Trituration du tournesol · Argentine',
     summary:'Valeur FOB de l’huile et des pellets tirés d’une tonne de tournesol, moins le prix FOB de la tonne de graines.',

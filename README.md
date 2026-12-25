@@ -51,17 +51,27 @@ Pour lancer la mise à jour à la main : onglet **Actions** › **Actualiser le 
 
 La vue [Marché & actualités](https://elchapasso.github.io/PROJECT/#overview), page d’accueil de la rubrique **Terminal**, remplace la vue d’ensemble, le fil d’actualité, les rapports de marché, le brief COMEX et les facteurs de marché, qui lisaient les mêmes événements. Elle réunit :
 
-- la lecture par complexe (soja & huile de soja, tournesol, palme) : nombre d’actualités haussières, baissières et mixtes et orientation sur la période ;
+- **L’essentiel du jour** : la synthèse rédigée avec la veille (message du jour, sens net par complexe, rendez-vous à surveiller) et le classement « À la une » des fiches les plus fortes de la semaine (intensité × fiabilité × fraîcheur) ;
+- le **baromètre par complexe** : actualités haussières, baissières et mixtes, orientation, et confrontation au prix de référence de chaque huile (CBOT pour l’huile de soja, FOB Argentine pour le tournesol, FCPO pour la palme) avec sa variation sur la période : le marché confirme-t-il les nouvelles, ou diverge-t-il ?
 - la carte des impacts par origine (États-Unis, Argentine, Brésil ; Russie, Ukraine, UE, Bulgarie, Roumanie, Argentine ; Indonésie, Malaisie, Thaïlande, Colombie, Amérique latine), qui filtre le flux d’un clic ;
-- le flux d’actualités daté, avec lien vers la source, impact (haussier, baissier, mixte), intensité, horizon et mécanisme ;
-- les exports : brief COMEX en PDF, rapport hebdomadaire en texte, copie du brief et CSV du flux filtré ;
-- l’historique des prix et l’agenda des prochaines publications.
+- l’**évolution du sentiment** : solde pondéré des actualités sur 7 jours glissants, par complexe ;
+- le flux d’actualités daté, avec lien vers la source, impact, intensité, horizon, mécanisme, lecture « Pour nos achats » (effet pour un importateur vers Casablanca) et condition d’inversion ; tri par date ou par importance, vue détaillée ou compacte, repérage des fiches nouvelles depuis la dernière visite, copie d’une fiche pour la partager ;
+- les exports : brief COMEX en PDF et copie du brief (avec la synthèse du jour), rapport hebdomadaire en texte et CSV du flux filtré ;
+- les prix quotidiens des huiles en USD/t (CBOT, FOB Argentine, FCPO), l’historique mensuel et l’agenda des prochaines publications.
 
-Le flux est rédigé chaque matin et publié sur la branche `news-live` (`docs/terminal/news-feed.json`). Format, règles de rédaction et procédure : [NEWS.md](NEWS.md). Contrôle : `node scripts/update-news.mjs <fichier>` et `node --test tests/news-feed.test.mjs`.
+Le flux est rédigé chaque matin et publié sur la branche `news-live` (`docs/terminal/news-feed.json`). Format, règles de rédaction et procédure : [NEWS.md](NEWS.md). Contrôle : `node scripts/update-news.mjs <fichier>`, `node --test tests/news-feed.test.mjs` et `node --test tests/news-insights.test.mjs`.
 
 ## Fret
 
 La page [Fret](https://elchapasso.github.io/PROJECT/#fret) (rubrique **Terminal**) estime le fret vrac liquide vers Casablanca depuis l’Argentine (18-24 kt), l’Ukraine, la Russie et la Bulgarie (6-8 kt), la Colombie, l’Indonésie et la Malaisie (4 kt, via Suez ou le Cap). L’estimation se recalcule avec les relevés publics des soutes VLSFO et des indices tankers Baltic, mis à jour chaque jour sur la branche `news-live` (`docs/terminal/freight-feed.json`). La page montre aussi la décomposition du coût, l’historique, les cotations publiques, les actualités du fret et les dépêches maritimes, et permet de caler le modèle avec ses propres cotations courtier (enregistrées dans le navigateur seulement). Méthode, format et procédure : [FRET.md](FRET.md). Contrôle : `node scripts/update-freight.mjs <fichier>` et `node --test tests/freight-model.test.mjs`.
+
+## Prix rendu Casablanca
+
+La page [Prix rendu Casablanca](https://elchapasso.github.io/PROJECT/#rendu) compare les origines par huile sur une même base : FOB + fret + assurance = CIF, puis conversion en dirhams, droit d’importation et frais de port. Les FOB argentins, indonésiens et malaisiens viennent de `prices-live`, le fret central de la page Fret (calé sur la dernière cotation courtier saisie), le cours USD/MAD de `futures-live`. L’Ukraine et la Russie reprennent la dernière cotation publique datée de `fundamentals-feed.json` ; la Bulgarie et la Colombie attendent un prix saisi. Les droits et frais de port valent zéro tant qu’ils ne sont pas renseignés. Les saisies restent dans le navigateur. Calcul : `landed-cost-model.mjs`.
+
+## Bandeau de cotations et publications mensuelles
+
+Le bandeau, le rapport hebdomadaire, le simulateur CBOT – ARG et les comparaisons lisent les flux quotidiens du site (`live-quotes.mjs`). Une cotation de plus de 12 jours disparaît du bandeau. Les publications mensuelles (MPOB, SEA India, NOPA, douanes chinoises, EIA, Banque mondiale) complètent les séries historiques depuis `docs/terminal/fundamentals-feed.json` : format et mise à jour dans [FONDAMENTAUX.md](FONDAMENTAUX.md). **Sources & données** affiche l’état de chaque flux. Tests : `node --test tests/live-data.test.mjs`.
 
 ## Palme
 
@@ -103,7 +113,7 @@ Le workflow `.github/workflows/update-calendar.yml` exécute `scripts/update-cal
 | SEA India, Bolsa de Cereales (jeudi), inspections USDA (lundi 11 h ET) | jour habituel, sans calendrier officiel | habituel |
 | Forex Factory | flux de la semaine en cours : USD, EUR et CNY à impact fort ou moyen, jours fériés américains | officiel |
 
-Le COT de la CFTC est calculé par la page (voir ci-dessus). Une source indisponible garde ses dates connues et signale l’échec dans l’onglet **Actions**. Les PDF sont lus avec `pypdf`. Tests : `python3 -m unittest tests.test_calendar` et `node --test tests/calendar-model.test.mjs`.
+Le COT de la CFTC est calculé par la page (voir ci-dessus). Une source indisponible garde ses dates connues ; une panne de plus de 12 h ne déclenche qu’un seul courriel. Les PDF sont lus avec `pypdf`. Tests : `python3 -m unittest tests.test_calendar` et `node --test tests/calendar-model.test.mjs`.
 
 ## Données
 

@@ -81,10 +81,19 @@ def fetch_magyp(current, today, deep):
                 out.setdefault(key, []).append(row)
         except lib.SourceError as error:
             failures.append(f"{day} : {error}")
+            if not out and len(failures) >= 6:  # serveur muet : inutile d’essayer tous les jours demandés
+                raise lib.SourceError("MAGyP : aucun bulletin lisible (" + failures[-1] + ")")
         time.sleep(.8)
     if failures and len(failures) == len(days):
         raise lib.SourceError("MAGyP : aucun bulletin lisible (" + failures[-1] + ")")
     return out, failures, len(days)
+
+
+def alert_due(failing_since, hours, last_check, now=None):
+    """Vrai au premier passage qui suit le délai d’alerte : une panne durable n’envoie qu’un seul courriel."""
+    parse = lambda text: datetime.fromisoformat(text.replace("Z", "+00:00"))
+    limit = parse(failing_since) + timedelta(hours=hours)
+    return limit <= (now or datetime.now(timezone.utc)) and not (last_check and parse(last_check) >= limit)
 
 
 def main():
@@ -228,7 +237,7 @@ def main():
 
     alert = [f"{SOURCE_NAMES[n]} en échec depuis {i['failingSince']} : {i['error']}" for n, i in source_report.items()
              if not i["ok"] and ALERT_HOURS.get(n, 48) is not None
-             and datetime.fromisoformat(i["failingSince"].replace("Z", "+00:00")) < datetime.now(timezone.utc) - timedelta(hours=ALERT_HOURS.get(n, 48))]
+             and alert_due(i["failingSince"], ALERT_HOURS.get(n, 48), last_check)]
     alert += problems
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:

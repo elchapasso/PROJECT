@@ -95,6 +95,12 @@ class Readers(unittest.TestCase):
         self.assertEqual((figures[0]["value"], figures[0]["previous"]), (181.6166, 181.0))
         self.assertEqual(figures[0]["previousLabel"], "relevé de octobre 2026")
 
+    def test_sea_without_dated_circular_keeps_the_post(self):
+        feed = ("<rss><item><title>Import of Veg. Oils</title><link>https://seaofindia.com/post/</link>"
+                "<pubDate>Tue, 15 Dec 2026 07:30:00 +0000</pubDate></item></rss>")
+        row = rep.sea_latest(feed, "<p>sans PDF</p>")
+        self.assertEqual((row["date"], row["url"], row["documents"]), ("2026-12-15", "https://seaofindia.com/post/", []))
+
     def test_sea_latest_circular(self):
         row = rep.sea_latest(fixture("sea-feed.xml"), fixture("sea-post.html"))
         self.assertEqual(row["date"], "2026-10-15")

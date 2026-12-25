@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import io
 import json
+from email.utils import parsedate_to_datetime
 import re
 import zipfile
 from datetime import date, datetime
@@ -329,7 +330,13 @@ def sea_latest(feed: str, post: str) -> dict:
     link = re.search(r"<link>(.*?)</link>", item[1])[1].strip()
     pdf = re.search(r'href="(https://seaofindia\.com/wp-content/uploads/[^"]+?dt\.-(\d{2})\.(\d{2})\.(\d{4})[^"]*\.pdf)"', post)
     if not pdf:
-        raise ValueError("SEA : circulaire PDF introuvable")
+        # Nom de fichier inhabituel : la fiche garde le titre, la date de mise en ligne et le lien de l’article.
+        published = re.search(r"<pubDate>\s*(.*?)\s*</pubDate>", item[1])
+        if not published:
+            raise ValueError("SEA : circulaire PDF et date de mise en ligne introuvables")
+        other = re.search(r'href="(https://seaofindia\.com/wp-content/uploads/[^"]+\.pdf)"', post)
+        return {"date": parsedate_to_datetime(published[1]).date().isoformat(), "title": title, "url": link,
+                "documents": [{"label": "Circulaire (PDF)", "url": other[1]}] if other else [], "figures": []}
     released = date(int(pdf[4]), int(pdf[3]), int(pdf[2])).isoformat()
     return {"date": released, "title": title, "url": link, "documents": [{"label": "Circulaire (PDF)", "url": pdf[1]}], "figures": []}
 
