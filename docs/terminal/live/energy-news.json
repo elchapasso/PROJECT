@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T08:59:31Z",
-  "collectedAt": "2026-12-26T08:59:31Z",
+  "checkedAt": "2026-12-26T15:52:19Z",
+  "collectedAt": "2026-12-26T15:52:19Z",
   "articles": [
+    {
+      "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+      "publishedAt": "2026-12-26T12:50:24Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
       "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
@@ -1099,16 +1109,6 @@
         "policy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
-      "publishedAt": "2026-12-18T13:03:08Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
     },
     {
       "title": "Indonesia cuts palm oil exports by nearly 35% in October",
@@ -2220,19 +2220,16 @@
   "providers": [
     {
       "name": "Reuters",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 35
     },
     {
       "name": "Bloomberg",
       "available": true,
-      "partial": false,
+      "partial": true,
       "channels": [
-        "google",
         "rss"
       ],
       "articles": 35
@@ -2240,9 +2237,8 @@
     {
       "name": "The New York Times",
       "available": true,
-      "partial": false,
+      "partial": true,
       "channels": [
-        "google",
         "rss"
       ],
       "articles": 27
@@ -2250,20 +2246,17 @@
     {
       "name": "UkrAgroConsult",
       "available": true,
-      "partial": false,
+      "partial": true,
       "channels": [
-        "google",
         "rss"
       ],
       "articles": 35
     },
     {
       "name": "Trading Economics",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 35
     },
     {
@@ -2277,30 +2270,25 @@
     },
     {
       "name": "AIE",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 4
     },
     {
       "name": "gCaptain",
       "available": true,
-      "partial": false,
+      "partial": true,
       "channels": [
-        "google",
         "rss"
       ],
       "articles": 35
     },
     {
       "name": "UKMTO",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 7
     },
     {
