@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T09:45:43Z",
+  "updatedAt": "2026-12-26T07:11:31Z",
   "mpob": [
     {"month": "2026-11", "stocks": 3701182, "production": 1879567, "exports": 1431132, "change": {"stocks": 2.17, "production": -12.73, "exports": -16.41}, "published": "2026-12-10", "source": "MPOB (via Finimize)", "url": "https://finimize.com/content/malaysias-palm-oil-stockpiles-hit-a-fresh-record-in-november"}
   ],
@@ -24,7 +24,7 @@
   ],
   "fob": [
     {"route": "ukr", "product": "sfo", "date": "2026-12-23", "low": 1080, "high": 1090, "basis": "Prix acheteur aux ports du Danube, frais de mise à FOB non compris", "source": "UkrAgroConsult", "url": "https://ukragroconsult.com/en/news/rising-palm-and-soybean-oil-prices-have-yet-to-support-sunflower-oil-prices/"},
-    {"route": "rus", "product": "sfo", "date": "2026-12-03", "low": 1165, "high": 1165, "basis": "FOB mer Noire, décembre", "source": "Agroinvestor (Oil World)", "url": "https://www.agroinvestor.ru/markets/news/46930-stoimost-podsolnechnogo-masla-na-bazise-chernogo-morya-snizhaetsya/"}
+    {"route": "rus", "product": "sfo", "date": "2026-12-25", "low": 1100, "high": 1150, "basis": "FOB Baltique, mois de livraison non précisé (fourchette ProZerno)", "source": "Agroinvestor (ProZerno)", "url": "https://www.agroinvestor.ru/markets/news/47019-eksportnye-tseny-na-podsolnechnoe-maslo-snizhayutsya/"}
   ],
   "arFob": [
     {"series": "arSoyOil", "date": "2026-12-23", "value": 1148, "source": "Secretaría de Agricultura (via PampaIA)", "url": "https://pampaia.ar/en/agrodata/fob-prices/1507-aceite-de-soja"},

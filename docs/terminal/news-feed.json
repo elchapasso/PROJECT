@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-25T07:16:43.874Z",
+  "updatedAt": "2026-12-26T07:11:39.473Z",
   "items": [
+    {
+      "id": "2026-12-26-idn-ue-prelevement-zero-1-9mt",
+      "date": "2026-12-26",
+      "time": "11:34 Jakarta",
+      "product": "palm",
+      "origin": "idn",
+      "category": "policy",
+      "title": "Indonésie : prélèvement à l’export ramené à zéro en 2027 sur 1,9 Mt de palme et 140 000 t de palmiste vendues à l’UE",
+      "summary": "Le comité de pilotage du fonds des plantations (BPDP), présidé par le ministre coordinateur Airlangga Hartarto, a approuvé un prélèvement nul sur des quotas d’exportation vers l’Union européenne : 1,9 Mt de CPO et dérivés et 140 000 t d’huile de palmiste et dérivés en 2027, quotas relevés de 3 % par an jusqu’à la dixième année. La mesure applique l’accord de partenariat Indonésie-UE (IEU-CEPA), attendu au 1er janvier 2027 ; un amendement du règlement de 2025 sur les redevances du BPDP doit être finalisé avant cette date.",
+      "number": "1,9 Mt",
+      "variation": "Prélèvement ramené à 0 IDR/t sous quota",
+      "period": "Exportations vers l’UE en 2027",
+      "impact": "mixed",
+      "intensity": 2,
+      "horizon": "long",
+      "status": "confirmed",
+      "transmission": "Sous quota, la palme indonésienne entrera dans l’UE sans le prélèvement qui finance le biodiesel : elle y gagne en compétitivité face au soja et au tournesol, ce qui pèse sur les huiles concurrentes en Europe. Mais les volumes orientés vers l’UE réduisent l’offre disponible pour les autres acheteurs, déjà entamée par le mandat biodiesel.",
+      "caveat": "Si l’amendement réglementaire n’est pas prêt au 1er janvier ou si l’entrée en vigueur de l’IEU-CEPA est retardée, le quota restera sans effet au début de 2027.",
+      "morocco": "Pour nos achats : les cargaisons pour Casablanca restent soumises au prélèvement plein, alors que les raffineurs européens paieront moins cher la même palme ; une partie des volumes indonésiens peut se détourner vers l’Europe et réduire l’offre proposée en Méditerranée.",
+      "source": "ANTARA News",
+      "url": "https://en.antaranews.com/news/451490/indonesia-approves-zero-export-levy-for-palm-oil-shipments-to-eu"
+    },
+    {
+      "id": "2026-12-25-rus-sfo-fob-baltique-1100",
+      "date": "2026-12-25",
+      "time": "",
+      "product": "sfo",
+      "origin": "rus",
+      "category": "trade",
+      "title": "Russie : l’huile de tournesol à 1 100-1 150 USD/t FOB Baltique, la moyenne de décembre recule de 6,2 % à 1 153 USD/t",
+      "summary": "Selon ProZerno, cité par Agroinvestor, l’huile de tournesol russe s’échange à 1 100-1 150 USD/t FOB Baltique, contre 1 150 USD/t à la fin de la semaine précédente. OleoScope chiffre la moyenne de décembre à 1 153 USD/t, en baisse de 6,2 % sur novembre et de 17,3 % depuis août. Les expéditions sont passées de 328 000 t en octobre à 411 000 t en novembre (+25,3 %) ; 256 000 t sont comptées pour décembre à titre préliminaire.",
+      "number": "1 100-1 150 USD/t",
+      "variation": "Jusqu’à −50 USD/t sur la semaine",
+      "period": "Semaine au 25 déc. 2026",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "La baisse des offres russes entraîne la référence mer Noire vers le bas et réduit la prime du tournesol sur le soja et la palme, au moment où la palme et le soja se sont raffermis.",
+      "caveat": "Le net ralentissement des expéditions de décembre pourrait tendre l’offre disponible en janvier si la demande indienne et chinoise reprend.",
+      "morocco": "Pour nos achats : le repli russe améliore la parité du tournesol pour les contrats de janvier-mars ; à comparer aux offres du Danube et de Constanța, fret compris, la Baltique étant plus loin de Casablanca que la mer Noire.",
+      "source": "Agroinvestor (ProZerno, OleoScope)",
+      "url": "https://www.agroinvestor.ru/markets/news/47019-eksportnye-tseny-na-podsolnechnoe-maslo-snizhayutsya/"
+    },
+    {
+      "id": "2026-12-25-world-jubail-petrolier-projectile",
+      "date": "2026-12-25",
+      "time": "",
+      "product": "freight",
+      "origin": "world",
+      "category": "geo",
+      "title": "Golfe : un pétrolier touché par un projectile à 66 milles nautiques au nord-est de Jubail, incendie maîtrisé",
+      "summary": "L’agence britannique UKMTO a signalé le 25 décembre qu’un pétrolier a été frappé par un projectile non identifié à 66 milles nautiques au nord-est de Jubail, sur la côte saoudienne du Golfe. L’incendie à bord a été éteint, l’équipage est sain et sauf et aucun impact sur l’environnement n’est signalé. L’incident suit les attaques de la veille au large d’Oman, alors que le chef de la diplomatie iranienne affirme qu’Ormuz restera fermé tant que les États-Unis poursuivent la guerre.",
+      "number": "66 milles nautiques",
+      "variation": "Nouvel incident après ceux du 24 déc. au large d’Oman",
+      "period": "25 déc. 2026",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Les frappes touchent désormais l’intérieur du Golfe, côté saoudien : la prime de risque et l’assurance des tankers restent élevées, ce qui soutient les taux de fret des tankers produits et le prix des soutes.",
+      "caveat": "Une désescalade entre Washington et Téhéran ou une reprise durable des passages à Ormuz ferait refluer la prime de risque.",
+      "morocco": "Pour nos achats : pas d’effet direct sur nos routes, mais des taux tankers soutenus renchérissent les affrètements de petits tankers et chimiquiers en Méditerranée et la palme d’Asie, via Suez ou le Cap.",
+      "source": "Middle East Eye (UKMTO)",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says"
+    },
     {
       "id": "2026-12-24-mys-fcpo-4685-midi",
       "date": "2026-12-24",
@@ -22,6 +88,28 @@
       "morocco": "Pour nos achats : la palme reste ferme à l’approche de janvier ; avec Bursa fermée vendredi, les offres CIF Casablanca risquent d’être rares et peu compétitives jusqu’au 28 décembre.",
       "source": "Reuters (via Business Recorder)",
       "url": "https://www.brecorder.com/news/40455133/palm-oil-heads-for-second-straight-weekly-gains"
+    },
+    {
+      "id": "2026-12-24-world-brent-90-80-noel",
+      "date": "2026-12-24",
+      "time": "Clôture Londres",
+      "product": "energy",
+      "origin": "world",
+      "category": "energy",
+      "title": "Brent : 90,80 USD/b à la clôture de jeudi, quasi stable avant Noël entre attaques de pétroliers et apaisement sur l’Iran",
+      "summary": "Le contrat Brent de l’ICE a clôturé jeudi 24 décembre à 90,80 USD/b, 0,59 USD au-dessus de son niveau de 9 h GMT, contre 90,65 USD/b la veille. Les attaques de pétroliers au Moyen-Orient et contre des installations saoudiennes ont soutenu les cours, tandis que l’absence de nouvelle action américaine immédiate contre l’Iran et une hausse inattendue des stocks américains de brut les ont freinés. Le marché était fermé vendredi pour Noël.",
+      "number": "90,80 USD/b",
+      "variation": "+0,15 USD/b sur la séance",
+      "period": "Séance du 24 déc. 2026",
+      "impact": "mixed",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Un pétrole stable autour de 91 USD/b maintient l’intérêt du biodiesel et le coût des soutes, sans nouvelle impulsion pour les huiles végétales.",
+      "caveat": "La reprise du 28 décembre peut amplifier le mouvement dans un sens ou dans l’autre selon les nouvelles du Golfe.",
+      "morocco": "Pour nos achats : pas de détente à attendre sur les soutes, qui pèsent lourd dans le fret de la mer Noire et de l’Argentine vers Casablanca.",
+      "source": "ENGINE",
+      "url": "https://www.engine.online/news/global-market-update-25-dec-8602"
     },
     {
       "id": "2026-12-24-mys-fcpo-4733-neuf-semaines",
@@ -90,6 +178,28 @@
       "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
     },
     {
+      "id": "2026-12-24-rus-plafond-droit-signe-31-mars",
+      "date": "2026-12-24",
+      "time": "09:09 Moscou",
+      "product": "sfo",
+      "origin": "rus",
+      "category": "policy",
+      "title": "Russie : le plafond du droit à l’export d’huile de tournesol, 7 748 RUB/t, prolongé jusqu’au 31 mars 2027 par décret signé",
+      "summary": "Le gouvernement russe a signé la résolution qui prolonge jusqu’au 31 mars 2027 inclus le plafonnement des droits flottants à l’export : au plus 7 748 RUB/t pour l’huile de tournesol et 312 RUB/t pour le tourteau. Le texte précédent fixait ces plafonds jusqu’au 31 décembre 2026. La même résolution suspend jusqu’à fin mars les droits flottants sur le blé, le maïs et l’orge exportés hors de l’Union économique eurasiatique.",
+      "number": "7 748 RUB/t",
+      "variation": "Plafond inchangé, prolongé de trois mois",
+      "period": "1er janvier-31 mars 2027",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "medium",
+      "status": "confirmed",
+      "transmission": "Le droit russe reste limité à un niveau bas quel que soit le prix mondial, ce qui préserve la compétitivité de l’huile russe, premier exportateur mondial, et pèse sur les prix du tournesol au premier trimestre.",
+      "caveat": "Un rouble plus fort ou des difficultés logistiques persistantes en mer Noire freineraient les exportations russes malgré ce plafond.",
+      "morocco": "Pour nos achats : le coût fiscal à l’export russe est connu jusqu’à fin mars, ce qui rend les offres russes plus prévisibles pour les contrats du premier trimestre et entretient la concurrence avec l’huile ukrainienne.",
+      "source": "Interfax",
+      "url": "https://www.interfax.ru/russia/1138629"
+    },
+    {
       "id": "2026-12-24-world-soutes-gibraltar-meteo",
       "date": "2026-12-24",
       "time": "09:00 GMT",
@@ -112,6 +222,50 @@
       "url": "https://www.engine.online/news/global-market-update-24-dec-85fe"
     },
     {
+      "id": "2026-12-24-arg-parana-rosario-5-01",
+      "date": "2026-12-24",
+      "time": "08:00 Rosario",
+      "product": "freight",
+      "origin": "arg",
+      "category": "logistics",
+      "title": "Paraná : 5,01 m à Rosario jeudi, au-dessus du seuil d’alerte de 5 m ; l’INA prévoit 5,15 m le 5 janvier",
+      "summary": "La Préfecture navale a relevé 5,01 m à Rosario jeudi à 8 h, après 4,95 m au petit matin selon l’INA (+6 cm en un jour), au-dessus du niveau d’alerte de 5 m et sous le seuil d’évacuation de 5,30 m ; la moyenne de décembre est de 2,99 m. L’INA prévoit environ 4,99 m vers le 29 décembre (fourchette 4,80-5,20 m) puis 5,15 m le 5 janvier (4,90-5,40 m), en hausse.",
+      "number": "5,01 m",
+      "variation": "+6 cm en un jour",
+      "period": "24 déc. 2026",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "medium",
+      "status": "confirmed",
+      "transmission": "Les eaux hautes permettent de charger les navires à plein tirant d’eau dans les ports Up River, ce qui abaisse le coût du fret par tonne pour l’huile de soja argentine.",
+      "caveat": "Au-delà de 5,30 m, des inondations pourraient perturber les accès et les opérations des terminaux de Rosario.",
+      "morocco": "Pour nos achats : les lots de 18 à 24 kt d’huile de soja peuvent partir de Rosario sans allègement ; prévoir une marge sur les dates de chargement si la crue s’aggrave début janvier.",
+      "source": "Conclusión (Préfecture navale, INA)",
+      "url": "https://www.conclusion.com.ar/la-ciudad/crece-el-rio-parana-en-rosario-registro-mas-de-cinco-metros-de-altura-y-supero-el-nivel-de-alerta/12/2026/"
+    },
+    {
+      "id": "2026-12-24-ukr-treve-noel-violations",
+      "date": "2026-12-24",
+      "time": "",
+      "product": "sfo",
+      "origin": "ukr",
+      "category": "geo",
+      "title": "Ukraine : la première trêve des fêtes tient du 24 au 25 décembre malgré plus de 100 violations signalées par Kyiv",
+      "summary": "La première des trois trêves négociées par Washington est entrée en vigueur le 23 décembre à 21 h 01 GMT, jusqu’à la fin du 25 décembre. Kyiv signale plus de 100 violations jeudi, surtout des tirs d’artillerie et de petits drones, sans missile ni attaque massive de drones ; Moscou accuse l’Ukraine de 337 lancements de drones. Deux autres pauses sont prévues autour du Nouvel An et du Noël orthodoxe ; le Kremlin dit qu’une prolongation n’a pas été discutée.",
+      "number": "Plus de 100 violations",
+      "variation": "Kyiv : plus de 100 violations jeudi ; Moscou : 337 lancements de drones",
+      "period": "24-25 déc. 2026",
+      "impact": "mixed",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Une trêve durable étendue à la mer réduirait le risque sur les ports ukrainiens et le Danube, ce qui pèserait sur la prime de l’huile de tournesol ; des pauses de deux ou trois jours ne changent pas encore la logistique d’export.",
+      "caveat": "Une reprise des frappes sur les ports d’Odessa ou du Danube après le 25 décembre ramènerait la prime de risque.",
+      "morocco": "Pour nos achats : pas de baisse immédiate à attendre sur la surprime de guerre en mer Noire ; seule une détente durable rendrait l’huile ukrainienne plus compétitive rendu Casablanca.",
+      "source": "Al Jazeera (AFP)",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
       "id": "2026-12-24-us-chine-treve-juillet-2027",
       "date": "2026-12-24",
       "time": "",
@@ -132,6 +286,28 @@
       "morocco": "Pour nos achats : le risque d’un choc commercial sino-américain s’éloigne pour six mois, ce qui stabilise la référence de Chicago sur laquelle se fixent l’huile de soja argentine et brésilienne ; la loi sur les puces reste le point à surveiller.",
       "source": "Fortune",
       "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
+    },
+    {
+      "id": "2026-12-24-us-senateurs-reallocation-770m-rin",
+      "date": "2026-12-24",
+      "time": "",
+      "product": "sbo",
+      "origin": "us",
+      "category": "policy",
+      "title": "EPA : dix sénateurs des deux partis pressent l’agence de réaffecter vite 770 millions de RIN exemptés pour 2025",
+      "summary": "Dans une lettre du 22 décembre à l’administrateur de l’EPA Lee Zeldin, dix sénateurs démocrates et républicains demandent de finaliser au plus vite la réaffectation totale des exemptions accordées aux petites raffineries pour 2025 au-delà de l’estimation initiale, soit 770 millions de RIN. L’EPA avait proposé le 13 octobre de les répartir sur 2026 et 2027 ou de tout reporter sur 2027 ; la consultation a fermé le 4 décembre. L’agence a indiqué que la réaffectation pourrait repousser l’échéance de conformité du 31 mars 2027.",
+      "number": "770 M de RIN",
+      "variation": "Lettre du 22 déc. ; consultation close le 4 déc.",
+      "period": "Exemptions 2025, obligations 2026-2027",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "medium",
+      "status": "pending",
+      "transmission": "Une réaffectation complète relèverait les volumes à incorporer en 2026-2027, donc la demande de biodiesel et de diesel renouvelable, grands consommateurs d’huile de soja américaine.",
+      "caveat": "L’EPA peut retenir l’option la plus étalée ou accorder l’allègement demandé par les gouverneurs de l’Alabama et de la Louisiane, ce qui réduirait la demande supplémentaire.",
+      "morocco": "Pour nos achats : une demande américaine plus forte retiendrait l’huile de soja aux États-Unis et soutiendrait le CBOT, ce qui se répercute sur les FOB argentins et brésiliens.",
+      "source": "American Ag Network",
+      "url": "https://www.americanagnetwork.com/2026/12/24/senators-urge-epa-to-finalize-sre-reallocation-rule/"
     },
     {
       "id": "2026-12-24-world-fret-mr-platts-87000",
@@ -6778,59 +6954,58 @@
     }
   ],
   "brief": {
-    "date": "2026-12-25",
-    "headline": "La palme finit au plus haut de neuf semaines (4 733 MYR/t, +3,95 % sur la semaine) ; trêve sino-américaine prolongée au 10 juillet et chaleur sèche au Brésil.",
+    "date": "2026-12-26",
+    "headline": "Pause de Noël : la Russie fige son droit sur l’huile de tournesol jusqu’à fin mars, l’Indonésie exonère 1,9 Mt de palme vers l’UE, le Golfe reste sous tension.",
     "points": [
       {
         "complex": "soy",
         "impact": "mixed",
-        "text": "La trêve sino-américaine est prolongée au 10 juillet 2027 avec 25 Mt de soja américain par an, et l’INPE annonce 60 à 130 mm de pluie en moins au Mato Grosso jusqu’au 2 janvier. Mais l’huile de soja de Chicago ne gagne que 9 à 15 points jeudi et perd 45 points sur la semaine avec le pétrole.",
+        "text": "Chicago était fermé vendredi. Dix sénateurs pressent l’EPA de réaffecter 770 M de RIN exemptés, soutien potentiel à l’huile de soja ; au Brésil, chaleur et manque de pluie jusqu’au 2 janvier au Mato Grosso. Mais l’huile de soja de Chicago a perdu 45 points sur la semaine avec le pétrole.",
         "ids": [
-          "2026-12-24-us-chine-treve-juillet-2027",
+          "2026-12-24-us-senateurs-reallocation-770m-rin",
           "2026-12-23-bra-inpe-chaleur-secheresse-2-janvier",
-          "2026-12-24-us-cbot-veille-noel",
-          "2026-12-23-bra-sbo-fob-1185"
+          "2026-12-24-us-cbot-veille-noel"
         ]
       },
       {
         "complex": "sun",
         "impact": "negative",
-        "text": "Peu d’affaires pendant les fêtes. En Argentine, le tournesol tombe à 360 USD/t pour janvier à Rosario, signe d’une récolte précoce et abondante ; l’offre russe FOB a reculé de 30 à 40 USD cette semaine et l’UE importe 24 % d’huile de moins depuis juillet.",
+        "text": "La Russie prolonge jusqu’au 31 mars le plafond de 7 748 RUB/t sur son droit à l’export, et son huile glisse à 1 100-1 150 USD/t FOB Baltique (moyenne de décembre −6,2 %). La trêve de Noël tient globalement en Ukraine, sans effet encore sur la logistique.",
         "ids": [
-          "2026-12-23-arg-tournesol-rosario-370",
-          "2026-12-23-ukr-sfo-danube-1080",
-          "2026-12-22-rus-sfo-fob-1127",
-          "2026-12-23-eu-imports-huile-tournesol-690kt"
+          "2026-12-24-rus-plafond-droit-signe-31-mars",
+          "2026-12-25-rus-sfo-fob-baltique-1100",
+          "2026-12-24-ukr-treve-noel-violations",
+          "2026-12-23-ukr-sfo-danube-1080"
         ]
       },
       {
         "complex": "palm",
         "impact": "positive",
-        "text": "Le FCPO de mars finit jeudi à 4 733 MYR/t (+1,15 %), plus haut de neuf semaines, et gagne 3,95 % sur la semaine grâce au soja, à des exportations fermes et à une production qui ralentit ; Bursa rouvre le 28 décembre.",
+        "text": "Le FCPO de mars a fini la semaine à 4 733 MYR/t (+3,95 %), plus haut de neuf semaines. L’Indonésie supprime le prélèvement à l’export sur 1,9 Mt de palme vendue à l’UE en 2027, ce qui peut détourner des volumes vers l’Europe ; Bursa rouvre lundi 28.",
         "ids": [
           "2026-12-24-mys-fcpo-4733-neuf-semaines",
-          "2026-12-21-mys-its-export-1-20-dec",
-          "2026-12-23-idn-biodiesel-2027-20-ml",
-          "2026-12-21-mys-mpoc-janvier-4350-4650"
+          "2026-12-26-idn-ue-prelevement-zero-1-9mt",
+          "2026-12-23-idn-biodiesel-2027-20-ml"
         ]
       },
       {
         "complex": "macro",
         "impact": "mixed",
-        "text": "Deux pétroliers visés jeudi au large d’Oman, après Bassora et Ormuz, entretiennent la prime de risque sur les tankers. À Gibraltar, le mauvais temps bloque une douzaine de navires en attente de soutes, tandis que le VLSFO de Singapour revient à 762 USD/t et que le Brent se tient vers 90 USD/b.",
+        "text": "Un pétrolier touché au large de Jubail le 25 décembre, après les attaques au large d’Oman : la prime de risque reste forte sur les tankers. Le Brent finit jeudi à 90,80 USD/b, Gibraltar manque de soutes et le Paraná dépasse 5 m à Rosario, ce qui favorise les chargements.",
         "ids": [
+          "2026-12-25-world-jubail-petrolier-projectile",
           "2026-12-24-world-oman-deux-petroliers",
+          "2026-12-24-world-brent-90-80-noel",
           "2026-12-24-world-soutes-gibraltar-meteo",
-          "2026-12-24-world-fret-mr-platts-87000",
-          "2026-12-23-world-brent-90-65"
+          "2026-12-24-arg-parana-rosario-5-01"
         ]
       }
     ],
     "watch": [
-      "28 décembre : réouverture de Bursa Malaysia et de Chicago après Noël, puis exportations malaisiennes du 1er au 25 décembre selon les inspecteurs de cargaisons.",
-      "Jusqu’au 2 janvier : chaleur et déficit de pluie au Mato Grosso et au Matopiba ; retour plus large des pluies attendu du 10 au 16 janvier selon l’INPE.",
-      "Fin décembre : droit russe à l’export d’huile de tournesol et prix de référence indonésien du CPO pour janvier ; export de palme indonésienne via DSI dès le 1er janvier.",
-      "30 décembre : application de l’EUDR à la palme et au soja ; signature ou veto de Donald Trump sur la loi américaine sur les puces, que Pékin menace de contrer."
+      "28 décembre : réouverture de Bursa Malaysia et de Chicago, puis exportations malaisiennes du 1er au 25 décembre selon les inspecteurs de cargaisons.",
+      "Fin décembre : prix de référence indonésien du CPO pour janvier ; 1er janvier : export de palme via DSI et entrée en vigueur prévue de l’accord Indonésie-UE.",
+      "30 décembre : application de l’EUDR à la palme et au soja ; du 31 décembre au 2 janvier, deuxième trêve des fêtes en Ukraine, à suivre en mer Noire.",
+      "Jusqu’au 2 janvier : chaleur et déficit de pluie au Mato Grosso ; 5 janvier : Paraná attendu à 5,15 m à Rosario selon l’INA."
     ]
   }
 }
