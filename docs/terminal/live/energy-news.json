@@ -1,8 +1,28 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T15:52:19Z",
-  "collectedAt": "2026-12-26T15:52:19Z",
+  "checkedAt": "2026-12-26T20:22:09Z",
+  "collectedAt": "2026-12-26T20:22:09Z",
   "articles": [
+    {
+      "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+      "publishedAt": "2026-12-26T15:56:42Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3",
+      "publishedAt": "2026-12-26T15:16:36Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
     {
       "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
@@ -1051,16 +1071,6 @@
       "via": "google"
     },
     {
-      "title": "Oil set for weekly gain on Middle East tanker attacks",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx",
-      "publishedAt": "2026-12-18T20:23:40Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
       "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
       "publishedAt": "2026-12-18T18:59:29Z",
@@ -1099,16 +1109,6 @@
         "biofuels"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg",
-      "publishedAt": "2026-12-18T14:52:46Z",
-      "source": "Bloomberg",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
     },
     {
       "title": "Indonesia cuts palm oil exports by nearly 35% in October",
@@ -2220,16 +2220,19 @@
   "providers": [
     {
       "name": "Reuters",
-      "available": false,
+      "available": true,
       "partial": false,
-      "channels": [],
+      "channels": [
+        "google"
+      ],
       "articles": 35
     },
     {
       "name": "Bloomberg",
       "available": true,
-      "partial": true,
+      "partial": false,
       "channels": [
+        "google",
         "rss"
       ],
       "articles": 35
@@ -2237,8 +2240,9 @@
     {
       "name": "The New York Times",
       "available": true,
-      "partial": true,
+      "partial": false,
       "channels": [
+        "google",
         "rss"
       ],
       "articles": 27
@@ -2246,17 +2250,20 @@
     {
       "name": "UkrAgroConsult",
       "available": true,
-      "partial": true,
+      "partial": false,
       "channels": [
+        "google",
         "rss"
       ],
       "articles": 35
     },
     {
       "name": "Trading Economics",
-      "available": false,
+      "available": true,
       "partial": false,
-      "channels": [],
+      "channels": [
+        "google"
+      ],
       "articles": 35
     },
     {
@@ -2270,25 +2277,30 @@
     },
     {
       "name": "AIE",
-      "available": false,
+      "available": true,
       "partial": false,
-      "channels": [],
+      "channels": [
+        "google"
+      ],
       "articles": 4
     },
     {
       "name": "gCaptain",
       "available": true,
-      "partial": true,
+      "partial": false,
       "channels": [
+        "google",
         "rss"
       ],
       "articles": 35
     },
     {
       "name": "UKMTO",
-      "available": false,
+      "available": true,
       "partial": false,
-      "channels": [],
+      "channels": [
+        "google"
+      ],
       "articles": 7
     },
     {
