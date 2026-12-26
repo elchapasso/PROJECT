@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T20:49:56Z",
-  "collectedAt": "2026-12-25T20:49:56Z",
+  "checkedAt": "2026-12-26T01:41:04Z",
+  "collectedAt": "2026-12-26T01:41:04Z",
   "articles": [
     {
       "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
@@ -12,6 +12,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw",
+      "publishedAt": "2026-12-24T20:36:53Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
     },
     {
       "title": "Tulsa basketball player Brent Moss released by ICE after 2 days of detention - The Athletic",
@@ -48,16 +58,6 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8",
       "publishedAt": "2026-12-24T18:56:41Z",
       "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw",
-      "publishedAt": "2026-12-24T18:56:25Z",
-      "source": "Reuters",
       "topics": [
         "fx"
       ],
@@ -2215,16 +2215,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Road Fire Near Cairo Kills Dozens After Petroleum-Laden Truck Crashes",
-      "url": "https://www.nytimes.com/2026/11/25/world/middleeast/road-fire-near-cairo-kills-dozens-after-petroleum-laden-truck-crashes.html",
-      "publishedAt": "2026-11-25T21:37:07Z",
-      "source": "The New York Times",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2255,7 +2245,7 @@
         "google",
         "rss"
       ],
-      "articles": 28
+      "articles": 27
     },
     {
       "name": "UkrAgroConsult",
@@ -2287,11 +2277,9 @@
     },
     {
       "name": "AIE",
-      "available": true,
+      "available": false,
       "partial": false,
-      "channels": [
-        "google"
-      ],
+      "channels": [],
       "articles": 4
     },
     {
