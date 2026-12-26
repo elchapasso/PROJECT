@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T01:41:04Z",
-  "collectedAt": "2026-12-26T01:41:04Z",
+  "checkedAt": "2026-12-26T08:59:31Z",
+  "collectedAt": "2026-12-26T08:59:31Z",
   "articles": [
     {
       "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
@@ -514,6 +514,16 @@
       "source": "Bloomberg",
       "topics": [
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Black Sea region. Wheat 2027/28: port access, not the crop, will set prices",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcVVrdDBRN2MyRmUxTG5FRXFsaTZkOGJIVWtpel9ZUUhTSGNyTjRXSW1nSTRaVFFKQk5rM2NjTmJqVHd4Yi1EMkNDb0NnNUJkdDktcjVWb0xGRlNac3JkWDdRWlJnWUxjX2hRN3NZNmptZkRiNDE3OGJRYUJkZTVRNVFEN01VRWdUSGhvMVdzRm8zUWUyLU5PeXg3SmxjaG9MeFFmMVBDZG9HTjg",
+      "publishedAt": "2026-12-22T09:28:03Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -1746,16 +1756,6 @@
       "via": "google"
     },
     {
-      "title": "USDA lowers global oilseed production forecast and raises Ukraine’s sunseed export outlook",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM1RIWVBGczFYVGlFUzlkd2g0c1EzMzJ5MkxjbExlY0hKcWF2X1VDQ0YtbzZzaDBwWmJtU3RlUWVLZ1duOVFjRGxRNW1xS2YwN1gya253cUlTS0dqZEs4WGtsNVFZNElQQ25VNUQ0dWhiZTNIdmprdHhuLUJxdUQ3dGFVQVI0VVBFWmphREE2ZUVjNzQ0endzd25BVW13eURGZ0JvYUlGbHAwUEFLMFpSdE44TmE3VElNcTFwRFRUd3JCSm8",
-      "publishedAt": "2026-12-10T08:00:00Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
       "title": "What a Fed rate increase means for credit cards, mortgages and more.",
       "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
       "publishedAt": "2026-12-09T19:09:07Z",
@@ -2277,9 +2277,11 @@
     },
     {
       "name": "AIE",
-      "available": false,
+      "available": true,
       "partial": false,
-      "channels": [],
+      "channels": [
+        "google"
+      ],
       "articles": 4
     },
     {
