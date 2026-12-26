@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-25T05:53:24Z",
+ "checkedAt": "2026-12-26T05:53:34Z",
  "dataChangedAt": "2026-12-25T05:53:24Z",
- "today": "2026-12-25",
+ "today": "2026-12-26",
  "window": [
-  20261203,
-  20261224
+  20261204,
+  20261225
  ],
  "sources": {
   "tradingview": {
    "name": "TradingView",
    "ok": true,
-   "lastSuccess": "2026-12-25T05:53:24Z"
+   "lastSuccess": "2026-12-26T05:53:34Z"
   }
  },
  "series": {
@@ -19,13 +19,8 @@
    "source": "tradingview",
    "symbol": "CBOT:ZL1!",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-24",
-     58.62
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "count": 498,
@@ -36,13 +31,8 @@
    "source": "tradingview",
    "symbol": "CBOT:ZS1!",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-24",
-     1276.5
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "count": 498,
@@ -53,13 +43,8 @@
    "source": "tradingview",
    "symbol": "CBOT:ZM1!",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-24",
-     345.8
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "count": 498,
@@ -70,13 +55,8 @@
    "source": "tradingview",
    "symbol": "NYMEX:HO1!",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-24",
-     3.1708
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "count": 498,
@@ -87,13 +67,8 @@
    "source": "tradingview",
    "symbol": "ICEEUR:ULS1!",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-24",
-     993.5
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "count": 512,
@@ -104,13 +79,8 @@
    "source": "tradingview",
    "symbol": "MYX:FCPO1!",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-24",
-     4731
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "count": 485,
