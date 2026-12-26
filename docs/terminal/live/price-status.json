@@ -1,37 +1,39 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-25T16:36:47Z",
+ "checkedAt": "2026-12-26T01:16:42Z",
  "dataChangedAt": "2026-12-24T20:52:22Z",
- "today": "2026-12-25",
+ "today": "2026-12-26",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 89.7,
-   "lastSuccess": "2026-12-25T16:36:47Z"
+   "seconds": 15.0,
+   "lastSuccess": "2026-12-26T01:16:42Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
    "seconds": 1.5,
-   "lastSuccess": "2026-12-25T16:36:47Z"
+   "lastSuccess": "2026-12-26T01:16:42Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
    "seconds": 0.5,
-   "lastSuccess": "2026-12-25T16:36:47Z"
+   "lastSuccess": "2026-12-26T01:16:42Z"
   },
   "anp": {
    "name": "ANP · Brésil",
-   "ok": true,
-   "seconds": 7.8,
+   "ok": false,
+   "seconds": 420.3,
+   "error": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
+   "failingSince": "2026-12-26T01:16:42Z",
    "lastSuccess": "2026-12-25T16:36:47Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": false,
-   "seconds": 8.8,
+   "seconds": 8.4,
    "error": "MAGyP : aucun bulletin lisible (2026-12-17 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=17%2F12%2F2026 : HTTP Error 404: Not Found)",
    "failingSince": "2026-12-24T01:31:43Z",
    "lastSuccess": "2026-12-23T20:54:01Z"
@@ -196,12 +198,8 @@
   },
   "b100": {
    "source": "anp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
    "count": 102,
    "last": "2026-12-13",
    "lastValue": 5.88185
