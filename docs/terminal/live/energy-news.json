@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T19:05:41Z",
-  "collectedAt": "2026-12-27T19:05:41Z",
+  "checkedAt": "2026-12-27T23:13:06Z",
+  "collectedAt": "2026-12-27T23:13:06Z",
   "articles": [
     {
       "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
@@ -72,6 +72,16 @@
         "energy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Joint Maritime Information Center Update 126 to JMIC Advisory Note: 01 March – 27 December 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjFUY2ZaRnZYOXZrcUhyOVJkbTQ0bXFIQlhaN1JjamVsanlNdUhFS3RxN3VRdHlVblRyWTRtMUwtTXRIb2ItcWxvTk8waTFPWjZHSURpYVl1cFhrbFFjdS1INWJ3c0NvZGdGdHpOUHNJOGNUaE9YSGVCWHRTdVA2N0dSdDdZN1oycS1JSmtXTF9vSk94T0hnYUR1VmgtV1p1MWdManRlT1lZOTBQNy1kZzN3bVI0Rmwx",
+      "publishedAt": "2026-12-25T08:00:00Z",
+      "source": "UKMTO",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
     },
     {
       "title": "Tulsa basketball player Brent Moss released by ICE after 2 days of detention - The Athletic",
@@ -2291,7 +2301,7 @@
       "channels": [
         "google"
       ],
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "Fed",
