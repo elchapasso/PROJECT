@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T13:54:24Z",
-  "collectedAt": "2026-12-27T13:54:24Z",
+  "checkedAt": "2026-12-27T19:05:41Z",
+  "collectedAt": "2026-12-27T19:05:41Z",
   "articles": [
+    {
+      "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "publishedAt": "2026-12-27T18:07:13Z",
+      "source": "The New York Times",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Russia says it struck cargo vessel near Ukraine's Odesa",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0",
@@ -64,22 +74,22 @@
       "via": "rss"
     },
     {
+      "title": "Tulsa basketball player Brent Moss released by ICE after 2 days of detention - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWE56bEo1eldWRlB0SXphak5fNnVsa3M2eGZCX051NGF0WHZMZGxLb3hIQmVqWlptdnplX3c1QzJWVzYzVEhySFhjZm54c1hIc19xLTV6a0lGZ3JNZTNKZjVzdGhVRUZwc1phcWRwODdGMnVRR1ZqbTFMYWxIX0pYVFBLWGt3WnBuUWc",
+      "publishedAt": "2026-12-24T21:59:38Z",
+      "source": "The New York Times",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw",
       "publishedAt": "2026-12-24T20:36:53Z",
       "source": "Reuters",
       "topics": [
         "fx"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Tulsa basketball player Brent Moss released by ICE after 2 days of detention - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWE56bEo1eldWRlB0SXphak5fNnVsa3M2eGZCX051NGF0WHZMZGxLb3hIQmVqWlptdnplX3c1QzJWVzYzVEhySFhjZm54c1hIc19xLTV6a0lGZ3JNZTNKZjVzdGhVRUZwc1phcWRwODdGMnVRR1ZqbTFMYWxIX0pYVFBLWGt3WnBuUWc",
-      "publishedAt": "2026-12-24T20:34:12Z",
-      "source": "The New York Times",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -2195,26 +2205,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Brent Crude Trims Weekly Gains to Less than 3%",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iazBPY3V3ZW9hUHB1R1lsSkVOamRaRjVpVHU1Vy1WdWRCajFuZVBIWVNPdlRESHQwSzRJalBiRmJ3bzZkTkJxYlB3OE5XSFA3aEpKZlhSejlvcVkyVkFwMUs5ckVlanVSVUhmeXRpX0FRTzZT",
-      "publishedAt": "2026-11-27T15:52:24Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Crude Oil Falls, Books Small Weekly Gain",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVGhldll2cXdNemVEdGNYSXRodzlzc3Rqai1QbFlQYTZPNVN2LUhVYU5waGtVNWZFWWtRbHlXWTJvRzB1TVdhOFNwMFFEcW1WZzFqLXNlS0NJS1oyTWJxSmFfSHJwM1BrUy1zWA",
-      "publishedAt": "2026-11-27T15:52:24Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2245,7 +2235,7 @@
         "google",
         "rss"
       ],
-      "articles": 27
+      "articles": 28
     },
     {
       "name": "UkrAgroConsult",
@@ -2264,7 +2254,7 @@
       "channels": [
         "google"
       ],
-      "articles": 35
+      "articles": 33
     },
     {
       "name": "EIA",
