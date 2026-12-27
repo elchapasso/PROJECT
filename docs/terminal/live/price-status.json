@@ -1,38 +1,40 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-26T15:42:32Z",
+ "checkedAt": "2026-12-27T00:53:55Z",
  "dataChangedAt": "2026-12-24T20:52:22Z",
- "today": "2026-12-26",
+ "today": "2026-12-27",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 3.9,
-   "lastSuccess": "2026-12-26T15:42:32Z"
+   "seconds": 27.9,
+   "lastSuccess": "2026-12-27T00:53:55Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.2,
-   "lastSuccess": "2026-12-26T15:42:32Z"
+   "seconds": 1.5,
+   "lastSuccess": "2026-12-27T00:53:55Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.4,
-   "lastSuccess": "2026-12-26T15:42:32Z"
+   "seconds": 0.1,
+   "lastSuccess": "2026-12-27T00:53:55Z"
   },
   "anp": {
    "name": "ANP · Brésil",
-   "ok": true,
-   "seconds": 7.0,
+   "ok": false,
+   "seconds": 420.3,
+   "error": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
+   "failingSince": "2026-12-27T00:53:55Z",
    "lastSuccess": "2026-12-26T15:42:32Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": false,
-   "seconds": 8.2,
-   "error": "MAGyP : aucun bulletin lisible (2026-12-17 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=17%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "seconds": 7.4,
+   "error": "MAGyP : aucun bulletin lisible (2026-09-07 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=07%2F09%2F2026 : HTTP Error 404: Not Found)",
    "failingSince": "2026-12-24T01:31:43Z",
    "lastSuccess": "2026-12-23T20:54:01Z"
   }
@@ -41,7 +43,7 @@
   "arSoyOil": {
    "source": "magyp",
    "status": "error",
-   "message": "MAGyP : aucun bulletin lisible (2026-12-17 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=17%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "message": "MAGyP : aucun bulletin lisible (2026-09-07 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=07%2F09%2F2026 : HTTP Error 404: Not Found)",
    "count": 291,
    "last": "2026-12-22",
    "lastValue": 1143
@@ -49,7 +51,7 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "error",
-   "message": "MAGyP : aucun bulletin lisible (2026-12-17 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=17%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "message": "MAGyP : aucun bulletin lisible (2026-09-07 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=07%2F09%2F2026 : HTTP Error 404: Not Found)",
    "count": 291,
    "last": "2026-12-22",
    "lastValue": 382
@@ -57,7 +59,7 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "error",
-   "message": "MAGyP : aucun bulletin lisible (2026-12-17 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=17%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "message": "MAGyP : aucun bulletin lisible (2026-09-07 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=07%2F09%2F2026 : HTTP Error 404: Not Found)",
    "count": 291,
    "last": "2026-12-22",
    "lastValue": 478
@@ -65,7 +67,7 @@
   "arSunOil": {
    "source": "magyp",
    "status": "error",
-   "message": "MAGyP : aucun bulletin lisible (2026-12-17 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=17%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "message": "MAGyP : aucun bulletin lisible (2026-09-07 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=07%2F09%2F2026 : HTTP Error 404: Not Found)",
    "count": 292,
    "last": "2026-12-22",
    "lastValue": 1222
@@ -73,7 +75,7 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "error",
-   "message": "MAGyP : aucun bulletin lisible (2026-12-17 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=17%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "message": "MAGyP : aucun bulletin lisible (2026-09-07 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=07%2F09%2F2026 : HTTP Error 404: Not Found)",
    "count": 305,
    "last": "2026-12-22",
    "lastValue": 191
@@ -81,7 +83,7 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "error",
-   "message": "MAGyP : aucun bulletin lisible (2026-12-17 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=17%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "message": "MAGyP : aucun bulletin lisible (2026-09-07 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=07%2F09%2F2026 : HTTP Error 404: Not Found)",
    "count": 305,
    "last": "2026-12-22",
    "lastValue": 542
@@ -196,12 +198,8 @@
   },
   "b100": {
    "source": "anp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "ANP : classeur introuvable (page : https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos : <urlopen error [Errno 101] Network is unreachable> ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xlsx : <urlopen error [Errno 101] Netw ; https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/",
    "count": 102,
    "last": "2026-12-13",
    "lastValue": 5.88185
