@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T06:27:09Z",
-  "collectedAt": "2026-12-27T06:27:09Z",
+  "checkedAt": "2026-12-27T13:54:24Z",
+  "collectedAt": "2026-12-27T13:54:24Z",
   "articles": [
+    {
+      "title": "Russia says it struck cargo vessel near Ukraine's Odesa",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0",
+      "publishedAt": "2026-12-27T07:27:12Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
       "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
@@ -537,6 +547,16 @@
       "via": "google"
     },
     {
+      "title": "Who will benefit from the shift in Black Sea wheat trade flows?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObEdnczJSWlhubUEyNTZPR0Jfc0JTWTB1SjBiWDdpQllMSVM1MGNVRzVZUTVxTXlxQ28xUGhiWkRFREpjd1BvS1F0V2tBZlVRTDh3b00xNzBieTM4V3RBVGJTaFpxMDlna1RyeGJhbW9BdGhud1JRN0xza0pocS02eTc3ak9xYVprSE10SE9YT1dmMVBxRC1LLV9mOGRxeE0",
+      "publishedAt": "2026-12-22T13:36:44Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Russia Ships Least Crude in Six Weeks as Refinery Strikes Ease",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX3E0VldacjdJUHlDa2tZRlpjZzRXMGV1ZWduT1NQeU5qSTdXVExWbm5mOEZQeUZxYm9QSkhsMlozaXAxOXNQeWczRHNhZ2g2c0ZSV1hFRWxtYVB0Q2hfS3dPRkx5c3FhcVhNdFJZZUo2UEtQZmdJUHhBOEFHMmpiTmJ0WjNiZ01aMWRDNnVoR3NUc29UZGRJdWVQMVBHTTl3S2YxanZPRktmUk5oamVIR1BQd3UwTTh5LUVzdmZPNi0xdmtOaG8w",
       "publishedAt": "2026-12-22T11:50:56Z",
@@ -870,7 +890,7 @@
     },
     {
       "title": "Joint Maritime Information Center Update 124 to JMIC Advisory Note: 01 March – 20 December 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYVNOVmxQMExlTVRQeVBXXy1qUGRwMFBMYldHZlZHeGliODQ5aFZLODBRdkhTaE1xUEloczhRdmRUOFJNQ2xubWlxbWJ2R0kxWGNuVldEZkpoRGwwaWplR3BTaHV5cS1tNXdWUFd4SGV6ZjFnUnBEaTFsN2lZR25mTFBhSXB3S0IwTE1VLTR0ZHhCN0dkaG4ydzh3YTF6Mm03TURNTkluVDV1cW9xbDRRTVJjZkxlMFFjNlYtZDVuQW1uN0Yxdksw",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdnhPRGZ5UFJCcWVNSlYybnhIWUJMODlSY2F2UE1OdXlCbG9PZ0gtOHhkdVhzd29mTmw0ZXhwMjFkR2dJQlZEYXVBbERqZUl2RzdUWnJneWFHZ2JYOGlhRkVpY3B1QmhVcFFZRWZYNlVYdWV1ZldqQnpDWDVMMGRubnkwMFZMcUxHZGFyNTJSQzJraDI5dTVna05yT3NJRDV5SHRSWU9raUZEVmNDXzJwVERBdzlZRjRRVnR5TnRKbkxjWkk5cW9ERVMtNFIyNkV4ZzdpTXVQa1N2cVdVem1DbjB1UGVUUQ",
       "publishedAt": "2026-12-20T22:06:03Z",
       "source": "UKMTO",
       "topics": [
@@ -1064,16 +1084,6 @@
       "title": "Russia accuses Ukraine of Black Sea escalation",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn",
       "publishedAt": "2026-12-19T00:33:43Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Three Black Sea ships struck by drones, Romania says",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ",
-      "publishedAt": "2026-12-18T20:28:26Z",
       "source": "Reuters",
       "topics": [
         "shipping"
@@ -1739,16 +1749,6 @@
       "title": "Ukraine’s sunflower oil exports rebound despite wartime and logistical challenges",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmVvOWJKR1FSdC1RWG5QWW1mbWo4MWdlNTR6WkVDa0I1OGgxOGJFWDhmTU4zU1hQR0VBc0RlRjhhYjhUY0RaQV80TGZXLXBhVlBUVzFUZWs2M21oUjlMWnlKeTAwVW5VSFZCQnBZSDQ2YXlYMzRVZkNqS0p5UVRtS0l2M19URmwzRGNYa19oeXhHRHUwUXZyQjNISzBnQkpTcDVzME9tUDR6aWtQSFVuVlFVb0FvSkk",
       "publishedAt": "2026-12-10T13:06:23Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Malaysian palm oil prices rose despite record stocks",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcW9jYlhJM1prYkdWZnNROFlVUVYwY2JPcGVSNGVkRmRQakRXM19oRXItZ2JDSXhNLXk2VkZZWTU0NGNmc0hwNTBXRUQxTXRiVUhMQ05yNERicTBQeXJWeE9rMXl5TVFnMUFTU0Njd0RmWUp1aTVvQ0hHOGxlQjV3NEgza05pY1RGZzVfMHZxMmluUQ",
-      "publishedAt": "2026-12-10T12:12:52Z",
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
