@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T23:58:34Z",
-  "collectedAt": "2026-12-26T23:58:34Z",
+  "checkedAt": "2026-12-27T06:27:09Z",
+  "collectedAt": "2026-12-27T06:27:09Z",
   "articles": [
+    {
+      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+      "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+      "publishedAt": "2026-12-27T01:25:47Z",
+      "source": "gCaptain",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
     {
       "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
@@ -1574,16 +1584,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
-      "url": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/",
-      "publishedAt": "2026-12-13T16:28:15Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
     },
     {
       "title": "Indonesia’s palm oil exports could decline by 20% in 2026/27",
