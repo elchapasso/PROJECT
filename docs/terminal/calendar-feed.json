@@ -1,7 +1,7 @@
 {
- "forexWeekStart": "2026-12-20",
- "forexWeekEnd": "2026-12-26",
- "forexCheckedAt": "2026-12-27T01:40:30+00:00",
+ "forexWeekStart": "2026-12-27",
+ "forexWeekEnd": "2027-01-02",
+ "forexCheckedAt": "2026-12-27T08:58:50+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -736,6 +736,24 @@
    "title": "Bank Holiday",
    "country": "USD",
    "date": "2026-12-25T08:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/370-us-bank-holiday"
+  },
+  {
+   "title": "FOMC Meeting Minutes",
+   "country": "USD",
+   "date": "2026-12-30T14:00:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes"
+  },
+  {
+   "title": "Bank Holiday",
+   "country": "USD",
+   "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
@@ -2447,7 +2465,7 @@
    "period": "2027-11"
   }
  ],
- "reportsCheckedAt": "2026-12-27T01:40:30+00:00",
+ "reportsCheckedAt": "2026-12-27T08:58:50+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2805,6 +2823,6 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-27T01:40:30+00:00",
+ "latestCheckedAt": "2026-12-27T08:58:50+00:00",
  "failingSince": {}
 }
