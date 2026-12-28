@@ -1,8 +1,58 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T12:20:41Z",
-  "collectedAt": "2026-12-28T12:20:41Z",
+  "checkedAt": "2026-12-28T22:55:46Z",
+  "collectedAt": "2026-12-28T22:55:46Z",
   "articles": [
+    {
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA",
+      "publishedAt": "2026-12-28T21:58:25Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Oil prices settle lower, shaking off US strike on Cuba",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR",
+      "publishedAt": "2026-12-28T20:40:17Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ",
+      "publishedAt": "2026-12-28T20:13:32Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Iran Says No Talks With Washington Until Naval Blockade Ends",
+      "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+      "publishedAt": "2026-12-28T15:23:51Z",
+      "source": "gCaptain",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "IMF expects restrictions on exports through Ukraine’s Black Sea corridor to last through June 2027",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNEVuM1NUMVpXcy1jZzhkeTlHLVFZd3JOdGg3OW1QRWNGZ0RKbHJMeHl5Z2hIQ3NnNVAzWGtESUFGbC1jYXlibUpmN1VUajF4Z21HcEoyRHptckQ4aTMycmRXY041Q3R4cVV3WUx0UTNKM2lTNVFGcWxhRU9EQ1laeG50UEV1Q1lTXzJDeVh4eTNWdjB0RGVvNi0wNjY3cUUtV2FUaUMxSDdWTkNqdFpfdWxiWFpyaXlEMy0yZVdyRnMyTkJ1cVJ3SGJXMUdBZw",
+      "publishedAt": "2026-12-28T14:43:44Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ",
@@ -10,16 +60,6 @@
       "source": "Reuters",
       "topics": [
         "policy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Oil futures stabilise after spike from US strike on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR",
-      "publishedAt": "2026-12-28T11:21:04Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
       ],
       "via": "google"
     },
@@ -74,16 +114,6 @@
       "via": "rss"
     },
     {
-      "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ",
-      "publishedAt": "2026-12-28T08:26:21Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Indonesia approves zero levy on palm oil exports to the EU within quotas",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1JSRkV2OE1vMzlDUk9PUVJKMEFEN2FOZVdXUExEMWFIS0M1UnFkUlc1R0liZ3BiaWctOUZhRFcwME52WWltQWcwcTZLbWRXSEt5QzlYbGZ5cS1oSEplMzBqYXpDX3hMVGxjWllKNTAwTEVleUd4U1JRdm9tc0h0a0FIeTNsU05ZR2lNazNSem1xbERFbzNYU0ZsOE5pMVZVQVMxZk43NWVBM2o1",
       "publishedAt": "2026-12-28T07:54:29Z",
@@ -102,6 +132,16 @@
         "oils"
       ],
       "via": "google"
+    },
+    {
+      "title": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+      "publishedAt": "2026-12-28T00:06:55Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 28",
@@ -142,6 +182,16 @@
         "policy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw",
+      "publishedAt": "2026-12-27T13:11:22Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
     },
     {
       "title": "Russia says it struck cargo vessel near Ukraine's Odesa",
@@ -194,6 +244,16 @@
       "via": "rss"
     },
     {
+      "title": "Joint Maritime Information Center Update 126 to JMIC Advisory Note: 01 March – 27 December 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHFFdndEZHBKSUt1aVhXbldsSTRnc2g4dHB2RWYyUXBwUUMzV2Z2azk2UXlVdUEtQUlSa3hleWFCM2xUMmprcU1qQnVBYmIzZHZHeDI1Q3RzZE9ObzBDTzJOUnoxc1lzUkFXa3JGY2FJRF9uTm4yY3Njb2lEc1Y1eWxCTEZXTEU",
+      "publishedAt": "2026-12-26T08:00:00Z",
+      "source": "UKMTO",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
       "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
       "publishedAt": "2026-12-25T11:10:06Z",
@@ -202,16 +262,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 126 to JMIC Advisory Note: 01 March – 27 December 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjFUY2ZaRnZYOXZrcUhyOVJkbTQ0bXFIQlhaN1JjamVsanlNdUhFS3RxN3VRdHlVblRyWTRtMUwtTXRIb2ItcWxvTk8waTFPWjZHSURpYVl1cFhrbFFjdS1INWJ3c0NvZGdGdHpOUHNJOGNUaE9YSGVCWHRTdVA2N0dSdDdZN1oycS1JSmtXTF9vSk94T0hnYUR1VmgtV1p1MWdManRlT1lZOTBQNy1kZzN3bVI0Rmwx",
-      "publishedAt": "2026-12-25T08:00:00Z",
-      "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     },
     {
       "title": "Tulsa basketball player Brent Moss released by ICE after 2 days of detention - The Athletic",
@@ -979,16 +1029,6 @@
       "via": "google"
     },
     {
-      "title": "Indian shares fall tracking higher crude; state banks, pharma drag",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU",
-      "publishedAt": "2026-12-21T04:53:53Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Palm Oil Jumps to 7-Week High on Firmer Exports and Supply Concerns",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHeVZsYzRNeG9fOFRUYlZNUVJULWFVd3JZZ0tFVkF0QmRoYlkyUlRrODJJd3V3bVFLWG9KaVg1TG1sbVF5SDJqNHMzalNZWkF4d01hS1BNdzVfOWVuLUtSWnRTUVpJYlBHOGM4",
       "publishedAt": "2026-12-21T03:45:02Z",
@@ -1007,16 +1047,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR",
-      "publishedAt": "2026-12-21T01:06:03Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
     },
     {
       "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
@@ -1057,16 +1087,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Iran Accelerates Energy Saving Actions as US Blockade Bites",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2VrWFgzal9taDJEa2lSalh0czJkelU2d3NjZW5wRi10dzV2ZXFIOUUzMkNFc1Fqa1NkUVBNSXQwcmh3Tm16Z0tJVGVOemYxTUl6LW8wZjA3enVZa2RxZWhQQ1c0MEVrZkFSeldaUGxkd2dZTENwM2w5UnZOVjV3R2JiR2s2a0dHZHI2X3dWSlQ0UHVyVUlZamNJckR5TkRiWk1kVTdJbkJmQjdqeE9B",
-      "publishedAt": "2026-12-20T15:57:24Z",
-      "source": "Bloomberg",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
     },
     {
       "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
@@ -1595,16 +1615,6 @@
       "via": "rss"
     },
     {
-      "title": "MARAD Tightens Tanker Security Rules, Barring New Chinese-Built Entries",
-      "url": "https://gcaptain.com/marad-tightens-tanker-security-rules-bars-new-entries-built-in-arms-embargoed-countries/",
-      "publishedAt": "2026-12-14T16:39:44Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Indonesia expects palm oil exports to decline in 2027 amid rising domestic demand",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRmlIVnpyOVV5QTJzanl1bmZIS1lodDdHY3NSUTJLT2RaZ3lac3pya2F2WWZPeTJReEw1N19rRFRsNGdjTWtmMlYtOENXUjh2TmQ5blhkMjRRdkpsY1BNUG5oSzc1cTJvMTZZZUUyUmRONUJDQ2dRaVhfaWxkQmVFRDdPX014Qjd3cUM1OEVmV2Y3Smc5ZnoyTEtfTC1Wd0p0LUFhR1d3cmhPcUtnaFZVVWtwNGtnQ1la",
       "publishedAt": "2026-12-14T11:11:00Z",
@@ -1721,16 +1731,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "UN ready to establish a mechanism to facilitate grain exports through the Black Sea",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjMxaTBXbmQxQkJsaUNxYkg1R3JObzU2cmZGVDBYcF9tbEd1RV8xVUV2bUNpZUFiNXY5d0c1Qm9CVGQ2R09sN2xJX0FrTnlMN3dQeXBGcE1Rb2pPb3RkTXVEOXljTTlXT3lVYmxxUU9CeFl0ZVhaWnhNbnlmV2l1Qjh3X1pMSzJtV2NZM3dUY2p1cTRHQWFzRGl4M0s0cjRfZGZERG1TUnoySExTUkhscHRvNU0tYXlib3JV",
-      "publishedAt": "2026-12-11T09:09:49Z",
-      "source": "UkrAgroConsult",
-      "topics": [
-        "shipping"
       ],
       "via": "google"
     },
