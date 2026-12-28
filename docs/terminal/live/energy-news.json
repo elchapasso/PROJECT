@@ -1,8 +1,28 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T23:13:06Z",
-  "collectedAt": "2026-12-27T23:13:06Z",
+  "checkedAt": "2026-12-28T03:14:05Z",
+  "collectedAt": "2026-12-28T03:14:05Z",
   "articles": [
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 28",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+      "publishedAt": "2026-12-27T23:05:58Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF",
+      "publishedAt": "2026-12-27T21:39:10Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
     {
       "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
       "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
@@ -1101,16 +1121,6 @@
       "via": "google"
     },
     {
-      "title": "Russia accuses Ukraine of Black Sea escalation",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn",
-      "publishedAt": "2026-12-19T00:33:43Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
       "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
       "publishedAt": "2026-12-18T18:59:29Z",
@@ -1137,16 +1147,6 @@
       "source": "gCaptain",
       "topics": [
         "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
-      "publishedAt": "2026-12-18T15:50:10Z",
-      "source": "Bloomberg",
-      "topics": [
-        "biofuels"
       ],
       "via": "rss"
     },
