@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T07:11:31Z",
+  "updatedAt": "2026-12-28T07:13:00Z",
   "mpob": [
     {"month": "2026-11", "stocks": 3701182, "production": 1879567, "exports": 1431132, "change": {"stocks": 2.17, "production": -12.73, "exports": -16.41}, "published": "2026-12-10", "source": "MPOB (via Finimize)", "url": "https://finimize.com/content/malaysias-palm-oil-stockpiles-hit-a-fresh-record-in-november"}
   ],
@@ -16,7 +16,7 @@
     {"month": "2026-11", "soybeans": 6.1, "published": "2026-12-08", "source": "Douanes chinoises via UkrAgroConsult · Nov. 2026", "url": "https://ukragroconsult.com/en/news/chinas-november-soybean-imports-fall-to-an-eight-year-low/"}
   ],
   "eia": [
-    {"month": "2026-09", "soybean": 1413, "canola": null, "published": "2026-12-02", "source": "EIA", "url": "https://www.eia.gov/dnav/pet/pet_pnp_feedbiofuel_dcu_nus_m.htm"}
+    {"month": "2026-09", "soybean": 1413, "canola": 293, "published": "2026-12-02", "source": "EIA", "url": "https://www.eia.gov/dnav/pet/pet_pnp_feedbiofuel_dcu_nus_m.htm"}
   ],
   "worldBank": [
     {"month": "2026-10", "values": {"wb-palm": 1125}, "published": "2026-12-02", "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf"},

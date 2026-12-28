@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:11:34.506Z",
+  "updatedAt": "2026-12-28T07:10:34.224Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -80,6 +80,12 @@
           "value": 785.75,
           "source": "OilMonster",
           "url": "https://www.oilmonster.com/bunker-fuel-prices/mediterranean/gibraltar/90"
+        },
+        {
+          "date": "2026-12-28",
+          "value": 788,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
         }
       ]
     },
@@ -210,6 +216,12 @@
           "value": 762,
           "source": "ENGINE",
           "url": "https://www.engine.online/news/singapores-vlsfo-lsmgo-and-hsfo-prices-fall-85f6"
+        },
+        {
+          "date": "2026-12-25",
+          "value": 770,
+          "source": "ENGINE",
+          "url": "https://www.engine.online/news/singapores-vlsfo-and-lsmgo-prices-inch-up-hsfo-holds-steady-8600"
         }
       ]
     },

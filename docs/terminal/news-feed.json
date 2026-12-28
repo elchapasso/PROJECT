@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-26T07:11:39.473Z",
+  "updatedAt": "2026-12-28T07:12:51.620Z",
   "items": [
+    {
+      "id": "2026-12-28-mys-intertek-1-25-dec-fcpo-4690",
+      "date": "2026-12-28",
+      "time": "Matinée Kuala Lumpur",
+      "product": "palm",
+      "origin": "mys",
+      "category": "trade",
+      "title": "Malaisie : exportations de palme en hausse de 11 % du 1er au 25 décembre selon Intertek, le FCPO mars recule pourtant à 4 690 MYR/t",
+      "summary": "D’après l’inspecteur de cargaisons Intertek, la Malaisie a expédié 11 % de produits de palme de plus du 1er au 25 décembre qu’à la même période de novembre. À la reprise de Bursa Malaysia lundi, après la pause de Noël, le contrat de mars perdait malgré tout 0,87 % à 4 690 MYR/t (1 128,76 USD/t) en début de séance, entraîné par l’huile de soja de Chicago (−1,19 %) et le pétrole ; le ringgit s’appréciait de 0,05 % face au dollar.",
+      "number": "+11 % (exportations du 1er au 25 déc.)",
+      "variation": "FCPO mars −0,87 % à 4 690 MYR/t en début de séance",
+      "period": "1er-25 déc. 2026 ; séance du 28 déc.",
+      "impact": "mixed",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "estimate",
+      "transmission": "Des expéditions plus fortes en décembre entament des stocks malaisiens au plus haut de l’année et soutiennent la palme ; en ce début de semaine, la baisse de l’huile de soja américaine, liée aux tensions sino-américaines, et celle du brut pèsent davantage.",
+      "caveat": "Si AmSpec confirme la hausse des exportations et que Chicago se reprend, la palme peut retrouver son plus haut de neuf semaines ; une demande indienne freinée par des cuves pleines limiterait l’élan.",
+      "morocco": "Pour nos achats : le repli de lundi ouvre une fenêtre pour fixer la palme et l’oléine de janvier-février, mais des exportations malaisiennes soutenues limitent la marge de négociation sur les offres FOB.",
+      "source": "Finimize (Intertek Testing Services)",
+      "url": "https://finimize.com/content/malaysian-palm-oil-falls-as-rival-oils-and-crude-weaken"
+    },
+    {
+      "id": "2026-12-28-world-brent-90-67-pourparlers",
+      "date": "2026-12-28",
+      "time": "05:10 GMT",
+      "product": "energy",
+      "origin": "world",
+      "category": "energy",
+      "title": "Brent : 90,67 USD/b lundi matin (−0,14 %), l’offre américaine de pourparlers avec l’Iran tempère l’effet des attaques de pétroliers",
+      "summary": "À 05 h 10 GMT, le Brent perdait 13 cents à 90,67 USD/b et le WTI gagnait 12 cents à 81,04 USD/b. Selon Axios, le vice-président JD Vance a proposé à Téhéran des discussions directes, dans un message également signé par le secrétaire au Trésor ; l’Iran n’a pas répondu et pose sept conditions, dont la levée du blocus naval américain de ses ports, avant d’assouplir les restrictions à Ormuz. Les attaques continuent, avec un pétrolier touché dimanche au large de Khasab. La hausse des stocks et de la production de brut aux États-Unis et l’excédent attendu en 2027 pèsent aussi.",
+      "number": "90,67 USD/b",
+      "variation": "−0,13 USD (−0,14 %) ; WTI +0,12 USD à 81,04 USD/b",
+      "period": "28 déc. 2026, 05:10 GMT",
+      "impact": "mixed",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Un brut stable, ni relancé par les attaques ni effacé par l’espoir de négociation, ne donne pas de signal net aux huiles ; une percée diplomatique retirerait au soja et à la palme une partie du soutien venu du biodiesel.",
+      "caveat": "Un refus iranien ou une nouvelle escalade dans le Golfe ferait remonter le brut ; une analyste le voit entre 84 et 102 USD/b tant que les discussions restent floues.",
+      "morocco": "Pour nos achats : un brut proche de 91 USD/b maintient le VLSFO de Gibraltar vers 790 USD/t ; un accord américano-iranien allégerait d’abord soutes et fret, puis le prix des huiles.",
+      "source": "Reuters (via Business Recorder)",
+      "url": "https://brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
+    },
+    {
+      "id": "2026-12-28-world-jmic-ormuz-16-navires",
+      "date": "2026-12-28",
+      "time": "",
+      "product": "freight",
+      "origin": "world",
+      "category": "geo",
+      "title": "Ormuz : le JMIC maintient la menace au niveau « sévère », 16 navires touchés depuis le 1er décembre, un pétrolier frappé près de Khasab",
+      "summary": "Dans son avis du 27 décembre, le centre d’information maritime conjoint (JMIC) relève six nouvelles attaques en 79 heures : deux dans le détroit d’Ormuz, deux en mer d’Oman et deux dans le Golfe, dont une ayant provoqué un incendie au large de Jubail. Il juge de nouvelles frappes sur des pétroliers très probables. Seize navires ont été touchés dans le détroit depuis le 1er décembre et 251 incidents de sûreté maritime sont recensés dans la région depuis le 1er mars. Dimanche, l’UKMTO a signalé un pétrolier atteint par un projectile à 18 milles nautiques au nord-est de Khasab, sans victime.",
+      "number": "16 navires touchés depuis le 1er déc.",
+      "variation": "6 attaques en 79 heures",
+      "period": "Avis JMIC du 27 déc. 2026",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Une menace jugée sévère maintient surprimes de guerre et assurances des tankers à un niveau élevé et immobilise des navires, ce qui soutient les taux des tankers produits et des chimiquiers dans tous les bassins.",
+      "caveat": "Une réponse favorable de Téhéran à l’offre américaine de pourparlers directs, ou la reprise des passages à Ormuz, ferait refluer la prime de risque.",
+      "morocco": "Pour nos achats : pas d’effet direct sur nos routes, mais des tankers chers renchérissent la palme d’Asie, que la page Fret estime à 116 USD/t via Suez et 140 USD/t via le Cap pour un lot de 4 kt de Malaisie.",
+      "source": "Gulf News (JMIC, UKMTO)",
+      "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+    },
+    {
+      "id": "2026-12-27-ukr-cargo-odessa-26-km",
+      "date": "2026-12-27",
+      "time": "",
+      "product": "freight",
+      "origin": "ukr",
+      "category": "geo",
+      "title": "Mer Noire : Moscou affirme avoir frappé un cargo à 26 km au nord-est d’Odessa, après la trêve de Noël",
+      "summary": "Le ministère russe de la Défense a affirmé dimanche avoir touché en mer Noire, à 26 km au nord-est d’Odessa, un navire qui livrait selon lui du matériel militaire à l’Ukraine ; le bâtiment n’est pas nommé et Reuters n’a pas pu vérifier l’information. Moscou dit avoir également frappé une usine de transformateurs dans la région de Zaporijjia et deux sous-stations électriques dans les régions de Ternopil et de Rivne.",
+      "number": "26 km au nord-est d’Odessa",
+      "variation": "Revendication non vérifiée",
+      "period": "27 déc. 2026",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "pending",
+      "transmission": "Les frappes revendiquées sur des navires desservant Odessa reprennent dès la fin de la trêve de Noël : armateurs et assureurs gardent des surprimes de guerre élevées sur les départs ukrainiens.",
+      "caveat": "Si la trêve du Nouvel An est respectée en mer puis prolongée, les surprimes pourraient se détendre en janvier.",
+      "morocco": "Pour nos achats : toute offre CFR de tournesol ukrainien doit préciser la surprime de guerre retenue ; la page Fret estime la variante via Constanța à 57,4-76,5 USD/t pour des lots de 8 et 6 kt.",
+      "source": "Reuters (via Free Malaysia Today)",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa"
+    },
+    {
+      "id": "2026-12-27-us-loi-puces-commande-chine-morte",
+      "date": "2026-12-27",
+      "time": "",
+      "product": "soy",
+      "origin": "us",
+      "category": "policy",
+      "title": "États-Unis : Trump laisse la loi sur les puces entrer en vigueur le 1er janvier et juge « morte » une grosse commande agricole chinoise",
+      "summary": "Donald Trump a annoncé dimanche qu’il ne signerait pas l’Export Controls Modernization Act de 2026 sans pour autant y opposer son veto : voté à l’unanimité au Sénat et par 331 voix contre 0 à la Chambre, le texte deviendra loi le 1er janvier. Selon lui, la Chine se préparait à doubler ses achats de produits agricoles américains (soja, blé, maïs, porc), projet désormais abandonné ; il n’a avancé ni montant ni preuve d’annulation. Pékin, engagé sur au moins 25 Mt de soja américain pour la campagne, avait menacé vendredi de riposter.",
+      "number": "≥ 25 Mt de soja (engagement chinois)",
+      "variation": "Loi en vigueur le 1er janv. 2027, sans signature",
+      "period": "Annonce du 27 déc. 2026",
+      "impact": "negative",
+      "intensity": 2,
+      "horizon": "medium",
+      "status": "confirmed",
+      "transmission": "Si Pékin ralentit ou suspend ses achats en représailles, le soja américain perd son premier client à l’export et la référence de Chicago, graines comme huile, perd un soutien ; le Brésil, qui entame sa récolte, récupérerait cette demande.",
+      "caveat": "Pékin n’a confirmé aucune annulation et la trêve commerciale court jusqu’au 10 juillet 2027 : si les achats de soja se poursuivent, l’effet restera limité.",
+      "morocco": "Pour nos achats : un soja américain boudé par la Chine pèse sur Chicago, base de prix de l’huile de soja argentine et brésilienne ; une baisse peut ouvrir une fenêtre de fixation, mais la volatilité restera forte jusqu’à la réponse de Pékin.",
+      "source": "Investing.com (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html"
+    },
     {
       "id": "2026-12-26-idn-ue-prelevement-zero-1-9mt",
       "date": "2026-12-26",
@@ -6954,58 +7064,57 @@
     }
   ],
   "brief": {
-    "date": "2026-12-26",
-    "headline": "Pause de Noël : la Russie fige son droit sur l’huile de tournesol jusqu’à fin mars, l’Indonésie exonère 1,9 Mt de palme vers l’UE, le Golfe reste sous tension.",
+    "date": "2026-12-28",
+    "headline": "Reprise après Noël : Trump juge « morte » une commande agricole chinoise, l’huile de soja recule et la palme cède malgré des exportations malaisiennes à +11 %.",
     "points": [
       {
         "complex": "soy",
-        "impact": "mixed",
-        "text": "Chicago était fermé vendredi. Dix sénateurs pressent l’EPA de réaffecter 770 M de RIN exemptés, soutien potentiel à l’huile de soja ; au Brésil, chaleur et manque de pluie jusqu’au 2 janvier au Mato Grosso. Mais l’huile de soja de Chicago a perdu 45 points sur la semaine avec le pétrole.",
+        "impact": "negative",
+        "text": "Donald Trump laisse la loi sur les puces entrer en vigueur le 1er janvier et affirme que la Chine renonce à doubler ses achats agricoles ; Pékin menace de riposter. L’huile de soja de Chicago perdait 1,19 % lundi matin. Seul soutien : la chaleur et le manque de pluie au Mato Grosso jusqu’au 2 janvier.",
         "ids": [
-          "2026-12-24-us-senateurs-reallocation-770m-rin",
-          "2026-12-23-bra-inpe-chaleur-secheresse-2-janvier",
-          "2026-12-24-us-cbot-veille-noel"
+          "2026-12-27-us-loi-puces-commande-chine-morte",
+          "2026-12-28-mys-intertek-1-25-dec-fcpo-4690",
+          "2026-12-23-bra-inpe-chaleur-secheresse-2-janvier"
         ]
       },
       {
         "complex": "sun",
         "impact": "negative",
-        "text": "La Russie prolonge jusqu’au 31 mars le plafond de 7 748 RUB/t sur son droit à l’export, et son huile glisse à 1 100-1 150 USD/t FOB Baltique (moyenne de décembre −6,2 %). La trêve de Noël tient globalement en Ukraine, sans effet encore sur la logistique.",
+        "text": "Pas de nouveau prix depuis Noël : l’huile russe reste à 1 100-1 150 USD/t FOB Baltique, avec un droit à l’export plafonné jusqu’au 31 mars. En mer Noire, Moscou revendique une frappe sur un cargo près d’Odessa dès la fin de la trêve, ce qui entretient les surprimes de guerre.",
         "ids": [
-          "2026-12-24-rus-plafond-droit-signe-31-mars",
           "2026-12-25-rus-sfo-fob-baltique-1100",
-          "2026-12-24-ukr-treve-noel-violations",
+          "2026-12-24-rus-plafond-droit-signe-31-mars",
+          "2026-12-27-ukr-cargo-odessa-26-km",
           "2026-12-23-ukr-sfo-danube-1080"
         ]
       },
       {
         "complex": "palm",
-        "impact": "positive",
-        "text": "Le FCPO de mars a fini la semaine à 4 733 MYR/t (+3,95 %), plus haut de neuf semaines. L’Indonésie supprime le prélèvement à l’export sur 1,9 Mt de palme vendue à l’UE en 2027, ce qui peut détourner des volumes vers l’Europe ; Bursa rouvre lundi 28.",
+        "impact": "mixed",
+        "text": "Intertek voit les exportations malaisiennes du 1er au 25 décembre en hausse de 11 %, mais le FCPO mars cède 0,87 % à 4 690 MYR/t à la reprise, après +3,95 % la semaine passée. Au 1er janvier, l’Indonésie fait passer ses exportations par DSI et exonère de prélèvement 1,9 Mt vendues à l’UE.",
         "ids": [
+          "2026-12-28-mys-intertek-1-25-dec-fcpo-4690",
           "2026-12-24-mys-fcpo-4733-neuf-semaines",
           "2026-12-26-idn-ue-prelevement-zero-1-9mt",
-          "2026-12-23-idn-biodiesel-2027-20-ml"
+          "2026-12-21-idn-permendag-37-dsi"
         ]
       },
       {
         "complex": "macro",
         "impact": "mixed",
-        "text": "Un pétrolier touché au large de Jubail le 25 décembre, après les attaques au large d’Oman : la prime de risque reste forte sur les tankers. Le Brent finit jeudi à 90,80 USD/b, Gibraltar manque de soutes et le Paraná dépasse 5 m à Rosario, ce qui favorise les chargements.",
+        "text": "Le JMIC maintient la menace « sévère » à Ormuz : 16 navires touchés depuis le 1er décembre, encore un pétrolier près de Khasab dimanche. Le Brent tient à 90,67 USD/b, l’offre américaine de pourparlers avec l’Iran compensant les attaques. Soutes : 788 USD/t à Gibraltar, 770 USD/t à Singapour.",
         "ids": [
-          "2026-12-25-world-jubail-petrolier-projectile",
-          "2026-12-24-world-oman-deux-petroliers",
-          "2026-12-24-world-brent-90-80-noel",
-          "2026-12-24-world-soutes-gibraltar-meteo",
-          "2026-12-24-arg-parana-rosario-5-01"
+          "2026-12-28-world-jmic-ormuz-16-navires",
+          "2026-12-28-world-brent-90-67-pourparlers",
+          "2026-12-27-ukr-cargo-odessa-26-km"
         ]
       }
     ],
     "watch": [
-      "28 décembre : réouverture de Bursa Malaysia et de Chicago, puis exportations malaisiennes du 1er au 25 décembre selon les inspecteurs de cargaisons.",
-      "Fin décembre : prix de référence indonésien du CPO pour janvier ; 1er janvier : export de palme via DSI et entrée en vigueur prévue de l’accord Indonésie-UE.",
-      "30 décembre : application de l’EUDR à la palme et au soja ; du 31 décembre au 2 janvier, deuxième trêve des fêtes en Ukraine, à suivre en mer Noire.",
-      "Jusqu’au 2 janvier : chaleur et déficit de pluie au Mato Grosso ; 5 janvier : Paraná attendu à 5,15 m à Rosario selon l’INA."
+      "Jusqu’au 1er janvier : réponse de Pékin à la loi américaine sur les puces, et achats chinois de soja américain dans les ventes à l’export de l’USDA.",
+      "30-31 décembre : application de l’EUDR à la palme et au soja ; données EIA d’octobre sur les huiles dans les biocarburants ; prix de référence indonésien du CPO pour janvier.",
+      "1er janvier : export de palme indonésienne via DSI et entrée en vigueur prévue de l’accord Indonésie-UE ; du 31 décembre au 2 janvier, trêve du Nouvel An en Ukraine, à suivre en mer Noire.",
+      "Jusqu’au 2 janvier : chaleur et déficit de pluie au Mato Grosso ; Paraná au-dessus du seuil d’alerte à Rosario, 5,15 m attendus le 5 janvier selon l’INA."
     ]
   }
 }
