@@ -1,123 +1,148 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-29T17:17:20Z",
- "dataChangedAt": "2026-12-29T17:17:20Z",
+ "checkedAt": "2026-12-29T21:55:31Z",
+ "dataChangedAt": "2026-12-29T21:55:31Z",
  "today": "2026-12-29",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 5.9,
-   "lastSuccess": "2026-12-29T17:17:20Z"
+   "seconds": 3.4,
+   "lastSuccess": "2026-12-29T21:55:31Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
    "seconds": 1.7,
-   "lastSuccess": "2026-12-29T17:17:20Z"
+   "lastSuccess": "2026-12-29T21:55:31Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.5,
-   "lastSuccess": "2026-12-29T17:17:20Z"
+   "seconds": 0.4,
+   "lastSuccess": "2026-12-29T21:55:31Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 6.1,
-   "lastSuccess": "2026-12-29T17:17:20Z"
+   "seconds": 6.3,
+   "lastSuccess": "2026-12-29T21:55:31Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 17.8,
-   "lastSuccess": "2026-12-29T17:17:20Z"
+   "seconds": 19.7,
+   "lastSuccess": "2026-12-29T21:55:31Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 294,
-   "last": "2026-12-28",
-   "lastValue": 1159
-  },
-  "arSoyMeal": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 294,
-   "last": "2026-12-28",
-   "lastValue": 380
-  },
-  "arSoySeed": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
-   "count": 294,
-   "last": "2026-12-28",
-   "lastValue": 477
-  },
-  "arSunOil": {
-   "source": "magyp",
-   "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-29",
+     1165
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
    "count": 295,
-   "last": "2026-12-28",
-   "lastValue": 1186
+   "last": "2026-12-29",
+   "lastValue": 1165
+  },
+  "arSoyMeal": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-29",
+     382
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 295,
+   "last": "2026-12-29",
+   "lastValue": 382
+  },
+  "arSoySeed": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-29",
+     476
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 295,
+   "last": "2026-12-29",
+   "lastValue": 476
+  },
+  "arSunOil": {
+   "source": "magyp",
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-29",
+     1214
+    ]
+   ],
+   "addedCount": 1,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
+   "count": 296,
+   "last": "2026-12-29",
+   "lastValue": 1214
   },
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-29",
+     191
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 308,
-   "last": "2026-12-28",
+   "count": 309,
+   "last": "2026-12-29",
    "lastValue": 191
   },
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-29",
+     537
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 308,
-   "last": "2026-12-28",
+   "count": 309,
+   "last": "2026-12-29",
    "lastValue": 537
   },
   "eurUsd": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-29",
-     1.0662
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -128,13 +153,8 @@
   "eurMyr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-29",
-     4.4349
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -145,13 +165,8 @@
   "eurIdr": {
    "source": "ecb",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-29",
-     19694.42
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -233,15 +248,20 @@
   },
   "b100": {
    "source": "anp",
-   "status": "stale",
-   "added": [],
-   "addedCount": 0,
+   "status": "ok",
+   "added": [
+    [
+     "2026-12-20",
+     5.85905
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
    "rejected": [],
-   "count": 102,
-   "last": "2026-12-13",
-   "lastValue": 5.88185
+   "count": 103,
+   "last": "2026-12-20",
+   "lastValue": 5.85905
   }
  },
  "held": []
