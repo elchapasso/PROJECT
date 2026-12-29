@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-26T05:53:34Z",
- "dataChangedAt": "2026-12-25T05:53:24Z",
- "today": "2026-12-26",
+ "checkedAt": "2026-12-29T05:53:42Z",
+ "dataChangedAt": "2026-12-29T05:53:42Z",
+ "today": "2026-12-29",
  "window": [
-  20261204,
-  20261225
+  20261207,
+  20261228
  ],
  "sources": {
   "tradingview": {
    "name": "TradingView",
    "ok": true,
-   "lastSuccess": "2026-12-26T05:53:34Z"
+   "lastSuccess": "2026-12-29T05:53:42Z"
   }
  },
  "series": {
@@ -19,73 +19,103 @@
    "source": "tradingview",
    "symbol": "CBOT:ZL1!",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-28",
+     58.68
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 498,
-   "last": "2026-12-24",
-   "lastValue": 58.62
+   "count": 499,
+   "last": "2026-12-28",
+   "lastValue": 58.68
   },
   "zs": {
    "source": "tradingview",
    "symbol": "CBOT:ZS1!",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-28",
+     1253.75
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 498,
-   "last": "2026-12-24",
-   "lastValue": 1276.5
+   "count": 499,
+   "last": "2026-12-28",
+   "lastValue": 1253.75
   },
   "zm": {
    "source": "tradingview",
    "symbol": "CBOT:ZM1!",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-28",
+     337.5
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 498,
-   "last": "2026-12-24",
-   "lastValue": 345.8
+   "count": 499,
+   "last": "2026-12-28",
+   "lastValue": 337.5
   },
   "ho": {
    "source": "tradingview",
    "symbol": "NYMEX:HO1!",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-28",
+     3.1695
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 498,
-   "last": "2026-12-24",
-   "lastValue": 3.1708
+   "count": 499,
+   "last": "2026-12-28",
+   "lastValue": 3.1695
   },
   "gasoil": {
    "source": "tradingview",
    "symbol": "ICEEUR:ULS1!",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-28",
+     983.5
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 512,
-   "last": "2026-12-24",
-   "lastValue": 993.5
+   "count": 513,
+   "last": "2026-12-28",
+   "lastValue": 983.5
   },
   "fcpo": {
    "source": "tradingview",
    "symbol": "MYX:FCPO1!",
    "status": "ok",
-   "added": [],
-   "addedCount": 0,
+   "added": [
+    [
+     "2026-12-28",
+     4754
+    ]
+   ],
+   "addedCount": 1,
    "revised": [],
    "confirmed": [],
-   "count": 485,
-   "last": "2026-12-24",
-   "lastValue": 4731
+   "count": 486,
+   "last": "2026-12-28",
+   "lastValue": 4754
   }
  },
  "held": []
