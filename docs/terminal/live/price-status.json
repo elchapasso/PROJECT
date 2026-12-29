@@ -1,53 +1,46 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-29T00:18:13Z",
+ "checkedAt": "2026-12-29T03:44:42Z",
  "dataChangedAt": "2026-12-29T00:18:13Z",
  "today": "2026-12-29",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
-   "ok": false,
-   "seconds": 93.7,
-   "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-11-14&endPeriod=2026-12-29&format=csvdata : The read operation timed out",
-   "failingSince": "2026-12-29T00:18:13Z",
-   "lastSuccess": "2026-12-28T20:02:48Z"
+   "ok": true,
+   "seconds": 44.2,
+   "lastSuccess": "2026-12-29T03:44:42Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
    "seconds": 1.8,
-   "lastSuccess": "2026-12-29T00:18:13Z"
+   "lastSuccess": "2026-12-29T03:44:42Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.7,
-   "lastSuccess": "2026-12-29T00:18:13Z"
+   "seconds": 0.5,
+   "lastSuccess": "2026-12-29T03:44:42Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 6.4,
-   "lastSuccess": "2026-12-29T00:18:13Z"
+   "seconds": 6.1,
+   "lastSuccess": "2026-12-29T03:44:42Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
    "ok": true,
-   "seconds": 18.4,
-   "lastSuccess": "2026-12-29T00:18:13Z"
+   "seconds": 18.5,
+   "lastSuccess": "2026-12-29T03:44:42Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-28",
-     1159
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -58,13 +51,8 @@
   "arSoyMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-28",
-     380
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -75,13 +63,8 @@
   "arSoySeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-28",
-     477
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -92,13 +75,8 @@
   "arSunOil": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-28",
-     1186
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -109,13 +87,8 @@
   "arSunMeal": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-28",
-     191
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -126,13 +99,8 @@
   "arSunSeed": {
    "source": "magyp",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-28",
-     537
-    ]
-   ],
-   "addedCount": 1,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
@@ -142,24 +110,36 @@
   },
   "eurUsd": {
    "source": "ecb",
-   "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-11-14&endPeriod=2026-12-29&format=csvdata : The read operation timed out",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 510,
    "last": "2026-12-28",
    "lastValue": 1.0677
   },
   "eurMyr": {
    "source": "ecb",
-   "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-11-14&endPeriod=2026-12-29&format=csvdata : The read operation timed out",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 510,
    "last": "2026-12-28",
    "lastValue": 4.4496
   },
   "eurIdr": {
    "source": "ecb",
-   "status": "error",
-   "message": "https://data-api.ecb.europa.eu/service/data/EXR/D.IDR.EUR.SP00.A?startPeriod=2026-11-14&endPeriod=2026-12-29&format=csvdata : The read operation timed out",
+   "status": "ok",
+   "added": [],
+   "addedCount": 0,
+   "revised": [],
+   "confirmed": [],
+   "rejected": [],
    "count": 510,
    "last": "2026-12-28",
    "lastValue": 19696.93
