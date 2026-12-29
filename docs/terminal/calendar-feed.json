@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-27",
  "forexWeekEnd": "2027-01-02",
- "forexCheckedAt": "2026-12-29T03:02:51+00:00",
+ "forexCheckedAt": "2026-12-29T12:47:18+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -942,15 +942,6 @@
    "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos",
    "status": "official",
    "period": "2e relevé · récolte 2026/27"
-  },
-  {
-   "id": "sea-2026-11-13",
-   "kind": "sea",
-   "date": "2026-11-13",
-   "at": "",
-   "url": "https://seaofindia.com/category/statistical-update/import-of-vegetable-oil/",
-   "status": "usual",
-   "period": "2026-10"
   },
   {
    "id": "usda-inspections-2026-11-16",
@@ -2474,7 +2465,7 @@
    "period": "2027-11"
   }
  ],
- "reportsCheckedAt": "2026-12-29T03:02:51+00:00",
+ "reportsCheckedAt": "2026-12-29T12:47:18+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2832,6 +2823,8 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-29T03:02:51+00:00",
- "failingSince": {}
+ "latestCheckedAt": "2026-12-29T12:47:18+00:00",
+ "failingSince": {
+  "WASDE": "2026-12-29T12:47:18+00:00"
+ }
 }
