@@ -1,15 +1,68 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T09:49:42Z",
-  "collectedAt": "2026-12-30T09:49:42Z",
+  "checkedAt": "2026-12-30T17:58:03Z",
+  "collectedAt": "2026-12-30T17:58:03Z",
   "articles": [
     {
-      "title": "Asian shares rise, dollar steady ahead of Fed minutes",
+      "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA",
-      "publishedAt": "2026-12-30T06:49:03Z",
+      "publishedAt": "2026-12-30T16:13:43Z",
       "source": "Reuters",
       "topics": [
         "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+      "publishedAt": "2026-12-30T16:05:06Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "publishedAt": "2026-12-30T14:00:00Z",
+      "source": "EIA",
+      "topics": [
+        "shipping",
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
+      "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+      "publishedAt": "2026-12-30T10:06:55Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping",
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+      "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
+      "publishedAt": "2026-12-30T09:59:04Z",
+      "source": "gCaptain",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln",
+      "publishedAt": "2026-12-30T09:45:30Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "energy"
       ],
       "via": "google"
     },
@@ -20,17 +73,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln",
-      "publishedAt": "2026-12-30T05:24:53Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping",
-        "energy"
       ],
       "via": "google"
     },
@@ -197,16 +239,6 @@
       "via": "rss"
     },
     {
-      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUNBT0tSSEw4dzljaldSdUFRNjJmV2FNWlZ6MXFwbEY3TmxFeC13WDJvQVpaWWxLRkM5emN1ME9TSk1iME9UaW9GRWJJd3ZPWTAtTlZRTmNNdElGSXpIZVBWR1kxbUhiTGlQeS1vMXhkNTRNb2lDTXc3R01COWpMT0ZKbUhnTE9TbXROSndnQzhTdktxUW5DTzR4Rlo2Y1lkb2lIVk1tZjljU2lsNGxtOVR2dkNSdw",
-      "publishedAt": "2026-12-29T15:18:56Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "‘Easy Short’ Is Wrong Call for Crude as Risks Persist, Sen Says",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzJfcEV0ZjlDMUd1Ni13ME9Xak4wcllMVnYtSlVnOTBxNEJvaE92czZrLXFUaElHemlFeVF5NVNDRThvYzJ0N0ViRURGOFkzemZBWm1LLXhmV2l1U0pXZm80NllCLWp3Zzh5UEFScGRtT3VXbkEwQlI5aEQzek43YVdCN0gyOFVwSWhWNGhBU1Mtdy1rX3FfdXdqSURFSE5fUWJ4d3hjczNlN3ZPVEhtV2ZR",
       "publishedAt": "2026-12-29T13:47:00Z",
@@ -355,6 +387,16 @@
         "fx"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY",
+      "publishedAt": "2026-12-28T21:51:53Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
     },
     {
       "title": "Oil prices settle lower, shaking off US strike on Cuba",
@@ -907,16 +949,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Russia's oil and gas revenue seen at six-year low despite price surge",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ",
-      "publishedAt": "2026-12-23T14:43:12Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "US Farmers’ Biofuels Win Doesn’t Mean Fight Is Over",
@@ -1614,16 +1646,6 @@
       "via": "google"
     },
     {
-      "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-      "url": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
-      "publishedAt": "2026-12-16T10:14:09Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "He Was Killed in the Strait of Hormuz. His Family’s Nightmare Had Just Begun.",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2NDWkN2NUZoVC1UNVJoSWRpeGlLc3Znb0lfdGtnR0NVTWx4emZ6WnJMVDBMcDhycDZBU09WVEpBa1ZuUE93blVzajJXSC1aMHdDRDlpRVZjWi1KTzhzNjFTZTJiUF80OFBISlktbGRFY0QzOGpZX2R2MWJaN09PUmpKXzBIanZlbGltdWpQN3hxb0U",
       "publishedAt": "2026-12-16T10:04:22Z",
@@ -1642,16 +1664,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
-      "url": "https://gcaptain.com/exclusive-panama-canal-sells-out-long-term-slots-through-early-april-as-drought-risks-mount/",
-      "publishedAt": "2026-12-15T21:01:54Z",
-      "source": "gCaptain",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
     },
     {
       "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
@@ -1686,16 +1698,6 @@
       "via": "google"
     },
     {
-      "title": "How the Age of Electricity, the Hormuz crisis and AI are reshaping energy jobs",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzcwN25CdUltbk1lNGJnTjdoMFAwLTRsMEsxaUNRSHpkT3otMnBXVF9LUGxFcTJ5RFRuUmV5b0d1TlZHZFcySEpUdHphY0hyQ2wwNmZHWkU0UUZyYm9DRXJpZndReGQyVm9kRjg5SGdUZ2prOHFSZkh6Q3BXbngtUVV0T3pWSkQwMjlVdHV0VXZEQi1ZSXlkU3dnZThBeEJTbkE3MFdMcXZmOWdVZTdXOXc1QnJkaHZiX25kZkVLbFM2Zw",
-      "publishedAt": "2026-12-15T08:00:00Z",
-      "source": "AIE",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Russia may extend caps on sunflower oil and meal export duties until the end of March 2027",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ0ZFMHU1YURLM2Z3djM3eHI1RzNyUUx2UGxQTWdYSzV3Q2dKTURMZmFZSTBRcU5mUzVaN1Q0X3g1aWw4bEhkYXgxU2JXYUVScHUwU3NYaElPREd1TzdFSnR4ZXdTb0dfdlJUNUN5NlJyeTFXNFFveTFsUnIwVFF6VUkwQml5dlNEaWlrMnprUnFmbWctT0hWQVBUVzhoalJkS1d5ZEFyd0o5aDNDejJrTWxkTzRodUgxeVoxS0RGS0JWcXh0",
       "publishedAt": "2026-12-15T08:00:00Z",
@@ -1703,6 +1705,16 @@
       "topics": [
         "oils",
         "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "How the Age of Electricity, the Hormuz crisis and AI are reshaping energy jobs",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzcwN25CdUltbk1lNGJnTjdoMFAwLTRsMEsxaUNRSHpkT3otMnBXVF9LUGxFcTJ5RFRuUmV5b0d1TlZHZFcySEpUdHphY0hyQ2wwNmZHWkU0UUZyYm9DRXJpZndReGQyVm9kRjg5SGdUZ2prOHFSZkh6Q3BXbngtUVV0T3pWSkQwMjlVdHV0VXZEQi1ZSXlkU3dnZThBeEJTbkE3MFdMcXZmOWdVZTdXOXc1QnJkaHZiX25kZkVLbFM2Zw",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "source": "AIE",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -2216,16 +2228,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "publishedAt": "2026-11-30T15:48:08Z",
-      "source": "The New York Times",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
     }
   ],
   "providers": [
@@ -2256,7 +2258,7 @@
         "google",
         "rss"
       ],
-      "articles": 32
+      "articles": 31
     },
     {
       "name": "UkrAgroConsult",
@@ -2284,7 +2286,7 @@
       "channels": [
         "rss"
       ],
-      "articles": 5
+      "articles": 6
     },
     {
       "name": "AIE",
