@@ -1,8 +1,49 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T17:58:03Z",
-  "collectedAt": "2026-12-30T17:58:03Z",
+  "checkedAt": "2026-12-30T23:58:07Z",
+  "collectedAt": "2026-12-30T23:58:07Z",
   "articles": [
+    {
+      "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "publishedAt": "2026-12-30T23:01:59Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln",
+      "publishedAt": "2026-12-30T21:55:35Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping",
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
+      "publishedAt": "2026-12-30T19:58:10Z",
+      "source": "Bloomberg",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "source": "Fed",
+      "topics": [
+        "fx"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA",
@@ -54,17 +95,6 @@
         "shipping"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln",
-      "publishedAt": "2026-12-30T09:45:30Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping",
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "Türkiye’s sunflower oil export revenue rises 20.5%",
@@ -749,6 +779,17 @@
       "via": "google"
     },
     {
+      "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM",
+      "publishedAt": "2026-12-24T19:27:35Z",
+      "source": "Reuters",
+      "topics": [
+        "biofuels",
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Diesel Prices Dip Below $5 for First Time in Months",
       "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
       "publishedAt": "2026-12-24T19:15:21Z",
@@ -929,16 +970,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlhaWFRrZGczcXFYY1F2T0JOaWt4OUhUZHcxNzlYREg4QmJ0MHZXZzN4MncyazJKcmhpRkxIWGVvREx5b3RxQmFhb0xlSVlnbXM1dEtKLTY0YWV0YlkzTmNaMnNGZFhyWkVHa0pNdnpkNk1TOHJjMEZULUNEclI4aHBlQU0tWHo1N0FVSVVhb1BmcFZ2cThYa2lMNGNUS3RUSnI0LWZ4MVFhTEdSVjNBNGZXaw",
-      "publishedAt": "2026-12-23T16:54:07Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     },
     {
       "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
@@ -1133,20 +1164,20 @@
       "via": "google"
     },
     {
-      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3",
-      "publishedAt": "2026-12-22T10:50:41Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Black Sea region. Wheat 2027/28: port access, not the crop, will set prices",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcVVrdDBRN2MyRmUxTG5FRXFsaTZkOGJIVWtpel9ZUUhTSGNyTjRXSW1nSTRaVFFKQk5rM2NjTmJqVHd4Yi1EMkNDb0NnNUJkdDktcjVWb0xGRlNac3JkWDdRWlJnWUxjX2hRN3NZNmptZkRiNDE3OGJRYUJkZTVRNVFEN01VRWdUSGhvMVdzRm8zUWUyLU5PeXg3SmxjaG9MeFFmMVBDZG9HTjg",
       "publishedAt": "2026-12-22T09:28:03Z",
       "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Joint Maritime Information Center Update 125 to JMIC Advisory Note: 01 March – 24 December 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTVFiazZsa2UyVTVBLVA3anIzRzFjcHZqS3Y5djdqdDllNFE3eU9BWUpYeXlpTnRvRGNtbl9RNkV4QXdxeDBCWWQ0Y2JPa1JxSmtjakVqV3BOZ2FzcUw3SjdDY0VHVFFsRDdIVkkySGoxMnRUdThLLW5RNWpsV0pqbVQyenVHcnM",
+      "publishedAt": "2026-12-22T08:00:00Z",
+      "source": "UKMTO",
       "topics": [
         "shipping"
       ],
@@ -1159,16 +1190,6 @@
       "source": "UkrAgroConsult",
       "topics": [
         "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Key Saudi Port Hit As Houthis Step Up Infrastructure Strikes",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZG05cE1zVHpMS3FmTlRxbTlKT21ZQ2liVV8zZDhUSDRIY180SDhYbWFDMElzaHhkZktYZ2oyNVZHYnhxZ29lOV9JWVlkajNnTW05M0VCQjhzYmp3c3M3VHF3aTJ3TlhzNGFEd09rSjYwdW85WGV0QVhoZWJ4YjZmUFJEcFprOE9wUWVuVG50T3NSc3BwUUxXdDFIWGpmMnZkWllMZEVvb3Z1bzVyd1k4dlZvOEQ",
-      "publishedAt": "2026-12-22T05:30:03Z",
-      "source": "Bloomberg",
-      "topics": [
-        "policy"
       ],
       "via": "google"
     },
@@ -1430,6 +1451,16 @@
       "source": "UkrAgroConsult",
       "topics": [
         "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Indian rice prices rise amid concerns over potential export restrictions",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzdyN2hoNm84Z2ZVN1pjZGRzZVpuc1Fjb01ZYmdkaGo2VGZKenZSS0FRc2l0cDVMTEZKOE1MckhoYjBPVk1OMlZIWVlINE4tVFBpczF1eTVLUW5pUHZ6ZndtdnEyMjV0ckhrdmZoOElNNXhoRHRmVjFlbEtqTGI1TEVYZTYzV25QYTRsSWl1Nl9nYTB2Y0tYNkRySHUyRHhIWFFsNkR6UjVmazRF",
+      "publishedAt": "2026-12-18T09:20:41Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "policy"
       ],
       "via": "google"
     },
@@ -1709,7 +1740,7 @@
       "via": "google"
     },
     {
-      "title": "How the Age of Electricity, the Hormuz crisis and AI are reshaping energy jobs",
+      "title": "How the Age of Electricity, the Hormuz crisis and AI are reshaping energy jobs - Podcast",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzcwN25CdUltbk1lNGJnTjdoMFAwLTRsMEsxaUNRSHpkT3otMnBXVF9LUGxFcTJ5RFRuUmV5b0d1TlZHZFcySEpUdHphY0hyQ2wwNmZHWkU0UUZyYm9DRXJpZndReGQyVm9kRjg5SGdUZ2prOHFSZkh6Q3BXbngtUVV0T3pWSkQwMjlVdHV0VXZEQi1ZSXlkU3dnZThBeEJTbkE3MFdMcXZmOWdVZTdXOXc1QnJkaHZiX25kZkVLbFM2Zw",
       "publishedAt": "2026-12-15T08:00:00Z",
       "source": "AIE",
@@ -1733,16 +1764,6 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yeDR2OVJWVmxYUmpNc2RHX0tzbXFXUW94LWE1NjlVN1JSNEdOZ1VtNmRkTldrRndBQTY0VTBIY2JvYkp6c3lUZWpWNUNOZi02VHRwOFZwSHRubG9sSmNlQ2dlZ2o3ZVIxUlBN",
       "publishedAt": "2026-12-15T04:41:16Z",
       "source": "Trading Economics",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Indonesia expects palm oil exports to decline in 2027 amid rising domestic demand",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRmlIVnpyOVV5QTJzanl1bmZIS1lodDdHY3NSUTJLT2RaZ3lac3pya2F2WWZPeTJReEw1N19rRFRsNGdjTWtmMlYtOENXUjh2TmQ5blhkMjRRdkpsY1BNUG5oSzc1cTJvMTZZZUUyUmRONUJDQ2dRaVhfaWxkQmVFRDdPX014Qjd3cUM1OEVmV2Y3Smc5ZnoyTEtfTC1Wd0p0LUFhR1d3cmhPcUtnaFZVVWtwNGtnQ1la",
-      "publishedAt": "2026-12-14T11:11:00Z",
-      "source": "UkrAgroConsult",
       "topics": [
         "oils"
       ],
@@ -2218,16 +2239,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Oil Falls as OPEC Breakup Rumors Denied",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SWVhhS1VEQmRDSXlNV3diYWw2Q2VxSGM5LVQwT3g5ZzhGTFhpZXZ0RUYzNlFSRTdBZlR0TE5yczN5aEdLYXZfRmxwb09SZDRxM0VwdmJBLTBFYlVDVk1ZV3kxRVRNSXFUcWJwVw",
-      "publishedAt": "2026-11-30T20:18:35Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2277,7 +2288,7 @@
       "channels": [
         "google"
       ],
-      "articles": 31
+      "articles": 30
     },
     {
       "name": "EIA",
@@ -2314,7 +2325,7 @@
       "channels": [
         "google"
       ],
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "Fed",
@@ -2323,7 +2334,7 @@
       "channels": [
         "rss"
       ],
-      "articles": 2
+      "articles": 3
     },
     {
       "name": "Federal Register · EPA",
@@ -2337,18 +2348,6 @@
   ],
   "spot": {
     "brent": [
-      [
-        "2025-11-07",
-        63.72
-      ],
-      [
-        "2025-11-10",
-        63.01
-      ],
-      [
-        "2025-11-11",
-        63.86
-      ],
       [
         "2025-11-12",
         61.88
@@ -3476,25 +3475,21 @@
       [
         "2026-12-22",
         93.05
+      ],
+      [
+        "2026-12-23",
+        90.23
+      ],
+      [
+        "2026-12-24",
+        90.11
+      ],
+      [
+        "2026-12-29",
+        88.09
       ]
     ],
     "wti": [
-      [
-        "2025-11-03",
-        61.79
-      ],
-      [
-        "2025-11-04",
-        61.38
-      ],
-      [
-        "2025-11-05",
-        60.4
-      ],
-      [
-        "2025-11-06",
-        60.24
-      ],
       [
         "2025-11-07",
         60.54
@@ -4618,6 +4613,22 @@
       [
         "2026-12-22",
         86.64
+      ],
+      [
+        "2026-12-23",
+        84.02
+      ],
+      [
+        "2026-12-24",
+        83.18
+      ],
+      [
+        "2026-12-28",
+        82.42
+      ],
+      [
+        "2026-12-29",
+        80.9
       ]
     ]
   }
