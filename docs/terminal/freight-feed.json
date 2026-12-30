@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:08:31.008Z",
+  "updatedAt": "2026-12-30T07:03:18.048Z",
   "series": {
     "vlsfo-gib": {
       "points": [
@@ -84,6 +84,12 @@
         {
           "date": "2026-12-28",
           "value": 788,
+          "source": "OilMonster",
+          "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
+        },
+        {
+          "date": "2026-12-29",
+          "value": 782.25,
           "source": "OilMonster",
           "url": "https://www.oilmonster.com/bunker-fuel-prices/gibraltar-vlsfo-price/239/90"
         }
