@@ -1,139 +1,87 @@
 {
  "schema": 1,
- "checkedAt": "2026-12-30T21:40:36Z",
+ "checkedAt": "2026-12-31T01:44:43Z",
  "dataChangedAt": "2026-12-30T21:40:36Z",
- "today": "2026-12-30",
+ "today": "2026-12-31",
  "sources": {
   "ecb": {
    "name": "BCE · EXR",
    "ok": true,
-   "seconds": 5.8,
-   "lastSuccess": "2026-12-30T21:40:36Z"
+   "seconds": 6.3,
+   "lastSuccess": "2026-12-31T01:44:43Z"
   },
   "fred": {
    "name": "FRED (EIA, FMI)",
    "ok": true,
-   "seconds": 1.2,
-   "lastSuccess": "2026-12-30T21:40:36Z"
+   "seconds": 1.6,
+   "lastSuccess": "2026-12-31T01:44:43Z"
   },
   "iposs": {
    "name": "IPOSS Data",
    "ok": true,
-   "seconds": 0.4,
-   "lastSuccess": "2026-12-30T21:40:36Z"
+   "seconds": 0.5,
+   "lastSuccess": "2026-12-31T01:44:43Z"
   },
   "anp": {
    "name": "ANP · Brésil",
    "ok": true,
-   "seconds": 7.2,
-   "lastSuccess": "2026-12-30T21:40:36Z"
+   "seconds": 5.1,
+   "lastSuccess": "2026-12-31T01:44:43Z"
   },
   "magyp": {
    "name": "Secretaría de Agricultura · MAGyP",
-   "ok": true,
-   "seconds": 19.2,
+   "ok": false,
+   "seconds": 7.6,
+   "error": "MAGyP : aucun bulletin lisible (2026-12-23 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=23%2F12%2F2026 : HTTP Error 404: Not Found)",
+   "failingSince": "2026-12-31T01:44:43Z",
    "lastSuccess": "2026-12-30T21:40:36Z"
   }
  },
  "series": {
   "arSoyOil": {
    "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-30",
-     1153
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-23 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=23%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 296,
    "last": "2026-12-30",
    "lastValue": 1153
   },
   "arSoyMeal": {
    "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-30",
-     386
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-23 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=23%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 296,
    "last": "2026-12-30",
    "lastValue": 386
   },
   "arSoySeed": {
    "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-30",
-     477
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-23 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=23%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 296,
    "last": "2026-12-30",
    "lastValue": 477
   },
   "arSunOil": {
    "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-30",
-     1212
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-23 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=23%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 297,
    "last": "2026-12-30",
    "lastValue": 1212
   },
   "arSunMeal": {
    "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-30",
-     191
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-23 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=23%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 310,
    "last": "2026-12-30",
    "lastValue": 191
   },
   "arSunSeed": {
    "source": "magyp",
-   "status": "ok",
-   "added": [
-    [
-     "2026-12-30",
-     520
-    ]
-   ],
-   "addedCount": 1,
-   "revised": [],
-   "confirmed": [],
-   "rejected": [],
+   "status": "error",
+   "message": "MAGyP : aucun bulletin lisible (2026-12-23 : https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=23%2F12%2F2026 : HTTP Error 404: Not Found)",
    "count": 310,
    "last": "2026-12-30",
    "lastValue": 520
@@ -177,25 +125,8 @@
   "ulsdNy": {
    "source": "fred",
    "status": "ok",
-   "added": [
-    [
-     "2026-12-23",
-     3.099
-    ],
-    [
-     "2026-12-24",
-     2.98
-    ],
-    [
-     "2026-12-28",
-     3.076
-    ],
-    [
-     "2026-12-29",
-     2.985
-    ]
-   ],
-   "addedCount": 4,
+   "added": [],
+   "addedCount": 0,
    "revised": [],
    "confirmed": [],
    "rejected": [],
