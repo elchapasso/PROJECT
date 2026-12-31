@@ -1,38 +1,87 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T15:41:03Z",
-  "collectedAt": "2026-12-31T15:41:03Z",
+  "checkedAt": "2026-12-31T22:08:15Z",
+  "collectedAt": "2026-12-31T22:08:15Z",
   "articles": [
     {
-      "title": "Oil prices up over 5% after report that US is weighing new Iran strikes",
+      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+      "publishedAt": "2026-12-31T21:06:10Z",
+      "source": "The New York Times",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ",
-      "publishedAt": "2026-12-31T14:29:46Z",
+      "publishedAt": "2026-12-31T20:03:15Z",
       "source": "Reuters",
       "topics": [
-        "energy",
         "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Trump Weighs Additional Iran Strikes",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+      "publishedAt": "2026-12-31T19:30:40Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE",
+      "publishedAt": "2026-12-31T19:20:48Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
+      "publishedAt": "2026-12-31T17:52:32Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw",
+      "publishedAt": "2026-12-31T17:22:39Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Liberia Exports of palm oil and its fractions, not chemically modified to Sweden",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWhFVG8xMm5vaXZXV1huSTZ1UGxhTGR6ck0zTG9HXzU5VzNYenN3SHhpU0c1NXA5bFBFOTFrUlZuLVJHSEpIcDNxeHhsckVTQWVOZ1Z0VEVZbGEtQ1RDWFlDWjdwc3VqRFBOT0liRjROSTN5UGlQRmVmLUllZzRfaXRIVG00OWxpZEZjY1laLUdjSHpnaHJVeFJn",
+      "publishedAt": "2026-12-31T16:04:25Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
     {
       "title": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I",
-      "publishedAt": "2026-12-31T14:09:59Z",
+      "publishedAt": "2026-12-31T14:32:40Z",
       "source": "Reuters",
       "topics": [
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
-      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-      "publishedAt": "2026-12-31T13:28:28Z",
-      "source": "The New York Times",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
@@ -45,16 +94,6 @@
       "via": "rss"
     },
     {
-      "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw",
-      "publishedAt": "2026-12-31T12:16:32Z",
-      "source": "Bloomberg",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Trump Said to Weigh Fresh Round of Major Iran Strikes",
       "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-said-to-weigh-fresh-round-of-major-iran-strikes-video",
       "publishedAt": "2026-12-31T12:03:55Z",
@@ -63,6 +102,16 @@
         "policy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "Ghana Exports of soybean oil and its fractions, not chemically modified to United Arab Emirates",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZklvakJ5MVBDNVFNdVhLSWxGSnRrNEJSOUc4VkRHd0VSaS1qWXo5WlI5MnJibk5vbkNGd2h5YjVBRTJBQWxPWlVCRTFpM1dla1RKbkNBbk40MFRpd1hvbi15S0VhNlJnb3N2dUxfNmh5LTZuYTdySF9kWng1TlR6TW1SdDVRcHBteTd4NWtDUTE0WlJyejI5MVVuUzdnTV95RC1xWXN5dUxoR0hzY3c",
+      "publishedAt": "2026-12-31T06:56:25Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
     },
     {
       "title": "Opinion | Why the Strait of Hormuz Never Crashed the Global Economy",
@@ -471,7 +520,7 @@
     },
     {
       "title": "Joint Maritime Information Center Update 127 to JMIC Advisory Note: 01 March – 31 December 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXlXMzZ5M0Z3UGhGb282SFdQbWdXUlRkbXlDcEdVUnV1RUxtUXp1N0VueXlmblQxTHhTYjFvdWRrTFUwQXd5ZzZ4OFVydDAxOTYzYi16Sm9MR1NydVIwdG5MdERPLUx4SVRjZnhjWjZJcUxaSDR6amVqc3JwVW5hZ2FFQk5pU3habXVQRTRJSTkza2JhanRib1lfMEJMZTFzTXBTLWxTdWRsbGxid0dHdE9QUWtySFhC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMVNSY3hzUnNLV1BWUFM3djUtYUNJWmhsZ0t4bHpMZ1RYM2k5c3VTM016T0MyLXZublVRUHNBUlpzN2dEQ2g5ZkdnWC1rWWlJaHU4R1pTZGs2ajNyRmE3NXdJX2dCcGdfSXdiQS1OY3A0ZmVKYzV1d29Nd3h0Vlg3TmxwdUZENzA",
       "publishedAt": "2026-12-29T08:00:00Z",
       "source": "UKMTO",
       "topics": [
@@ -951,16 +1000,6 @@
       "via": "google"
     },
     {
-      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z",
-      "publishedAt": "2026-12-24T16:33:27Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Egypt may increase wheat imports in early 2027 despite Black Sea uncertainty",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEFhWDlVZHFMcE5xQWFVS0tnNTgwaEpIaXY5ZmNZNWlNTFJUT2pueEg0YU9WR3RzVkpueFp2dS1MeXA4SjMzZFlDR1RJTTJVcXA2SnlmaEZkT0FtaUFCQmM5RzRwNEpvT0huRE5MR0J6V0VZMVV1WWpmVkFLLTdKdEgyZ1EyVXBBTmZ0ZjQwSU82RTVNLWJvUktsczZUSWJVdlR6MXJHc043c1l1RkNmQUZR",
       "publishedAt": "2026-12-24T14:20:53Z",
@@ -1103,17 +1142,6 @@
       "via": "rss"
     },
     {
-      "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
-      "publishedAt": "2026-12-23T07:47:48Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping",
-        "policy"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Ukraine increases exports of all major oilseeds",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbE9ESEY4Q2Y4Nk9KdEx1bUEzYm1OZFBSdW96TFRoSWtqTzNsRW5WMnZLMU11U1VJZTVGNm1Qc09CMFpQVkpVV2dpQ0REMTRqcjhtekVjWnFfZ19mc2lOd0F3cGdETVNVNGkxR2l0MTdDNFZnUVN0ZGV0anBHQm1CX1hGdS14eGNJMS1Z",
       "publishedAt": "2026-12-23T05:27:14Z",
@@ -1142,16 +1170,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-      "publishedAt": "2026-12-22T23:55:51Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
     },
     {
       "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
@@ -2278,7 +2296,7 @@
       "channels": [
         "google"
       ],
-      "articles": 28
+      "articles": 30
     },
     {
       "name": "EIA",
