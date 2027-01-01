@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T11:46:22Z",
-  "collectedAt": "2027-01-01T11:46:22Z",
+  "checkedAt": "2027-01-01T20:24:50Z",
+  "collectedAt": "2027-01-01T20:24:50Z",
   "articles": [
     {
       "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw",
-      "publishedAt": "2027-01-01T02:21:00Z",
+      "publishedAt": "2027-01-01T12:21:30Z",
       "source": "Bloomberg",
       "topics": [
         "policy"
@@ -124,6 +124,16 @@
       "via": "rss"
     },
     {
+      "title": "Oil prices seen easing in 2027 as supply set to grow",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanJmdWdaYkN0eWdpN3duRG1hSUZkSGl5QzRpNkZ2OTJkQmVFOWdFTzI0WUhlLXBZNGRPOFhGSW42bWV3al9jZzJMYXdwQWttSjhhVkM5ZVgwemlOVFIwN0xFR3l0cHlwTUpqTm8wM2tXQm9vQzFSaFYtRWwwdUxLZ0VLdzVzaTVLc2lxR2pNLVR3SE9kb2t2eS0tVQ",
+      "publishedAt": "2026-12-31T11:31:00Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpjTVk2d0kwX2Y1TzM3Tk81T3NvdjN6bTlJZUlCTndOaTFfandubkdKeV9KOEN2MHE0b0pxZ3ZLWUJJVFZkR1lIYUpVZDJfeXNVcjRMcHZMdjUyODI3dC1Ddi1oakYzLTZzbk15ZGU2LW5ieFRLZThaUzU4NGhUbldOYk1FeEd2UXNIUUNlN2o0cUJ6MVVwaW9UdGZIWGUwSThzUl8xVk44RU82VmNJdUh3",
       "publishedAt": "2026-12-31T09:59:02Z",
@@ -140,6 +150,16 @@
       "source": "Reuters",
       "topics": [
         "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ",
+      "publishedAt": "2026-12-31T07:13:00Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
       ],
       "via": "google"
     },
@@ -959,16 +979,6 @@
       "via": "google"
     },
     {
-      "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP",
-      "publishedAt": "2026-12-25T17:15:02Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjA2MmRaRHBERlFOUk54eHB3dmlZTjRKUmtOa3BKbXI4MW9CYWZKaXY4empBMUthOExaa0luZkIxU3dtYmZjUFhncnA5dHJ2YzZaLUcwamJGdVhiREJFRXJ6UzJVVmp1dmVWb0doX29CemxTVG9WemdDWG84aGpDTjZGQnhoSmtIaGF4cFMxLUlOYWM2OWxpWl9QLTJhVzZTSXAw",
       "publishedAt": "2026-12-25T11:12:59Z",
@@ -995,16 +1005,6 @@
       "source": "The New York Times",
       "topics": [
         "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw",
-      "publishedAt": "2026-12-24T20:36:53Z",
-      "source": "Reuters",
-      "topics": [
-        "fx"
       ],
       "via": "google"
     },
@@ -1796,6 +1796,16 @@
       "via": "google"
     },
     {
+      "title": "Ukraine’s Black Sea agricultural exports may not resume until the war ends",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDhHLWZVSFBXNEdsWjhHSy0zeXZraDVDVG5tRnl2MU4zMjVoelp1dHR2YUF5SzIyQnZWYTE3WXl1RFliWDdsdXZOdHpwUnctS2U4MjUwUU5MSS1VZlNHUWZLVlppdksxZ1F3djFBblIwRDBVSEJUd3lNOF9ZVkFuWjE4RG1sa0RXWU5WYlVmT1RQVENVMktqUjRxeDNObTV4LXA2eFZ3SHd0OXZXcUE",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "source": "UkrAgroConsult",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Russia may extend caps on sunflower oil and meal export duties until the end of March 2027",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ0ZFMHU1YURLM2Z3djM3eHI1RzNyUUx2UGxQTWdYSzV3Q2dKTURMZmFZSTBRcU5mUzVaN1Q0X3g1aWw4bEhkYXgxU2JXYUVScHUwU3NYaElPREd1TzdFSnR4ZXdTb0dfdlJUNUN5NlJyeTFXNFFveTFsUnIwVFF6VUkwQml5dlNEaWlrMnprUnFmbWctT0hWQVBUVzhoalJkS1d5ZEFyd0o5aDNDejJrTWxkTzRodUgxeVoxS0RGS0JWcXh0",
       "publishedAt": "2026-12-15T08:00:00Z",
@@ -1811,16 +1821,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzcwN25CdUltbk1lNGJnTjdoMFAwLTRsMEsxaUNRSHpkT3otMnBXVF9LUGxFcTJ5RFRuUmV5b0d1TlZHZFcySEpUdHphY0hyQ2wwNmZHWkU0UUZyYm9DRXJpZndReGQyVm9kRjg5SGdUZ2prOHFSZkh6Q3BXbngtUVV0T3pWSkQwMjlVdHV0VXZEQi1ZSXlkU3dnZThBeEJTbkE3MFdMcXZmOWdVZTdXOXc1QnJkaHZiX25kZkVLbFM2Zw",
       "publishedAt": "2026-12-15T08:00:00Z",
       "source": "AIE",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Ukraine’s Black Sea agricultural exports may not resume until the war ends",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDhHLWZVSFBXNEdsWjhHSy0zeXZraDVDVG5tRnl2MU4zMjVoelp1dHR2YUF5SzIyQnZWYTE3WXl1RFliWDdsdXZOdHpwUnctS2U4MjUwUU5MSS1VZlNHUWZLVlppdksxZ1F3djFBblIwRDBVSEJUd3lNOF9ZVkFuWjE4RG1sa0RXWU5WYlVmT1RQVENVMktqUjRxeDNObTV4LXA2eFZ3SHd0OXZXcUE",
-      "publishedAt": "2026-12-15T06:23:56Z",
-      "source": "UkrAgroConsult",
       "topics": [
         "shipping"
       ],
@@ -2176,36 +2176,6 @@
         "policy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Brent Crude Hovers Near $95",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94MWdHZHRUU01pQkFLaTFDZWpxZU5hcW5mWTVXZTgySHl6dm5acjJWRlVobllSMEpOOVVWM3Z4d1lrazV5RG5PbFhadWdxaEZtU1N2WEN4UnBsRE5sWEk2RzdrME1oVlJrUGFMUVdqR2d0d1hs",
-      "publishedAt": "2026-12-02T19:08:17Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Brent Crude Eases Gains to $95",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLSXc3REY2U1owei0tYzh3RFprRTBnMU50NVFwLWZ1dzBMNTloaF9yS0ZFVVJtNnNrNHdWQ1I3TGtaU0Z5ZDlnWW52NmNMcU5uenBDbmo4YVdZcUlOZk44c3JGREJ5dGc5WXNreWZYMlZlcmFv",
-      "publishedAt": "2026-12-02T17:02:53Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Crude Oil Pares Gains After EIA Data",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SXzgzbTllRGtPV1NESkN2bkhaUlZkbTFYZXA1eXZnOHRhTGtKaTJ3aUNuQmJlcFZCUWFNaHZzdEF5Q3JMamlnVTlaSlRsZ2NXUGdseFl2VGprVk9qWGlxNm81OHpBSlNjUW5Cdw",
-      "publishedAt": "2026-12-02T17:02:53Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2255,7 +2225,7 @@
       "channels": [
         "google"
       ],
-      "articles": 29
+      "articles": 26
     },
     {
       "name": "EIA",
