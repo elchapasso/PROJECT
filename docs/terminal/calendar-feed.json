@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-27",
  "forexWeekEnd": "2027-01-02",
- "forexCheckedAt": "2026-12-31T23:43:15+00:00",
+ "forexCheckedAt": "2027-01-01T07:13:40+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -944,15 +944,6 @@
    "period": "2e relevé · récolte 2026/27"
   },
   {
-   "id": "usda-inspections-2026-11-16",
-   "kind": "usda-inspections",
-   "date": "2026-11-16",
-   "at": "2026-11-16T11:00:00-05:00",
-   "url": "https://esmis.nal.usda.gov/publication/grains-inspected-export-weekly",
-   "status": "usual",
-   "period": "Semaine close le 12/11"
-  },
-  {
    "id": "nopa-2026-11-16",
    "kind": "nopa",
    "date": "2026-11-16",
@@ -968,15 +959,6 @@
    "at": "2026-11-16T16:00:00-05:00",
    "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/6640",
    "status": "official",
-   "period": ""
-  },
-  {
-   "id": "conab-progress-2026-11-16",
-   "kind": "conab-progress",
-   "date": "2026-11-16",
-   "at": "2026-11-16T19:00:00-03:00",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
-   "status": "rule",
    "period": ""
   },
   {
@@ -1745,6 +1727,15 @@
    "period": "Semaine close le 25/02"
   },
   {
+   "id": "nass-fats-oils-2027-03-01",
+   "kind": "nass-fats-oils",
+   "date": "2027-03-01",
+   "at": "2027-03-01T15:00:00-05:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12204",
+   "status": "official",
+   "period": ""
+  },
+  {
    "id": "conab-progress-2027-03-01",
    "kind": "conab-progress",
    "date": "2027-03-01",
@@ -1787,6 +1778,15 @@
    "at": "2027-03-08T19:00:00-03:00",
    "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
    "status": "rule",
+   "period": ""
+  },
+  {
+   "id": "nass-production-2027-03-10",
+   "kind": "nass-production",
+   "date": "2027-03-10",
+   "at": "2027-03-10T12:00:00-05:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12215",
+   "status": "official",
    "period": ""
   },
   {
@@ -1940,6 +1940,24 @@
    "at": "2027-03-29T19:00:00-03:00",
    "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
    "status": "rule",
+   "period": ""
+  },
+  {
+   "id": "nass-plantings-2027-03-31",
+   "kind": "nass-plantings",
+   "date": "2027-03-31",
+   "at": "2027-03-31T12:00:00-04:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12242",
+   "status": "official",
+   "period": ""
+  },
+  {
+   "id": "nass-stocks-2027-03-31",
+   "kind": "nass-stocks",
+   "date": "2027-03-31",
+   "at": "2027-03-31T12:00:00-04:00",
+   "url": "https://www.nass.usda.gov/data-and-statistics/calendar/release/12241",
+   "status": "official",
    "period": ""
   },
   {
@@ -2339,6 +2357,24 @@
    "period": "Semaine close le 20/05"
   },
   {
+   "id": "conab-progress-2027-05-31",
+   "kind": "conab-progress",
+   "date": "2027-05-31",
+   "at": "2027-05-31T19:00:00-03:00",
+   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra",
+   "status": "rule",
+   "period": ""
+  },
+  {
+   "id": "usda-inspections-2027-06-01",
+   "kind": "usda-inspections",
+   "date": "2027-06-01",
+   "at": "2027-06-01T11:00:00-04:00",
+   "url": "https://esmis.nal.usda.gov/publication/grains-inspected-export-weekly",
+   "status": "usual",
+   "period": "Semaine close le 27/05"
+  },
+  {
    "id": "wasde-2027-06-11",
    "kind": "wasde",
    "date": "2027-06-11",
@@ -2465,7 +2501,7 @@
    "period": "2027-11"
   }
  ],
- "reportsCheckedAt": "2026-12-31T23:43:15+00:00",
+ "reportsCheckedAt": "2027-01-01T07:13:40+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2823,6 +2859,8 @@
    ]
   }
  },
- "latestCheckedAt": "2026-12-31T23:43:15+00:00",
- "failingSince": {}
+ "latestCheckedAt": "2027-01-01T07:13:40+00:00",
+ "failingSince": {
+  "CONAB": "2027-01-01T07:13:40+00:00"
+ }
 }
