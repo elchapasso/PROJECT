@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:19:54.782Z",
+  "updatedAt": "2027-01-01T07:09:13.447Z",
   "items": [
     {
       "id": "2026-12-31-mys-fcpo-4793-bilan-annuel",
@@ -24,6 +24,50 @@
       "url": "https://www.brecorder.com/news/40456153/palm-set-for-annual-gain-on-el-nino-risks-indonesia-biodiesel-mandate"
     },
     {
+      "id": "2026-12-31-world-wti-80-87-frappes-iran",
+      "date": "2026-12-31",
+      "time": "Clôture New York",
+      "product": "energy",
+      "origin": "world",
+      "category": "energy",
+      "title": "Pétrole : le WTI bondit de 5,91 % à 80,87 USD/b le 31 décembre, Trump envisage de nouvelles frappes contre l’Iran ; +41 % sur 2026",
+      "summary": "Le WTI de février a fini jeudi à 80,87 USD/b, en hausse de 4,51 USD (+5,91 %), et le Brent a gagné jusqu’à 7 % en séance, à 90,23 USD/b. Le marché a réagi aux informations selon lesquelles Donald Trump étudie une nouvelle série de frappes de grande ampleur contre l’Iran, sans décision à ce stade, et aux mises en garde du ministre iranien des Affaires étrangères. Sur 2026, le WTI gagne plus de 41 % et le Brent environ 47 %, leurs plus fortes hausses annuelles depuis 2021.",
+      "number": "80,87 USD/b",
+      "variation": "+4,51 USD (+5,91 %)",
+      "period": "Séance du 31 déc. 2026",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Un brut qui repart vers 80-90 USD/b améliore la parité du biodiesel et du diesel renouvelable face au gazole, ce qui soutient directement l’huile de soja et la palme, comme l’a montré la séance de jeudi.",
+      "caveat": "Sans frappes effectives, et avec l’excédent mondial attendu en 2027, la prime de risque peut retomber aussi vite qu’elle est montée.",
+      "morocco": "Pour nos achats : le bond du brut renchérit à la fois les huiles et les soutes, donc le coût rendu Casablanca ; les offres de début janvier intégreront cette prime de risque.",
+      "source": "Wallstreetcn (via Longbridge)",
+      "url": "https://longbridge.com/en/news/310210433"
+    },
+    {
+      "id": "2026-12-31-mys-fcpo-4835-cloture-annee",
+      "date": "2026-12-31",
+      "time": "Clôture Kuala Lumpur",
+      "product": "palm",
+      "origin": "mys",
+      "category": "trade",
+      "title": "FCPO mars finit 2026 à 4 835 MYR/t (+55), plus haut depuis le 21 septembre : +19,38 % sur l’année, +13,39 % en décembre",
+      "summary": "Le contrat de mars a clôturé jeudi à 4 835 MYR/t (+1,15 %), sa meilleure clôture depuis le 21 septembre. La palme gagne 19,38 % sur 2026, après une année 2025 en baisse, et 13,39 % en décembre, sa plus forte hausse mensuelle depuis mars. Les inspecteurs de cargaisons estiment les exportations malaisiennes de décembre en hausse de 11,2 à 11,4 % sur novembre. La palme de Dalian a pris 2,01 % et l’huile de soja du CBOT environ 2 %, le brut ayant bondi d’environ 5 % ; le ringgit a cédé 0,32 % face au dollar.",
+      "number": "4 835 MYR/t",
+      "variation": "+55 MYR/t (+1,15 %)",
+      "period": "Séance du 31 déc. 2026",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Le risque El Niño sur la production 2027, les achats de l’Inde et du Pakistan et des exportations malaisiennes en nette hausse laissent attendre une baisse des stocks, pendant que le brut renforce l’intérêt de la palme pour le biodiesel.",
+      "caveat": "Des stocks malaisiens encore au plus haut et un repli du brut pourraient vite plafonner la hausse si la baisse de production annoncée tarde à se voir.",
+      "morocco": "Pour nos achats : la palme finit l’année au plus haut depuis septembre ; les lots de 4 kt de Malaisie vers Casablanca se paieront plus cher en janvier et la décote de la palme sur le tournesol se réduit.",
+      "source": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40456180/palm-posts-annual-gain-on-el-nino-risks-tighter-supply-outlook"
+    },
+    {
       "id": "2026-12-31-world-brent-87-03-stocks",
       "date": "2026-12-31",
       "time": "Clôture du 30 déc.",
@@ -44,6 +88,50 @@
       "morocco": "Pour nos achats : un Brent sous 90 USD/b commence à se refléter dans les soutes, donc dans le fret de nos lots, et allège la parité biodiesel qui soutenait l’huile de soja.",
       "source": "The Nation Thailand",
       "url": "https://www.nationthailand.com/news/world/40075254"
+    },
+    {
+      "id": "2026-12-31-us-cbot-huile-59-54-cloture",
+      "date": "2026-12-31",
+      "time": "Clôture Chicago",
+      "product": "sbo",
+      "origin": "us",
+      "category": "trade",
+      "title": "CBOT : l’huile de soja mars bondit de 146 points à 59,54 ¢/lb pour la dernière séance de 2026, le soja reprend 9¼ cents",
+      "summary": "Jeudi, dans des volumes réduits de fin d’année, l’huile de soja de mars a clôturé à 59,54 ¢/lb (+146 points), près du plus haut du jour, portée par le bond de près de 6 % du WTI après des informations selon lesquelles Donald Trump envisage de nouvelles frappes contre l’Iran. Le soja de mars finit à 12,69½ USD/bu (+9¼ cents), soutenu aussi par l’incertitude météo en Amérique du Sud, et le tourteau à 342,80 USD/t courte (+0,10). Sur la semaine, l’huile gagne 92 points, le soja perd 7 cents et le tourteau 3 USD.",
+      "number": "59,54 ¢/lb",
+      "variation": "+146 points (+92 sur la semaine)",
+      "period": "Séance du 31 déc. 2026",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Le rebond du brut améliore la rentabilité du biodiesel et du diesel renouvelable américains, grands consommateurs d’huile de soja : la parité avec le gazole reste le premier moteur de l’huile en cette fin d’année.",
+      "caveat": "Dans un marché peu liquide, le mouvement peut s’effacer dès la reprise du lundi 4 janvier si Washington renonce aux frappes ou si le brut retombe.",
+      "morocco": "Pour nos achats : avec un CBOT revenu vers 59,5 ¢/lb, les offres d’huile de soja argentine vers Casablanca devraient se raffermir à la reprise ; l’huile de tournesol, qui n’a pas suivi la hausse, redevient le point de comparaison.",
+      "source": "Pro Farmer",
+      "url": "https://www.profarmer.com/news/after-bell/after-bell-soybeans-notch-gains-supported-soy-oil"
+    },
+    {
+      "id": "2026-12-31-idn-reference-janvier-885",
+      "date": "2026-12-31",
+      "time": "14:28 Jakarta",
+      "product": "palm",
+      "origin": "idn",
+      "category": "policy",
+      "title": "Indonésie : prix de référence du CPO fixé à 885,06 USD/t pour janvier, taxe à l’export ramenée à 74 USD/t, prélèvement à 12,5 %",
+      "summary": "Le ministère indonésien du Commerce a fixé le prix de référence du CPO à 885,06 USD/t pour janvier 2027. À ce niveau, la taxe à l’export du CPO s’établit à 74 USD/t, et le prélèvement à l’export est fixé à 12,5 % du prix de référence. Kontan a publié le barème jeudi 31 décembre en citant Reuters.",
+      "number": "885,06 USD/t",
+      "variation": "Taxe à l’export : 74 USD/t",
+      "period": "Janvier 2027",
+      "impact": "negative",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Une taxe à l’export plus basse qu’en décembre réduit le coût de sortie de l’huile indonésienne et rend ses offres FOB plus agressives face à la Malaisie, ce qui pèse un peu sur le prix mondial de la palme.",
+      "caveat": "Le prix de référence suit des cours passés : la forte hausse de décembre fera remonter la taxe de février, et le nouveau circuit d’export par l’État peut freiner les flux malgré une taxe plus basse.",
+      "morocco": "Pour nos achats : la palme indonésienne gagne un peu en compétitivité en janvier face à la malaisienne ; à vérifier dans les offres de lots vers Casablanca, frais du nouveau circuit d’export compris.",
+      "source": "Kontan (Reuters)",
+      "url": "https://industri.kontan.co.id/news/harga-referensi-cpo-januari-2027-ditetapkan-us-88506-per-ton"
     },
     {
       "id": "2026-12-31-idn-nadi-obligatoire-frais",
@@ -68,6 +156,72 @@
       "url": "https://www.cnnindonesia.com/ekonomi/20261231121738-85-1444803/ekspor-batu-bara-hingga-sawit-wajib-lewat-nadi-dsi-mulai-besok"
     },
     {
+      "id": "2026-12-31-ukr-treve-nouvel-an-mer-noire",
+      "date": "2026-12-31",
+      "time": "10:18 GMT",
+      "product": "freight",
+      "origin": "ukr",
+      "category": "geo",
+      "title": "Mer Noire : la trêve du Nouvel An, étendue à la mer, tient jeudi matin ; troisième trêve prévue du 5 au 7 janvier",
+      "summary": "La trêve de 48 heures conclue avec l’appui américain court du 30 décembre 23 h 01 au 1er janvier 23 h 01, heure de Kyiv ; selon les forces ukrainiennes, elle couvre toute l’Ukraine et la mer Noire. L’état-major ukrainien ne signalait aucune violation jeudi matin et Moscou n’en revendiquait pas. Une troisième étape est prévue pour le Noël orthodoxe, du 5 janvier 23 h 01 au 7 janvier 23 h 01. Kyiv avait compté 7 383 violations lors de la trêve de Noël.",
+      "number": "48 heures",
+      "variation": "Aucune violation signalée jeudi matin",
+      "period": "30 déc.-1er janv.",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Quelques jours sans frappes en mer réduisent le risque immédiat pour les navires à Odessa et Tchornomorsk ; si le calme durait, les assureurs pourraient modérer les surprimes de guerre.",
+      "caveat": "La trêve est courte et conditionnelle : une reprise des frappes sur les navires et les ports dès le 2 janvier annulerait tout effet.",
+      "morocco": "Pour nos achats : pas de baisse de fret à attendre pour des lots chargés en janvier, mais un calme durable rendrait les chargements d’Odessa plus compétitifs face à la variante via Constanța.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/31/ukraine-russia-new-year-ceasefire/"
+    },
+    {
+      "id": "2026-12-31-world-soutes-singapour-plus-21",
+      "date": "2026-12-31",
+      "time": "09:00 GMT",
+      "product": "freight",
+      "origin": "world",
+      "category": "energy",
+      "title": "Soutes : le VLSFO de Singapour reprend 21 USD/t jeudi avec le Brent, Houston gagne 61 USD/t",
+      "summary": "Selon ENGINE, les prix des soutes ont surtout monté jeudi dans les grands ports : à 9 h GMT, le VLSFO gagnait 21 USD/t à Singapour, 61 USD/t à Houston et 35 USD/t à Richards Bay. Le Brent de première échéance prenait 0,71 USD à 88,88 USD/b après des informations sur de possibles frappes américaines contre l’Iran et l’attaque d’un pétrolier près de la raffinerie d’Aramco à Jizan. À Singapour, la prime du LSMGO sur le VLSFO s’est réduite de 145 USD/t en un mois, à 134 USD/t.",
+      "number": "+21 USD/t",
+      "variation": "VLSFO Singapour sur la journée",
+      "period": "31 déc. 2026, 09:00 GMT",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Les soutes pèsent lourd dans le coût d’un voyage de tanker : leur remontée avec le brut renchérit le fret, surtout sur les longues routes d’Asie.",
+      "caveat": "Si la prime de risque liée à l’Iran retombe, les soutes effaceraient vite ce rebond.",
+      "morocco": "Pour nos achats : un rebond des soutes se répercute d’abord sur les lots de palme d’Asie, plus sensibles au carburant que les courts trajets de tournesol depuis la mer Noire.",
+      "source": "ENGINE",
+      "url": "https://www.engine.online/news/global-market-update-31-dec-862b"
+    },
+    {
+      "id": "2026-12-31-us-ventes-export-soja-1-13mt",
+      "date": "2026-12-31",
+      "time": "08:30 New York",
+      "product": "soy",
+      "origin": "us",
+      "category": "trade",
+      "title": "Soja US : 1,13 Mt vendues à l’export dans la semaine au 24 décembre, haut des attentes ; 123 000 t vendues à destination inconnue",
+      "summary": "Les ventes nettes à l’export de soja américain 2026/27 ont atteint 1,13 Mt dans la semaine au 24 décembre, plus 12 500 t de nouvelle récolte, près du haut des attentes du marché. Les exportateurs ont aussi déclaré une vente privée de 123 000 t à destination inconnue. Pour le tourteau, 285 300 t d’ancienne récolte et pour l’huile de soja 5 200 t, dans les fourchettes attendues. Le soja a fini la séance en hausse, tiré par le brut.",
+      "number": "1,13 Mt",
+      "variation": "+123 000 t en vente privée",
+      "period": "Semaine au 24 déc. 2026",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Des ventes dans le haut des attentes confirment une demande solide pour la graine américaine ; les faibles ventes d’huile (5 200 t) rappellent que l’huile de soja américaine dépend surtout des biocarburants intérieurs.",
+      "caveat": "L’arrivée de la récolte brésilienne à partir de février détournera les acheteurs vers le Brésil et ralentira les ventes américaines.",
+      "morocco": "Pour nos achats : peu d’effet direct sur l’huile, mais une graine américaine ferme soutient les marges de trituration mondiales et donc le plancher des offres d’huile de soja sud-américaine.",
+      "source": "Farmtario",
+      "url": "https://farmtario.com/market-update/u-s-grain-oilseed-review-soybeans-up-cereals-lower/"
+    },
+    {
       "id": "2026-12-31-us-cbot-huile-58-69-asie",
       "date": "2026-12-31",
       "time": "01:32 GMT",
@@ -88,6 +242,28 @@
       "morocco": "Pour nos achats : la baisse de mercredi ne s’est pas prolongée en Asie ; les offres d’huile de soja vers Casablanca restent calées sur un CBOT proche de 58-59 ¢/lb.",
       "source": "Reuters (via Business Recorder)",
       "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
+    },
+    {
+      "id": "2026-12-31-us-eia-octobre-huile-soja-1287",
+      "date": "2026-12-31",
+      "time": "",
+      "product": "sbo",
+      "origin": "us",
+      "category": "demand",
+      "title": "EIA : 1 287 M lb d’huile de soja transformées en biocarburants en octobre, contre 1 413 M lb en septembre ; le colza monte à 428 M lb",
+      "summary": "D’après les données de l’EIA publiées le 31 décembre, les usines américaines de biocarburants ont consommé 1 287 millions de livres d’huile de soja en octobre 2026, contre 1 413 millions en septembre (chiffre inchangé) et 1 400 millions en août. L’huile de colza remonte à 428 millions de livres, après 293 millions en septembre et 381 millions en août. La prochaine publication est prévue le 29 janvier.",
+      "number": "1 287 M lb",
+      "variation": "1 413 M lb en septembre",
+      "period": "Octobre 2026",
+      "impact": "negative",
+      "intensity": 2,
+      "horizon": "medium",
+      "status": "confirmed",
+      "transmission": "Une utilisation en recul de l’huile de soja dans les biocarburants, au profit du colza, allège le bilan américain de l’huile et retire un soutien au CBOT.",
+      "caveat": "Un seul mois ne fait pas tendance : les obligations de mélange élevées et un brut plus cher peuvent relancer l’utilisation dès novembre.",
+      "morocco": "Pour nos achats : moins d’huile de soja absorbée par le biodiesel américain laisse plus d’huile à exporter, un signal baissier modeste pour nos offres, masqué pour l’instant par le bond du brut.",
+      "source": "EIA",
+      "url": "https://www.eia.gov/dnav/pet/PET_PNP_FEEDBIOFUEL_DCU_NUS_M.htm"
     },
     {
       "id": "2026-12-31-world-iran-sixieme-petrolier-riyad",
@@ -7768,57 +7944,57 @@
     }
   ],
   "brief": {
-    "date": "2026-12-31",
-    "headline": "Chicago et le Brent chutent mercredi puis rebondissent en Asie ; la palme finit 2026 sur +18,6 % et l’IKAR voit l’export d’huile russe reculer de 13 %.",
+    "date": "2027-01-01",
+    "headline": "Le brut bondit de près de 6 % le 31 décembre sur la menace de frappes contre l’Iran : l’huile de soja prend 146 points et la palme finit 2026 à +19,4 %.",
     "points": [
       {
         "complex": "soy",
-        "impact": "mixed",
-        "text": "L’huile de soja de mars a perdu 93 points mercredi à 58,08 ¢/lb avec le brut, puis regagnait 1,05 % jeudi en Asie. Cordonnier ramène le Brésil à 177 Mt et la récolte précoce démarre au Mato Grosso sous la sécheresse ; l’USDA confirme 339 000 t pour la Chine, proche de 24 Mt d’achats.",
+        "impact": "positive",
+        "text": "L’huile de soja de mars a fini 2026 à 59,54 ¢/lb (+146 points), +92 points sur la semaine, dans le sillage du brut. L’EIA montre pourtant moins d’huile de soja dans les biocarburants en octobre (1 287 M lb, contre 1 413) ; les ventes de soja américain restent solides, 1,13 Mt dans la semaine au 24 décembre.",
         "ids": [
-          "2026-12-30-us-cbot-huile-58-08",
-          "2026-12-31-us-cbot-huile-58-69-asie",
-          "2026-12-29-bra-cordonnier-177mt",
-          "2026-12-30-bra-mt-recolte-precoce-5pct",
-          "2026-12-30-chn-usda-339kt-pres-24mt"
+          "2026-12-31-us-cbot-huile-59-54-cloture",
+          "2026-12-31-us-eia-octobre-huile-soja-1287",
+          "2026-12-31-us-ventes-export-soja-1-13mt",
+          "2026-12-29-bra-cordonnier-177mt"
         ]
       },
       {
         "complex": "sun",
         "impact": "mixed",
-        "text": "L’IKAR voit l’export russe d’huile de tournesol reculer de 13 % à 3,8 Mt en 2026/27 malgré une récolte record vers 19 Mt, l’huile partant par la Baltique. À Rosario, la graine monte à 400 USD/t. Pas de nouveau prix mer Noire depuis Noël : 1 100-1 150 USD/t FOB Baltique.",
+        "text": "Pas de nouveau prix mer Noire depuis Noël : 1 100-1 150 USD/t FOB Baltique pour l’huile russe, 1 080-1 090 USD/t au Danube. La trêve du Nouvel An, étendue à la mer Noire, tenait jeudi matin ; l’IKAR voit l’export russe d’huile reculer de 13 % en 2026/27.",
         "ids": [
-          "2026-12-30-rus-ikar-export-huile-3-8mt",
-          "2026-12-30-arg-tournesol-rosario-400",
-          "2026-12-25-rus-sfo-fob-baltique-1100"
+          "2026-12-25-rus-sfo-fob-baltique-1100",
+          "2026-12-23-ukr-sfo-danube-1080",
+          "2026-12-31-ukr-treve-nouvel-an-mer-noire",
+          "2026-12-30-rus-ikar-export-huile-3-8mt"
         ]
       },
       {
         "complex": "palm",
         "impact": "positive",
-        "text": "Le FCPO mars a fini mercredi à 4 780 MYR/t (+7) et valait 4 793 MYR/t jeudi matin : +18,57 % sur l’année, +12,27 % en décembre. La SPPOMA voit la production du sud de la péninsule chuter de 23,6 % du 1er au 25 décembre ; l’export indonésien passe par NADI dès demain, avec 0,5 % de frais.",
+        "text": "Le FCPO mars a clôturé 2026 à 4 835 MYR/t (+55), au plus haut depuis le 21 septembre : +19,38 % sur l’année, +13,39 % en décembre, avec des exportations malaisiennes de décembre en hausse de plus de 11 %. L’Indonésie fixe sa référence de janvier à 885,06 USD/t et abaisse sa taxe à l’export à 74 USD/t.",
         "ids": [
-          "2026-12-30-mys-fcpo-4780-sppoma",
-          "2026-12-31-mys-fcpo-4793-bilan-annuel",
+          "2026-12-31-mys-fcpo-4835-cloture-annee",
+          "2026-12-31-idn-reference-janvier-885",
           "2026-12-31-idn-nadi-obligatoire-frais"
         ]
       },
       {
         "complex": "macro",
-        "impact": "mixed",
-        "text": "Le Brent a perdu 2,62 % mercredi à 87,03 USD/b sur une hausse surprise des stocks américains ; soutes à 764,50 USD/t à Gibraltar et 747 USD/t à Singapour le 30 décembre. Menaces houthies sur Riyad, mines à Ormuz, navire frappé près d’Odessa ; le Paraná approche la cote d’évacuation.",
+        "impact": "positive",
+        "text": "Le WTI a bondi de 5,91 % à 80,87 USD/b et le Brent jusqu’à 7 % en séance sur la menace de frappes américaines contre l’Iran ; le VLSFO de Singapour reprend 21 USD/t. La trêve tient en mer Noire, mais Ormuz et la mer Rouge restent sous menace.",
         "ids": [
-          "2026-12-31-world-brent-87-03-stocks",
+          "2026-12-31-world-wti-80-87-frappes-iran",
+          "2026-12-31-world-soutes-singapour-plus-21",
           "2026-12-31-world-iran-sixieme-petrolier-riyad",
-          "2026-12-30-ukr-navire-odessa-treve-nouvel-an",
-          "2026-12-30-arg-parana-5-11-ina-janvier"
+          "2026-12-30-world-houthis-ports-saoudiens"
         ]
       }
     ],
     "watch": [
-      "1er janvier : export de palme indonésienne via NADI, baisse des droits argentins (soja 23,75 %, tournesol 4,25 %), loi américaine sur les puces et risque de riposte chinoise.",
-      "31 décembre-2 janvier : trêve du Nouvel An en Ukraine, à suivre en mer Noire ; menaces houthies contre l’Arabie saoudite et mines à Ormuz.",
-      "Début janvier : pluies attendues au nord du Brésil ; Paraná vers 5,4 puis 5,8 m à Rosario ; EIA d’octobre et prix de référence indonésien de janvier toujours attendus.",
+      "Lundi 4 janvier : réouverture du CBOT et de Bursa Malaysia ; décision de Washington sur d’éventuelles frappes contre l’Iran.",
+      "5-7 janvier : troisième trêve des fêtes en Ukraine, mer Noire comprise ; Paraná attendu vers 5,4 puis 5,8 m à Rosario.",
+      "Début janvier : pluies attendues au nord du Brésil ; premiers flux de palme indonésienne par le guichet unique de l’État.",
       "11 janvier : MPOB de décembre ; mi-janvier : SEA India, NOPA et douanes chinoises de décembre."
     ]
   }
