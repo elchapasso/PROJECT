@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T22:08:15Z",
-  "collectedAt": "2026-12-31T22:08:15Z",
+  "checkedAt": "2027-01-01T03:10:22Z",
+  "collectedAt": "2027-01-01T03:10:22Z",
   "articles": [
     {
       "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
@@ -2227,26 +2227,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Trump Removes Longtime Sanctions on Azerbaijan",
-      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-      "publishedAt": "2026-12-02T00:03:52Z",
-      "source": "The New York Times",
-      "topics": [
-        "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Brent Holds Gains on Middle East Attacks",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QbURqdGhwbVk1bVZtMUhPbElyOHpRdDB4RmV5NUlaMHZTRnRPRnlmWTB3RUl6eUlqV0FoMTFrcmQybzFrMjQ5d3l4WDFCRTBSeDdwUlJISXJ5TXotelUwNlA2bTdFanVKdFdyVDB5WnFnZ1lQ",
-      "publishedAt": "2026-12-01T23:59:38Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2277,7 +2257,7 @@
         "google",
         "rss"
       ],
-      "articles": 32
+      "articles": 31
     },
     {
       "name": "UkrAgroConsult",
@@ -2296,7 +2276,7 @@
       "channels": [
         "google"
       ],
-      "articles": 30
+      "articles": 29
     },
     {
       "name": "EIA",
