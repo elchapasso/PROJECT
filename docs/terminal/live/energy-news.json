@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T03:10:22Z",
-  "collectedAt": "2027-01-01T03:10:22Z",
+  "checkedAt": "2027-01-01T11:46:22Z",
+  "collectedAt": "2027-01-01T11:46:22Z",
   "articles": [
+    {
+      "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw",
+      "publishedAt": "2027-01-01T02:21:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
     {
       "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
       "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
@@ -94,6 +104,16 @@
       "via": "rss"
     },
     {
+      "title": "Uruguay Exports of soybean oil and its fractions, not chemically modified to Ghana",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcWc0N2xDV1gtMHYtUHB2cUZpZV9uOHlqNnNDTTJ3RFRBTmR5RFNva3hKMm13MjdlMmtIank2ZVNWTFk1S0lLeFd5UDh6N0FBOGlkV1lmS29lZEtCZ3JvVHpmUzljTGdMUDhSUzFEUXA5dmc5Vlp3M1hQcE9WMklmRHMwZTk3eHFBbC1KTl9DOXplcndJV3YxTUxnOEQ",
+      "publishedAt": "2026-12-31T12:45:55Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
+      ],
+      "via": "google"
+    },
+    {
       "title": "Trump Said to Weigh Fresh Round of Major Iran Strikes",
       "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-said-to-weigh-fresh-round-of-major-iran-strikes-video",
       "publishedAt": "2026-12-31T12:03:55Z",
@@ -102,6 +122,26 @@
         "policy"
       ],
       "via": "rss"
+    },
+    {
+      "title": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpjTVk2d0kwX2Y1TzM3Tk81T3NvdjN6bTlJZUlCTndOaTFfandubkdKeV9KOEN2MHE0b0pxZ3ZLWUJJVFZkR1lIYUpVZDJfeXNVcjRMcHZMdjUyODI3dC1Ddi1oakYzLTZzbk15ZGU2LW5ieFRLZThaUzU4NGhUbldOYk1FeEd2UXNIUUNlN2o0cUJ6MVVwaW9UdGZIWGUwSThzUl8xVk44RU82VmNJdUh3",
+      "publishedAt": "2026-12-31T09:59:02Z",
+      "source": "Reuters",
+      "topics": [
+        "fx"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4",
+      "publishedAt": "2026-12-31T08:52:00Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
     },
     {
       "title": "Ghana Exports of soybean oil and its fractions, not chemically modified to United Arab Emirates",
@@ -549,6 +589,16 @@
       "via": "google"
     },
     {
+      "title": "Watch Oil Analyst Sen Says Shorting Crude Is ‘Dangerous Trade’",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlpZNnVCU1BWRjRqVk9FcEhmREQ4aTNlNDdlUGtXWERYWWthMXZQVUZDeXpaTzZjZ3FCYUtfU3AzY3NMX1BtWWlaWUNvR1VjTDV3TUhoZHhsQWlUbHJCVlJraGp1RGtMejdiMXFVdFM4dDJac0lDMTZFMHBKaTQxS3IyNnF4WF9tb1FTUm9tekFRUHBGX2JTSXVwVlk4cHZBeW9mUUNSMnRXVmlwNHc",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
       "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
       "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
       "publishedAt": "2026-12-28T23:51:59Z",
@@ -959,27 +1009,6 @@
       "via": "google"
     },
     {
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw",
-      "publishedAt": "2026-12-24T20:01:53Z",
-      "source": "Reuters",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM",
-      "publishedAt": "2026-12-24T19:27:35Z",
-      "source": "Reuters",
-      "topics": [
-        "biofuels",
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Diesel Prices Dip Below $5 for First Time in Months",
       "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
       "publishedAt": "2026-12-24T19:15:21Z",
@@ -1108,26 +1137,6 @@
       "source": "gCaptain",
       "topics": [
         "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "US Farmers’ Biofuels Win Doesn’t Mean Fight Is Over",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkxGSUk5UkRibjI0N3locktJWmFTTlN0WV9iS2lES19kT3BqaDhhT2ZBeldOWlQza3dWZUpuNGlySWItbS1ZblN5ZzkzZmRsejZaT2pMbHotM0JvZE5ERzlXUVdpbUZ4ekx4U0UxOThObEJ5bUs1cHRqaXNwQnhPU3JCdnZtb1lSMWY2RXRfRmNCVVlBZFR4ZnFBSmV6S19ydHRLWFBObw",
-      "publishedAt": "2026-12-23T12:19:57Z",
-      "source": "Bloomberg",
-      "topics": [
-        "biofuels"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-      "publishedAt": "2026-12-23T11:33:12Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
       ],
       "via": "rss"
     },
@@ -2197,36 +2206,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.",
-      "url": "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
-      "publishedAt": "2026-12-02T10:02:23Z",
-      "source": "The New York Times",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Joint Maritime Information Center Update 119 to JMIC Advisory Note: 01 March – 03 December 2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSEJBY3p5QVlRTXJLQ1JJVW5JbklkRk53NFg0VHRrT0tmVUVmLWRoYmZaUExNbUZxeGV2UTN4UmsyeERLSWlMenRfQ0sxc3dzUXE2dlJYVTAwTGpuY3FBbGdCQndwZEU3cTNDSEF4YjlvTXJ2U2p3TjdiemhIQTRTR184N0lMYVQwaGhoSjJtcFduNEoza2J1eDBfRFRCcFdZWm8zSm1EdGhoRTlRVnlhQ3l1bW5FYTllXzFtSWxGQjI5WlU",
-      "publishedAt": "2026-12-02T08:00:00Z",
-      "source": "UKMTO",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Palm Oil Rallies as Bullish Drivers Offset Weak Demand",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MRzlNaGhYZWRSMlJzTjRYZW5lU2VsTEZFZVhDU1kzalZrd3dOLXl5ZGFPTnJqa0xoSWhYa19UNm9DZUxPSEYtNUZMTzFhNm8xOFItLVVMMTFUSmxZM3FqdU5tbWx1eVpKanMw",
-      "publishedAt": "2026-12-02T03:43:27Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2257,7 +2236,7 @@
         "google",
         "rss"
       ],
-      "articles": 31
+      "articles": 30
     },
     {
       "name": "UkrAgroConsult",
@@ -2313,7 +2292,7 @@
       "channels": [
         "google"
       ],
-      "articles": 9
+      "articles": 8
     },
     {
       "name": "Fed",
