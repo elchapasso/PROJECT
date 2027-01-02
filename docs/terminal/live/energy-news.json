@@ -1,12 +1,52 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T01:35:00Z",
-  "collectedAt": "2027-01-02T01:35:00Z",
+  "checkedAt": "2027-01-02T08:27:48Z",
+  "collectedAt": "2027-01-02T08:27:48Z",
   "articles": [
+    {
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE",
+      "publishedAt": "2027-01-02T07:51:58Z",
+      "source": "Reuters",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+      "publishedAt": "2027-01-02T07:44:37Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+      "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+      "publishedAt": "2027-01-02T06:35:55Z",
+      "source": "The New York Times",
+      "topics": [
+        "shipping"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+      "publishedAt": "2027-01-02T05:54:12Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
-      "publishedAt": "2027-01-02T01:10:11Z",
+      "publishedAt": "2027-01-02T01:35:29Z",
       "source": "The New York Times",
       "topics": [
         "policy"
@@ -20,6 +60,16 @@
       "source": "Bloomberg",
       "topics": [
         "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Philippines Exports of palm oil and its fractions, not chemically modified to Angola",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFN4QlhYU3VpWEJXZnlGSmc5ZC10SFhVekpBc1cteFNYXzhPaVJVamhNTWdjcTlzVmxOMmV1UVB6dmtkY3d3YUlBVENmYnZscEdQeEh1eUxTRGRVUVgwcmZjTXRzc2FOS1F2X2xwcEJqRF93RElFQXB2TjVOTGVUaGdJRDNfdEZMU3NIZzZSM3ZLbllranFsVURxLTh1U1E",
+      "publishedAt": "2027-01-01T22:05:03Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
@@ -343,6 +393,16 @@
       "source": "Reuters",
       "topics": [
         "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Palm Oil Eases from 2-Month High, Still Set for 17% Yearly Gain",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrNTNBTjMwV3BNREE2MXBMWWtHX3E5SHdsNm11ZG9NT3BuaFBxbjVsREV5WG1vX25fTmFnaS10dWFNSlZMcC1wSmVRbGRfTzR3Zm5rMTN1YW13cUJfNi1DTWwzaWlzemdXOWRv",
+      "publishedAt": "2026-12-30T03:39:18Z",
+      "source": "Trading Economics",
+      "topics": [
+        "oils"
       ],
       "via": "google"
     },
@@ -959,16 +1019,6 @@
       "via": "rss"
     },
     {
-      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3",
-      "publishedAt": "2026-12-26T15:16:36Z",
-      "source": "Reuters",
-      "topics": [
-        "policy"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
       "publishedAt": "2026-12-26T12:50:24Z",
@@ -1110,16 +1160,6 @@
       "via": "rss"
     },
     {
-      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-      "publishedAt": "2026-12-23T20:19:34Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
       "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
       "publishedAt": "2026-12-23T17:22:48Z",
@@ -1127,16 +1167,6 @@
       "topics": [
         "energy",
         "policy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
-      "publishedAt": "2026-12-23T17:21:47Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
       ],
       "via": "rss"
     },
@@ -2155,16 +2185,6 @@
         "energy"
       ],
       "via": "google"
-    },
-    {
-      "title": "Palm Oil Retreats from Recent Rally",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44WnhyeURMd0wtdWlTbUExOE5NTHhBeGdScnA4MHRNTTZvS2JyMHZMT2JuQVdab3RpajgtaWM1b2x3aXd3MEhxT3dKQTQxQWJ1aC1ydGEzdU1ydDQxbUs4ZERNWHNaYkEyLTY4",
-      "publishedAt": "2026-12-03T04:04:03Z",
-      "source": "Trading Economics",
-      "topics": [
-        "oils"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2195,7 +2215,7 @@
         "google",
         "rss"
       ],
-      "articles": 30
+      "articles": 31
     },
     {
       "name": "UkrAgroConsult",
@@ -2214,7 +2234,7 @@
       "channels": [
         "google"
       ],
-      "articles": 25
+      "articles": 26
     },
     {
       "name": "EIA",
