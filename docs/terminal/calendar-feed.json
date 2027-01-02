@@ -1,7 +1,7 @@
 {
  "forexWeekStart": "2026-12-27",
  "forexWeekEnd": "2027-01-02",
- "forexCheckedAt": "2027-01-01T23:50:30+00:00",
+ "forexCheckedAt": "2027-01-02T06:44:40+00:00",
  "forex": [
   {
    "title": "FOMC Member Waller Speaks",
@@ -767,6 +767,15 @@
    "forecast": "",
    "previous": "",
    "url": "https://www.forexfactory.com/calendar/370-us-bank-holiday"
+  },
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2027-01-02T09:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "url": "https://www.forexfactory.com/calendar/645-us-president-trump-speaks"
   }
  ],
  "nass": [
@@ -2501,7 +2510,7 @@
    "period": "2027-11"
   }
  ],
- "reportsCheckedAt": "2027-01-01T23:50:30+00:00",
+ "reportsCheckedAt": "2027-01-02T06:44:40+00:00",
  "latest": {
   "wasde": {
    "date": "2026-12-10",
@@ -2831,25 +2840,25 @@
    "figures": []
   },
   "cftc-cot": {
-   "title": "Positions au 21/12/2026",
-   "asOf": "2026-12-21",
+   "title": "Positions au 28/12/2026",
+   "asOf": "2026-12-28",
    "figures": [
     {
      "label": "Huile de soja (ZL) · position nette des fonds",
-     "value": -2478,
+     "value": 1276,
      "unit": "contrats",
-     "previous": -3133,
+     "previous": -2478,
      "previousLabel": "semaine précédente"
     },
     {
      "label": "Graines de soja (ZS) · position nette des fonds",
-     "value": 137823,
+     "value": 108365,
      "unit": "contrats",
-     "previous": 124382,
+     "previous": 137823,
      "previousLabel": "semaine précédente"
     }
    ],
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "documents": [
     {
@@ -2859,7 +2868,7 @@
    ]
   }
  },
- "latestCheckedAt": "2027-01-01T23:50:30+00:00",
+ "latestCheckedAt": "2027-01-02T06:44:40+00:00",
  "failingSince": {
   "CONAB": "2027-01-01T07:13:40+00:00"
  }
