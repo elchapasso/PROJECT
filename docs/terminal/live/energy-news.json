@@ -1,12 +1,22 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T20:24:50Z",
-  "collectedAt": "2027-01-01T20:24:50Z",
+  "checkedAt": "2027-01-02T01:35:00Z",
+  "collectedAt": "2027-01-02T01:35:00Z",
   "articles": [
+    {
+      "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+      "publishedAt": "2027-01-02T01:10:11Z",
+      "source": "The New York Times",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
     {
       "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw",
-      "publishedAt": "2027-01-01T12:21:30Z",
+      "publishedAt": "2027-01-01T22:16:00Z",
       "source": "Bloomberg",
       "topics": [
         "policy"
@@ -580,7 +590,7 @@
     },
     {
       "title": "Joint Maritime Information Center Update 127 to JMIC Advisory Note: 01 March – 31 December 2026",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMVNSY3hzUnNLV1BWUFM3djUtYUNJWmhsZ0t4bHpMZ1RYM2k5c3VTM016T0MyLXZublVRUHNBUlpzN2dEQ2g5ZkdnWC1rWWlJaHU4R1pTZGs2ajNyRmE3NXdJX2dCcGdfSXdiQS1OY3A0ZmVKYzV1d29Nd3h0Vlg3TmxwdUZENzA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXlXMzZ5M0Z3UGhGb282SFdQbWdXUlRkbXlDcEdVUnV1RUxtUXp1N0VueXlmblQxTHhTYjFvdWRrTFUwQXd5ZzZ4OFVydDAxOTYzYi16Sm9MR1NydVIwdG5MdERPLUx4SVRjZnhjWjZJcUxaSDR6amVqc3JwVW5hZ2FFQk5pU3habXVQRTRJSTkza2JhanRib1lfMEJMZTFzTXBTLWxTdWRsbGxid0dHdE9QUWtySFhC",
       "publishedAt": "2026-12-29T08:00:00Z",
       "source": "UKMTO",
       "topics": [
@@ -1544,7 +1554,7 @@
     {
       "title": "New podcast episode explores how the Age of Electricity, the Hormuz crisis and AI are affecting energy jobs",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlVmTUdPTktYQTFWVEYtX2RFVXhwaGNDVkhrNTNqSnhERUVJRkpLOEtTc0x3dngycDVNQ0lIUlp1OU9SNEgtWW1zMVJFLWxKcnBZX2wzVXo0a2JfdUU1blJockQ2WGJTX2xONXgzbHNyUFU2aFcyVVg5TmRmMkFZQlhsekZrbDc4R21tTm9pNndFYkRMWDBfMmUwdnNqR19TaWlLLXJ6clB3R1ZubVVYVVltTXhTeFJZUUkxdkR3VGNYTURFTlpOWW94WQ",
-      "publishedAt": "2026-12-18T07:00:00Z",
+      "publishedAt": "2026-12-18T08:00:00Z",
       "source": "AIE",
       "topics": [
         "shipping"
@@ -2155,27 +2165,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Brent Holds Gains on Escalating Mideast Attacks",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aZW1Ma3dEaEczOS1yMmt5Q3RHQWp6anh2YnhXOXJYc0dEMm8yME1xZjZTSW02VXRpQ2t5a2xvbW15U3VzNzc2a0tiNXlkOXU1ZDJyODhLRmtTZTlURjNwbXRGUFp0NkhmVC1QT2pXUmFsNkR2",
-      "publishedAt": "2026-12-02T23:58:53Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM",
-      "publishedAt": "2026-12-02T21:42:18Z",
-      "source": "The New York Times",
-      "topics": [
-        "shipping",
-        "policy"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2225,7 +2214,7 @@
       "channels": [
         "google"
       ],
-      "articles": 26
+      "articles": 25
     },
     {
       "name": "EIA",
