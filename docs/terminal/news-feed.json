@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2027-01-01T07:09:13.447Z",
+  "updatedAt": "2027-01-02T07:05:42.599Z",
   "items": [
+    {
+      "id": "2027-01-02-world-frappes-iran-brent-90-33",
+      "date": "2027-01-02",
+      "time": "",
+      "product": "energy",
+      "origin": "world",
+      "category": "geo",
+      "title": "Iran : Washington et Israël lancent samedi de nouvelles frappes ; le Brent avait fini 2026 à 90,33 USD/b (+7,1 % le 31 déc.)",
+      "summary": "Les États-Unis et Israël ont lancé samedi 2 janvier une nouvelle campagne de bombardements contre l’Iran, avec des explosions signalées à Téhéran et dans tout le pays ; Téhéran a riposté contre des voisins de la région, dont les Émirats et le Qatar. Le Brent avait clôturé 2026 à 90,33 USD/b, en hausse de 6,01 USD (+7,1 %) le 31 décembre et d’environ 48 % sur l’année. Vanda Insights s’attend à une hausse à la réouverture ; un stratège de l’université George Mason voit le Brent approcher 95 USD/b.",
+      "number": "90,33 USD/b",
+      "variation": "+6,01 USD (+7,1 %) le 31 déc. ; environ +48 % sur 2026",
+      "period": "Frappes du 2 janv. 2027 ; clôture du 31 déc. 2026",
+      "impact": "positive",
+      "intensity": 3,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "La reprise de la guerre avec l’Iran ravive la prime de risque sur le brut et le gazole : la parité du biodiesel et du diesel renouvelable s’améliore, ce qui tire l’huile de soja et la palme, comme lors de la séance du 31 décembre.",
+      "caveat": "Si la campagne reste brève et épargne les installations pétrolières du Golfe et les routes d’export (Fujairah, Yanbu), la prime peut retomber vite dans un marché jugé excédentaire en 2027.",
+      "morocco": "Pour nos achats : les offres d’huiles et de fret de début de semaine intégreront cette prime de risque ; s’attendre à des prix plus volatils et à des validités d’offre plus courtes lundi.",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    },
+    {
+      "id": "2027-01-01-ukr-fin-treve-nouvel-an",
+      "date": "2027-01-01",
+      "time": "23:01 Kyiv",
+      "product": "freight",
+      "origin": "ukr",
+      "category": "geo",
+      "title": "Ukraine : la trêve du Nouvel An, étendue à la mer Noire, expire le 1er janvier au soir ; prochaine trêve du 5 au 7 janvier",
+      "summary": "La trêve de 48 heures a pris fin vendredi à 23 h 01, heure de Kyiv (21 h 01 GMT), et des alertes aux missiles ont retenti à Kyiv et dans le nord et le centre du pays dans les minutes suivantes. Kyiv accuse Moscou de plus de 5 000 violations et compte six civils tués vendredi ; Moscou en reproche 4 007 à l’Ukraine. Le commandement américain en Europe n’a relevé aucune frappe majeure à longue portée pendant la trêve. Une troisième trêve est prévue du 5 au 7 janvier pour le Noël orthodoxe.",
+      "number": "48 heures",
+      "variation": "Plus de 5 000 violations selon Kyiv, 4 007 selon Moscou",
+      "period": "30 déc.-1er janv.",
+      "impact": "positive",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "La fin de la trêve rouvre la période de risque pour les navires à Odessa et Tchornomorsk, visés presque chaque jour avant Noël : surprimes de guerre et réticence des armateurs restent élevées.",
+      "caveat": "Si la trêve du Noël orthodoxe est respectée et prolongée en mer, le risque maritime pourrait reculer durablement.",
+      "morocco": "Pour nos achats : les lots d’huile de tournesol chargés à Odessa début janvier restent exposés à la surprime de guerre ; la variante via Constanța garde son intérêt au moins jusqu’au 7 janvier.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+    },
+    {
+      "id": "2027-01-01-idn-nadi-demarrage-500-exportateurs",
+      "date": "2027-01-01",
+      "time": "17:32 Jakarta",
+      "product": "palm",
+      "origin": "idn",
+      "category": "policy",
+      "title": "Indonésie : le portail d’export NADI démarre le 1er janvier, près de 500 exportateurs inscrits et plus de 3 Mt en attente de dédouanement",
+      "summary": "Le portail NADI de Danantara Sumberdaya Indonesia (DSI), passage obligatoire depuis le 1er janvier pour exporter palme, charbon et ferroalliages, a été activé dans la nuit du Nouvel An depuis un centre de commande à Jakarta. Près de 500 exportateurs y étaient inscrits le premier jour et plus de 3 Mt de marchandises, toutes matières confondues, attendaient leur dédouanement dans les ports. DSI dit ne pas être partie aux contrats ; les douanes parlent d’un démarrage, avec des points encore à régler.",
+      "number": "Près de 500 exportateurs",
+      "variation": "Plus de 3 Mt en attente de dédouanement, toutes matières",
+      "period": "1er janv. 2027",
+      "impact": "mixed",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Un démarrage sans incident signalé limite le risque de blocage des embarquements de palme, mais toute lenteur de validation, alors que plus de 3 Mt attendent au port, retarderait l’offre indonésienne et soutiendrait les prix FOB.",
+      "caveat": "Si les validations s’enchaînent normalement dans les prochains jours, l’effet se limitera aux frais de 0,5 % de la valeur FOB déjà connus.",
+      "morocco": "Pour nos achats : vérifier auprès des vendeurs que les contrats de palme indonésienne chargés en janvier sont enregistrés sur NADI, faute de quoi les départs pourraient glisser.",
+      "source": "Warta Ekonomi",
+      "url": "https://wartaekonomi.co.id/read658457/portal-nadi-resmi-beroperasi-hampir-500-eksportir-tercatat-di-hari-pertama-ekspor-satu-pintu"
+    },
+    {
+      "id": "2027-01-01-arg-parana-5-20-rosario",
+      "date": "2027-01-01",
+      "time": "06:00 Rosario",
+      "product": "freight",
+      "origin": "arg",
+      "category": "logistics",
+      "title": "Paraná : 5,20 m à Rosario le 1er janvier, à 10 cm du seuil d’évacuation ; l’INA prévoit 5,42 m le 5 janvier et 5,77 m le 12",
+      "summary": "Selon la Préfecture navale, le Paraná mesurait 5,20 m à Rosario vendredi à 6 h, contre 5,13 m la veille à la même heure : 20 cm au-dessus du niveau d’alerte de 5 m et 10 cm sous le seuil d’évacuation de 5,30 m. L’Institut national de l’eau (INA) prévoit une hauteur centrale de 5,42 m le 5 janvier (fourchette 5,00-5,65 m), puis de 5,77 m le 12 janvier (5,30-6,10 m).",
+      "number": "5,20 m",
+      "variation": "+7 cm en 24 heures",
+      "period": "1er janv. 2027, 6 h",
+      "impact": "mixed",
+      "intensity": 1,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Les eaux hautes permettent de charger davantage les navires à Up River, ce qui allège le fret par tonne, mais une crue au-delà de 5,30 m peut gêner terminaux, accès routiers et manutention.",
+      "caveat": "Si la crue plafonne sous le seuil d’évacuation, seul l’effet favorable sur le tirant d’eau jouera.",
+      "morocco": "Pour nos achats : les lots d’huile de soja chargés à Rosario mi-janvier peuvent partir plus lourds, mais prévoir une marge de délai si le pic de 5,77 m se confirme vers le 12 janvier.",
+      "source": "RedBoing (Préfecture navale, INA)",
+      "url": "https://redboing.com/rio-parana-rosario-520-metros-crecida-enero-2027/"
+    },
+    {
+      "id": "2027-01-01-world-ormuz-ukmto-trafic-75",
+      "date": "2027-01-01",
+      "time": "",
+      "product": "freight",
+      "origin": "world",
+      "category": "geo",
+      "title": "Ormuz : trafic environ 75 % sous l’avant-guerre selon l’UKMTO, 14 incidents en une semaine ; trois attaques en mer Rouge en 30 jours",
+      "summary": "Selon le point hebdomadaire de l’UKMTO repris par Gulf News, le trafic du détroit d’Ormuz reste environ 75 % sous son niveau d’avant le conflit : 217 passages corroborés en sept jours (125 sortants, 92 entrants). L’agence a recensé 14 incidents sur la période, dont 8 dans le détroit, 3 en mer d’Oman et 3 dans le golfe Persique ; aucun navire n’a coulé. À Bab el-Mandeb, les passages sont environ 22 % sous leur niveau d’avant l’annonce du blocus houthi de juillet, avec trois attaques en mer Rouge en 30 jours (16, 20 et 30 décembre).",
+      "number": "Environ −75 %",
+      "variation": "217 passages en 7 jours ; 14 incidents",
+      "period": "Semaine au 1er janv. 2027",
+      "impact": "positive",
+      "intensity": 2,
+      "horizon": "short",
+      "status": "confirmed",
+      "transmission": "Un Golfe et une mer Rouge où des navires sont touchés chaque semaine entretiennent surprimes de guerre, détours par le Cap et immobilisation de tonnage, ce qui soutient les taux des tankers et des chimiquiers.",
+      "caveat": "Un retour au calme après la campagne de frappes lancée le 2 janvier, ou une reprise durable des passages, détendrait vite les surprimes et les taux.",
+      "morocco": "Pour nos achats : la palme d’Indonésie et de Malaisie passe par Bab el-Mandeb ou par le Cap ; les offres CFR Casablanca de janvier devraient garder leur prime de guerre, voire l’accroître après les frappes du 2 janvier.",
+      "source": "Gulf News (UKMTO)",
+      "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
+    },
     {
       "id": "2026-12-31-mys-fcpo-4793-bilan-annuel",
       "date": "2026-12-31",
@@ -242,6 +352,50 @@
       "morocco": "Pour nos achats : la baisse de mercredi ne s’est pas prolongée en Asie ; les offres d’huile de soja vers Casablanca restent calées sur un CBOT proche de 58-59 ¢/lb.",
       "source": "Reuters (via Business Recorder)",
       "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
+    },
+    {
+      "id": "2026-12-31-arg-bcba-semis-soja-79",
+      "date": "2026-12-31",
+      "time": "",
+      "product": "soy",
+      "origin": "arg",
+      "category": "supply",
+      "title": "Argentine : soja semé sur 79,4 % des 17 Mha prévus (+8,4 points), toutes les cultures en état normal à excellent",
+      "summary": "Selon le panorama hebdomadaire de la Bourse de céréales de Buenos Aires repris par El Litoral, 79,4 % des 17 Mha de soja 2026/27 sont semés, soit 8,4 points de plus en une semaine : 89,6 % pour la première culture, dont il reste surtout le nord de la zone agricole, et 57,2 % pour la deuxième. Toute la surface semée est jugée en état normal à excellent, 94 % a une humidité adéquate à optimale et 30,1 % est entrée en phase reproductive.",
+      "number": "79,4 %",
+      "variation": "+8,4 points sur la semaine",
+      "period": "Panorama du 31 déc. 2026",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "medium",
+      "status": "confirmed",
+      "transmission": "Des semis presque achevés dans d’excellentes conditions confortent une grosse récolte argentine, donc une offre abondante d’huile et de tourteau à partir d’avril, ce qui pèse sur les échéances de printemps.",
+      "caveat": "Un épisode chaud et sec en janvier, au moment de la floraison, dégraderait vite des cultures aujourd’hui jugées en très bon état.",
+      "morocco": "Pour nos achats : la disponibilité d’huile de soja argentine pour avril-juin se confirme, une alternative si la récolte brésilienne, frappée par la sécheresse, déçoit.",
+      "source": "El Litoral (Bolsa de Cereales)",
+      "url": "https://www.ellitoral.com/campolitoral/trigo-soja-maiz-bolsadecerealesdebuenosaires-cosecha-panoramaagricolasemanal-santafe-siembra-sorgo-girasol-precipitaciones-rendimientos_0_w8ZfCE107l.html"
+    },
+    {
+      "id": "2026-12-31-arg-bcba-tournesol-recolte-8-7",
+      "date": "2026-12-31",
+      "time": "",
+      "product": "sun",
+      "origin": "arg",
+      "category": "supply",
+      "title": "Argentine : récolte de tournesol à 8,7 % (+1,5 point), freinée par la pluie mais 6,9 points en avance sur la moyenne ; production vue à 7 Mt",
+      "summary": "La Bourse de céréales de Buenos Aires indique que 8,7 % de la surface de tournesol est récoltée, contre 7,2 % une semaine plus tôt : la pluie a ralenti les chantiers, mais l’avance sur la moyenne des cinq dernières campagnes atteint 6,9 points. Le rendement moyen est de 19,7 q/ha dans le Nord-Est (NEA) et la production nationale est estimée à 7 Mt.",
+      "number": "8,7 %",
+      "variation": "+1,5 point sur la semaine",
+      "period": "Panorama du 31 déc. 2026",
+      "impact": "negative",
+      "intensity": 1,
+      "horizon": "medium",
+      "status": "confirmed",
+      "transmission": "Une récolte en avance et une production de l’ordre de 7 Mt alimentent la trituration argentine de janvier-mars et l’offre d’huile de tournesol à l’export, en concurrence avec la mer Noire.",
+      "caveat": "Des pluies persistantes sur le Nord-Est, ou des rendements plus faibles dans le centre qui récolte plus tard, réduiraient ce surcroît d’offre.",
+      "morocco": "Pour nos achats : l’huile de tournesol argentine de nouvelle récolte peut devenir une alternative pour février-mars ; tout dépendra de l’écart de fret Rosario-Casablanca face aux lots de la mer Noire.",
+      "source": "El Litoral (Bolsa de Cereales)",
+      "url": "https://www.ellitoral.com/campolitoral/trigo-soja-maiz-bolsadecerealesdebuenosaires-cosecha-panoramaagricolasemanal-santafe-siembra-sorgo-girasol-precipitaciones-rendimientos_0_w8ZfCE107l.html"
     },
     {
       "id": "2026-12-31-us-eia-octobre-huile-soja-1287",
@@ -7944,58 +8098,57 @@
     }
   ],
   "brief": {
-    "date": "2027-01-01",
-    "headline": "Le brut bondit de près de 6 % le 31 décembre sur la menace de frappes contre l’Iran : l’huile de soja prend 146 points et la palme finit 2026 à +19,4 %.",
+    "date": "2027-01-02",
+    "headline": "Washington et Israël relancent samedi les frappes contre l’Iran : après un Brent à +7,1 % le 31 décembre, brut et huiles rouvriront lundi sous tension.",
     "points": [
       {
         "complex": "soy",
         "impact": "positive",
-        "text": "L’huile de soja de mars a fini 2026 à 59,54 ¢/lb (+146 points), +92 points sur la semaine, dans le sillage du brut. L’EIA montre pourtant moins d’huile de soja dans les biocarburants en octobre (1 287 M lb, contre 1 413) ; les ventes de soja américain restent solides, 1,13 Mt dans la semaine au 24 décembre.",
+        "text": "L’huile de soja mars a fini 2026 à 59,54 ¢/lb et reste exposée au brut, relancé par les frappes contre l’Iran. Au Brésil, les estimations de récolte reculent vers 176-177 Mt avec la sécheresse ; en Argentine, le soja est semé à 79,4 % dans d’excellentes conditions.",
         "ids": [
+          "2027-01-02-world-frappes-iran-brent-90-33",
           "2026-12-31-us-cbot-huile-59-54-cloture",
-          "2026-12-31-us-eia-octobre-huile-soja-1287",
-          "2026-12-31-us-ventes-export-soja-1-13mt",
-          "2026-12-29-bra-cordonnier-177mt"
+          "2026-12-29-bra-cordonnier-177mt",
+          "2026-12-29-bra-agresource-176-7mt",
+          "2026-12-31-arg-bcba-semis-soja-79"
         ]
       },
       {
         "complex": "sun",
         "impact": "mixed",
-        "text": "Pas de nouveau prix mer Noire depuis Noël : 1 100-1 150 USD/t FOB Baltique pour l’huile russe, 1 080-1 090 USD/t au Danube. La trêve du Nouvel An, étendue à la mer Noire, tenait jeudi matin ; l’IKAR voit l’export russe d’huile reculer de 13 % en 2026/27.",
+        "text": "Pas de nouveau prix mer Noire depuis Noël : 1 100-1 150 USD/t FOB Baltique pour l’huile russe. La trêve du Nouvel An a expiré le 1er janvier au soir, la prochaine est prévue du 5 au 7 janvier ; en Argentine, la récolte de tournesol atteint 8,7 % pour une production vue à 7 Mt.",
         "ids": [
           "2026-12-25-rus-sfo-fob-baltique-1100",
-          "2026-12-23-ukr-sfo-danube-1080",
-          "2026-12-31-ukr-treve-nouvel-an-mer-noire",
-          "2026-12-30-rus-ikar-export-huile-3-8mt"
+          "2027-01-01-ukr-fin-treve-nouvel-an",
+          "2026-12-31-arg-bcba-tournesol-recolte-8-7"
         ]
       },
       {
         "complex": "palm",
         "impact": "positive",
-        "text": "Le FCPO mars a clôturé 2026 à 4 835 MYR/t (+55), au plus haut depuis le 21 septembre : +19,38 % sur l’année, +13,39 % en décembre, avec des exportations malaisiennes de décembre en hausse de plus de 11 %. L’Indonésie fixe sa référence de janvier à 885,06 USD/t et abaisse sa taxe à l’export à 74 USD/t.",
+        "text": "Le FCPO mars a fini 2026 à 4 835 MYR/t (+19,38 % sur l’année), porté par des exportations malaisiennes en hausse d’environ 11 % du 1er au 25 décembre. En Indonésie, la taxe à l’export de janvier est de 74 USD/t et le portail NADI a démarré le 1er janvier avec près de 500 exportateurs inscrits.",
         "ids": [
           "2026-12-31-mys-fcpo-4835-cloture-annee",
           "2026-12-31-idn-reference-janvier-885",
-          "2026-12-31-idn-nadi-obligatoire-frais"
+          "2027-01-01-idn-nadi-demarrage-500-exportateurs"
         ]
       },
       {
         "complex": "macro",
         "impact": "positive",
-        "text": "Le WTI a bondi de 5,91 % à 80,87 USD/b et le Brent jusqu’à 7 % en séance sur la menace de frappes américaines contre l’Iran ; le VLSFO de Singapour reprend 21 USD/t. La trêve tient en mer Noire, mais Ormuz et la mer Rouge restent sous menace.",
+        "text": "Nouvelle campagne de frappes américano-israéliennes contre l’Iran le 2 janvier, Téhéran riposte dans le Golfe. Ormuz reste environ 75 % sous son trafic d’avant-guerre et la mer Rouge a connu trois attaques en 30 jours ; le Paraná est à 10 cm du seuil d’évacuation à Rosario.",
         "ids": [
-          "2026-12-31-world-wti-80-87-frappes-iran",
-          "2026-12-31-world-soutes-singapour-plus-21",
-          "2026-12-31-world-iran-sixieme-petrolier-riyad",
-          "2026-12-30-world-houthis-ports-saoudiens"
+          "2027-01-02-world-frappes-iran-brent-90-33",
+          "2027-01-01-world-ormuz-ukmto-trafic-75",
+          "2027-01-01-arg-parana-5-20-rosario"
         ]
       }
     ],
     "watch": [
-      "Lundi 4 janvier : réouverture du CBOT et de Bursa Malaysia ; décision de Washington sur d’éventuelles frappes contre l’Iran.",
-      "5-7 janvier : troisième trêve des fêtes en Ukraine, mer Noire comprise ; Paraná attendu vers 5,4 puis 5,8 m à Rosario.",
-      "Début janvier : pluies attendues au nord du Brésil ; premiers flux de palme indonésienne par le guichet unique de l’État.",
-      "11 janvier : MPOB de décembre ; mi-janvier : SEA India, NOPA et douanes chinoises de décembre."
+      "Lundi 4 janvier : réouverture du brut, du CBOT et de Bursa Malaysia après les frappes contre l’Iran ; ampleur de la riposte iranienne dans le Golfe.",
+      "5-7 janvier : trêve du Noël orthodoxe en Ukraine ; 7 janvier : réunion des marines ukrainienne, turque, roumaine et bulgare à Istanbul sur la mer Noire.",
+      "Vers le 12 janvier : pic de crue du Paraná attendu par l’INA (5,77 m à Rosario).",
+      "11 janvier : MPOB de décembre ; 12 janvier : WASDE ; 13-15 janvier : SEA India et NOPA de décembre."
     ]
   }
 }
