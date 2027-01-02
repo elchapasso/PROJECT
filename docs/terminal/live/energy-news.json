@@ -1,12 +1,123 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T08:27:48Z",
-  "collectedAt": "2027-01-02T08:27:48Z",
+  "checkedAt": "2027-01-02T15:46:24Z",
+  "collectedAt": "2027-01-02T15:46:24Z",
   "articles": [
     {
-      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "title": "Iran Attacks Saudi’s Biggest Oil Refinery at Ras Tanura",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack",
+      "publishedAt": "2027-01-02T15:13:01Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iran’s Nuclear Ambitions Persist Despite Strikes",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-s-nuclear-ambitions-persist-despite-strikes-video",
+      "publishedAt": "2027-01-02T14:53:36Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Trump Defends Fresh Iran Strikes While Lashing Out at Democrats",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2NVbER1dEZFV2l6OXhiWDdvZEpsUnJkTnJYcTdXcDdaNUdkeDU4Q1lKdWstdVJ1Zi1VcWJpVFBGYTc3NnJvT0lXTU82c2c4ZXl4bzJGd0pTZmtVRFk4UGVrcWRySThJeVJDT3JTenhEVEVXNXY0U25Bb002MXJOLUdTUk5FSEUwMkFROTJaSEdLY0hOWHFzT0VhcGZhVUxWdkVrNXlGUzZ5eDRHS1FLaERZbFI",
+      "publishedAt": "2027-01-02T14:48:15Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE",
+      "publishedAt": "2027-01-02T14:44:54Z",
+      "source": "Reuters",
+      "topics": [
+        "policy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Barak: Iran Strikes Unlikely to End Nuclear Program",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/barak-iran-strikes-unlikely-to-end-nuclear-program-video",
+      "publishedAt": "2027-01-02T14:27:32Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n",
+      "publishedAt": "2027-01-02T14:10:02Z",
+      "source": "Bloomberg",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+      "publishedAt": "2027-01-02T14:03:39Z",
+      "source": "The New York Times",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
+      "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+      "publishedAt": "2027-01-02T13:33:32Z",
+      "source": "The New York Times",
+      "topics": [
+        "energy",
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Prices Expected to Jump When Trading Resumes After Latest Strikes",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOF9rdTF4UFBKbnR3UXZYS3ZVZWVrZDhYV3gyM21WSTU3aGNqR20zS0FtZHVUeV9nSUxVMUNyNG14TzBNdzhvaHlGdS02X3dLY2FYcmt6bHhPWGU4V0ZjS0QzQ3VwdXBBeEJmYkpoeU9iTVIwR0VVNVd6Qm9uSlNWWA",
+      "publishedAt": "2027-01-02T13:33:31Z",
+      "source": "The New York Times",
+      "topics": [
+        "energy"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Escalation in Iran Puts 20% of Global Oil Supply at Risk",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/escalation-in-iran-puts-20-of-global-oil-supply-at-risk-video",
+      "publishedAt": "2027-01-02T13:14:25Z",
+      "source": "Bloomberg",
+      "topics": [
+        "energy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Iran’s Leadership Proves Resilient Amid US Strikes",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-s-leadership-proves-resilient-amid-us-strikes-video",
+      "publishedAt": "2027-01-02T13:07:57Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil price seen surging towards $100 after US attacks on Iran",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE",
-      "publishedAt": "2027-01-02T07:51:58Z",
+      "publishedAt": "2027-01-02T12:22:35Z",
       "source": "Reuters",
       "topics": [
         "energy"
@@ -14,7 +125,37 @@
       "via": "google"
     },
     {
-      "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+      "title": "Iran Strikes Plunge Middle East Into Fresh Turmoil",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-strikes-plunge-middle-east-into-fresh-turmoil-video",
+      "publishedAt": "2027-01-02T11:38:37Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
+      "publishedAt": "2027-01-02T09:28:11Z",
+      "source": "Bloomberg",
+      "topics": [
+        "policy"
+      ],
+      "via": "rss"
+    },
+    {
+      "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw",
+      "publishedAt": "2027-01-02T08:22:12Z",
+      "source": "Reuters",
+      "topics": [
+        "shipping"
+      ],
+      "via": "google"
+    },
+    {
+      "title": "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy",
       "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
       "publishedAt": "2027-01-02T07:44:37Z",
       "source": "Bloomberg",
@@ -949,16 +1090,6 @@
       "via": "rss"
     },
     {
-      "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-      "publishedAt": "2026-12-27T22:04:48Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF",
       "publishedAt": "2026-12-27T21:39:10Z",
@@ -979,50 +1110,10 @@
       "via": "rss"
     },
     {
-      "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw",
-      "publishedAt": "2026-12-27T13:11:22Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Russia says it struck cargo vessel near Ukraine's Odesa",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0",
-      "publishedAt": "2026-12-27T07:27:12Z",
-      "source": "Reuters",
-      "topics": [
-        "shipping"
-      ],
-      "via": "google"
-    },
-    {
       "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
       "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
       "publishedAt": "2026-12-27T01:25:47Z",
       "source": "gCaptain",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
-      "publishedAt": "2026-12-26T15:56:42Z",
-      "source": "Bloomberg",
-      "topics": [
-        "shipping"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
-      "publishedAt": "2026-12-26T12:50:24Z",
-      "source": "Bloomberg",
       "topics": [
         "energy"
       ],
@@ -1037,26 +1128,6 @@
         "shipping"
       ],
       "via": "google"
-    },
-    {
-      "title": "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjA2MmRaRHBERlFOUk54eHB3dmlZTjRKUmtOa3BKbXI4MW9CYWZKaXY4empBMUthOExaa0luZkIxU3dtYmZjUFhncnA5dHJ2YzZaLUcwamJGdVhiREJFRXJ6UzJVVmp1dmVWb0doX29CemxTVG9WemdDWG84aGpDTjZGQnhoSmtIaGF4cFMxLUlOYWM2OWxpWl9QLTJhVzZTSXAw",
-      "publishedAt": "2026-12-25T11:12:59Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
-    },
-    {
-      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-      "publishedAt": "2026-12-25T11:10:06Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "Tulsa basketball player Brent Moss released by ICE after 2 days of detention - The Athletic",
@@ -1077,16 +1148,6 @@
         "energy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8",
-      "publishedAt": "2026-12-24T18:56:41Z",
-      "source": "Bloomberg",
-      "topics": [
-        "fx"
-      ],
-      "via": "google"
     },
     {
       "title": "Egypt may increase wheat imports in early 2027 despite Black Sea uncertainty",
@@ -1119,16 +1180,6 @@
       "via": "google"
     },
     {
-      "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-      "publishedAt": "2026-12-24T05:28:41Z",
-      "source": "Bloomberg",
-      "topics": [
-        "biofuels"
-      ],
-      "via": "rss"
-    },
-    {
       "title": "Palm Oil Firms Ahead of Holiday Break as Supply Tightens",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoQnpwbGltV0VVd3FJUFNmbk9tdHM5eXEtS1Rod25UaWRJejhZcS1HMGNqV3BJSW9LMEd2UGZDYzRBTXg4eHZNVVNDd2VZSm9RbVpzUnBTOERKcFExZXZHdlpmajhpU2YzSU1F",
       "publishedAt": "2026-12-24T04:19:23Z",
@@ -1137,27 +1188,6 @@
         "oils"
       ],
       "via": "google"
-    },
-    {
-      "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-      "publishedAt": "2026-12-24T00:06:52Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy",
-        "fx"
-      ],
-      "via": "rss"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 24",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-      "publishedAt": "2026-12-23T23:10:41Z",
-      "source": "Bloomberg",
-      "topics": [
-        "energy"
-      ],
-      "via": "rss"
     },
     {
       "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
@@ -2175,16 +2205,6 @@
         "policy"
       ],
       "via": "rss"
-    },
-    {
-      "title": "Brent Below $94",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BR1FKUndiUnNUcmxjOWtlblNxbG11OWhzU3RoOC1mWFZrbUIwdWJXWVNpb1BRXzA4bU93b1F5VnJ6VTI3MmtsYVJ6Z1RlM29vOHVDTEtTR213UlN5bGxiSXJHZTk2WTVfb3Q1OUtpbFViWHZX",
-      "publishedAt": "2026-12-03T11:01:17Z",
-      "source": "Trading Economics",
-      "topics": [
-        "energy"
-      ],
-      "via": "google"
     }
   ],
   "providers": [
@@ -2215,7 +2235,7 @@
         "google",
         "rss"
       ],
-      "articles": 31
+      "articles": 34
     },
     {
       "name": "UkrAgroConsult",
@@ -2234,7 +2254,7 @@
       "channels": [
         "google"
       ],
-      "articles": 26
+      "articles": 25
     },
     {
       "name": "EIA",
